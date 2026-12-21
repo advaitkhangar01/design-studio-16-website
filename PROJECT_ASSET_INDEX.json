@@ -6,12 +6,12 @@
   "ordering": "natural filename order (numeric-aware, case-insensitive) within each folder",
   "cover_candidates_note": "Candidates only; none are confirmed covers.",
   "summary": {
-    "ds16_project_folders": 39,
-    "legacy_project_folders": 33,
-    "ds16_files": 239,
-    "legacy_files": 104,
-    "project_tiles_files": 31,
-    "total_media_files_in_repo": 395
+    "ds16_project_folders": 36,
+    "legacy_project_folders": 30,
+    "ds16_files": 219,
+    "legacy_files": 93,
+    "project_tiles_files": 29,
+    "total_media_files_in_repo": 362
   },
   "issues": {
     "duplicate_ds16_folder_ids": [],
@@ -20,7 +20,7 @@
       "category 9: missing sub-ids ['9.3'] (gaps in sequence; may be intentional)",
       "category 11: missing sub-ids ['11.11'] (gaps in sequence; may be intentional)",
       "category 12: missing sub-ids ['12.3', '12.5', '12.6', '12.9'] (gaps in sequence; may be intentional)",
-      "categories present: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12]; absent from 1..12: [10]"
+      "categories present: [2, 3, 4, 5, 6, 7, 8, 9, 11, 12]; absent from 1..12: [1, 10]"
     ],
     "notes": [
       "Legacy project folders under assets/images/projects/ (outside ds16) are kept as separate collections; no mapping to ds16 IDs is inferred.",
@@ -28,14 +28,6 @@
       "Mapping between ds16 ids, legacy folders and project-tiles is unverified and must be confirmed later."
     ],
     "identical_content_across_paths": [
-      [
-        "assets/images/projects/ds16/1.1/cover-1.1-ambazari.jpg",
-        "assets/images/project-tiles/1.1-ambazari.jpg"
-      ],
-      [
-        "assets/images/projects/ds16/1.2/cover-1.2-food-court.jpg",
-        "assets/images/project-tiles/1.2-food-court.jpg"
-      ],
       [
         "assets/images/projects/ds16/2.1/0-balaji-banquets.jpg",
         "assets/images/projects/ds16/2.1/cover-2.1-balaji-banquet.jpg",
@@ -56,10 +48,6 @@
       [
         "assets/images/projects/ds16/4.2/cover-4.2-dwarka-garden-restaurant.jpg",
         "assets/images/project-tiles/4.2-dwarka-garden-restaurant.jpg"
-      ],
-      [
-        "assets/images/projects/ds16/4.3/cover-4.3-caribean-sand-futala.jpeg",
-        "assets/images/projects/caribean-sand/cover.jpeg"
       ],
       [
         "assets/images/projects/ds16/5.1/1-489541194-2831062810409083-4905705341976325284-n-1-.jpg",
@@ -180,210 +168,6 @@
     ]
   },
   "ds16_projects": [
-    {
-      "collection_type": "ds16_project",
-      "folder_id": "1.1",
-      "folder_path": "assets/images/projects/ds16/1.1",
-      "file_count": 8,
-      "total_size_bytes": 46527592,
-      "nested_subfolders": [],
-      "cover_candidates_unconfirmed": [
-        "assets/images/projects/ds16/1.1/cover-1.1-ambazari.jpg"
-      ],
-      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
-      "files": [
-        {
-          "filename": "0-frames-1-photo.jpg",
-          "path": "assets/images/projects/ds16/1.1/0-frames-1-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 7569918,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "c4b810c4a57088500f6afc705d7ebfee1862259fb45726f404c4c892e3ec3d35"
-        },
-        {
-          "filename": "1-frames-11-photo.jpg",
-          "path": "assets/images/projects/ds16/1.1/1-frames-11-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 7522785,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "0682bdaa9a74b270a8b44a7ca50bc8ce531e6fb01df196e4bc0f8e0e94a5fd5f"
-        },
-        {
-          "filename": "2-frames-19-photo.jpg",
-          "path": "assets/images/projects/ds16/1.1/2-frames-19-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 8887368,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "38891097fa43c6af7995c28f709d2bb3bd339caa52ac24bc5c09413d2c688a72"
-        },
-        {
-          "filename": "3-frames-20-photo.jpg",
-          "path": "assets/images/projects/ds16/1.1/3-frames-20-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 5164021,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "3e5072a66ea57e7e5e6969cfe73d3341b61590758094f93f7401bb468f00ff77"
-        },
-        {
-          "filename": "4-frames-24-photo.jpg",
-          "path": "assets/images/projects/ds16/1.1/4-frames-24-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 1055050,
-          "dimensions": {
-            "width": 1280,
-            "height": 720
-          },
-          "sha256": "c3d4734d033dd86352dbbe0cd1cb80f8b7de0d33f1d0a3079ae0cea21288c589"
-        },
-        {
-          "filename": "5-frames-7-photo.jpg",
-          "path": "assets/images/projects/ds16/1.1/5-frames-7-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 7671967,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "4f9a2fc16fbf344cd8fb5d27830a1731d7142419d1709870bc7c49b8a1f0f2c9"
-        },
-        {
-          "filename": "6-frames-8-photo.jpg",
-          "path": "assets/images/projects/ds16/1.1/6-frames-8-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 7513265,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "a9510d3e84764a705af197e83065c905d99ffa4ace2962b85ae9cf04a4fc0dad"
-        },
-        {
-          "filename": "cover-1.1-ambazari.jpg",
-          "path": "assets/images/projects/ds16/1.1/cover-1.1-ambazari.jpg",
-          "extension": ".jpg",
-          "size_bytes": 1143218,
-          "dimensions": {
-            "width": 1579,
-            "height": 2160
-          },
-          "sha256": "deecff031bbf91ab2cbd7a5d6fd939ab833937ba5283d9971d259a806ce7284b"
-        }
-      ]
-    },
-    {
-      "collection_type": "ds16_project",
-      "folder_id": "1.2",
-      "folder_path": "assets/images/projects/ds16/1.2",
-      "file_count": 8,
-      "total_size_bytes": 39084663,
-      "nested_subfolders": [],
-      "cover_candidates_unconfirmed": [
-        "assets/images/projects/ds16/1.2/cover-1.2-food-court.jpg"
-      ],
-      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
-      "files": [
-        {
-          "filename": "0-combines-foor-court.jpg",
-          "path": "assets/images/projects/ds16/1.2/0-combines-foor-court.jpg",
-          "extension": ".jpg",
-          "size_bytes": 11914300,
-          "dimensions": {
-            "width": 3508,
-            "height": 4440
-          },
-          "sha256": "e97e7c171adc0acdd477d15fe1095fa20fa8d368efdc86b4611aac89c921709d"
-        },
-        {
-          "filename": "1-food-court-final-10-photo-copy.jpg",
-          "path": "assets/images/projects/ds16/1.2/1-food-court-final-10-photo-copy.jpg",
-          "extension": ".jpg",
-          "size_bytes": 6952295,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "09f1f5a63940dd2a537e9bdbb9f842d1ad2b36799bec36059723a3b01ec8526c"
-        },
-        {
-          "filename": "2-food-court-final-4-photo.jpg",
-          "path": "assets/images/projects/ds16/1.2/2-food-court-final-4-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 2041744,
-          "dimensions": {
-            "width": 1920,
-            "height": 1080
-          },
-          "sha256": "18455b961fd9ca2c45ab68d3db75c0aa3866d708494a8ca1deb38cab616c6410"
-        },
-        {
-          "filename": "3-food-court-final-5-photo-copy.jpg",
-          "path": "assets/images/projects/ds16/1.2/3-food-court-final-5-photo-copy.jpg",
-          "extension": ".jpg",
-          "size_bytes": 2313620,
-          "dimensions": {
-            "width": 1920,
-            "height": 1080
-          },
-          "sha256": "f1392917c3546d349b1e45d27f791f9092165cb0abdc24bafc06425bf9c566df"
-        },
-        {
-          "filename": "4-food-court-final-7-photo.jpg",
-          "path": "assets/images/projects/ds16/1.2/4-food-court-final-7-photo.jpg",
-          "extension": ".jpg",
-          "size_bytes": 2025503,
-          "dimensions": {
-            "width": 1920,
-            "height": 1080
-          },
-          "sha256": "40b1d67c891c6906b605d2d82b67d18e402df5c4cad3612355209dcdb7535363"
-        },
-        {
-          "filename": "5-food-court-final-8-photo-copy.jpg",
-          "path": "assets/images/projects/ds16/1.2/5-food-court-final-8-photo-copy.jpg",
-          "extension": ".jpg",
-          "size_bytes": 6221106,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "d97d955ce0099f2e5b9a22e205e9db0b1c6ce19939fa100ec9a82b074f8a9225"
-        },
-        {
-          "filename": "6-food-court-final-9-photo-copy.jpg",
-          "path": "assets/images/projects/ds16/1.2/6-food-court-final-9-photo-copy.jpg",
-          "extension": ".jpg",
-          "size_bytes": 6627960,
-          "dimensions": {
-            "width": 3840,
-            "height": 2160
-          },
-          "sha256": "26ebce835eb80093e9534eb64922200a08cc9708c2f275241e9691cc6a4e9f92"
-        },
-        {
-          "filename": "cover-1.2-food-court.jpg",
-          "path": "assets/images/projects/ds16/1.2/cover-1.2-food-court.jpg",
-          "extension": ".jpg",
-          "size_bytes": 988135,
-          "dimensions": {
-            "width": 2909,
-            "height": 1531
-          },
-          "sha256": "7f2e4575ccdb4a9dacab6a946ee27ba8beacab0f2163102734ecb9112e214896"
-        }
-      ]
-    },
     {
       "collection_type": "ds16_project",
       "folder_id": "2.1",
@@ -901,64 +685,6 @@
             "height": 1120
           },
           "sha256": "09a77e002e5b9dfba00f52038054bf153f3cd39f91c1d6b4734ee4c313006822"
-        }
-      ]
-    },
-    {
-      "collection_type": "ds16_project",
-      "folder_id": "4.3",
-      "folder_path": "assets/images/projects/ds16/4.3",
-      "file_count": 4,
-      "total_size_bytes": 3908974,
-      "nested_subfolders": [],
-      "cover_candidates_unconfirmed": [
-        "assets/images/projects/ds16/4.3/cover-4.3-caribean-sand-futala.jpeg"
-      ],
-      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
-      "files": [
-        {
-          "filename": "0-futala-lake-2-photo.jpg.jpeg",
-          "path": "assets/images/projects/ds16/4.3/0-futala-lake-2-photo.jpg.jpeg",
-          "extension": ".jpeg",
-          "size_bytes": 1735865,
-          "dimensions": {
-            "width": 1920,
-            "height": 1276
-          },
-          "sha256": "ea954b93fe608ac24a2e37ef958d6d5b859b72b89d9d96287f8cc3c03426210e"
-        },
-        {
-          "filename": "1-futala-lake-4-photo.jpg.jpeg",
-          "path": "assets/images/projects/ds16/4.3/1-futala-lake-4-photo.jpg.jpeg",
-          "extension": ".jpeg",
-          "size_bytes": 1868178,
-          "dimensions": {
-            "width": 1920,
-            "height": 1080
-          },
-          "sha256": "52c6c5e83a98558c996a0fce7934802afc27737215d7450185ca56cb99c3d54e"
-        },
-        {
-          "filename": "2-futala-lake-8-photo.jpg.jpeg",
-          "path": "assets/images/projects/ds16/4.3/2-futala-lake-8-photo.jpg.jpeg",
-          "extension": ".jpeg",
-          "size_bytes": 85799,
-          "dimensions": {
-            "width": 1920,
-            "height": 1076
-          },
-          "sha256": "490bd89fd7b973b6f46973bf8702b4f61f0f89e4730f34597f1028c268ad59be"
-        },
-        {
-          "filename": "cover-4.3-caribean-sand-futala.jpeg",
-          "path": "assets/images/projects/ds16/4.3/cover-4.3-caribean-sand-futala.jpeg",
-          "extension": ".jpeg",
-          "size_bytes": 219132,
-          "dimensions": {
-            "width": 1443,
-            "height": 526
-          },
-          "sha256": "84c7aff72a3fe444be62902acef8f7027747656e59318ee7e5ef7b3e0abd233a"
         }
       ]
     },
@@ -3458,75 +3184,6 @@
     },
     {
       "collection_type": "legacy_project",
-      "folder_id": "ambazari",
-      "folder_path": "assets/images/projects/ambazari",
-      "file_count": 5,
-      "total_size_bytes": 1153361,
-      "nested_subfolders": [],
-      "cover_candidates_unconfirmed": [
-        "assets/images/projects/ambazari/ambazari-1.jpg"
-      ],
-      "cover_candidate_method": "no filename match; first file in filename order",
-      "files": [
-        {
-          "filename": "ambazari-1.jpg",
-          "path": "assets/images/projects/ambazari/ambazari-1.jpg",
-          "extension": ".jpg",
-          "size_bytes": 220043,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "c1ed7ad551f768c4e1ea9721da66b14b6167e8a8c3ebb6bbc9a24264aa5f504d"
-        },
-        {
-          "filename": "ambazari-2.jpg",
-          "path": "assets/images/projects/ambazari/ambazari-2.jpg",
-          "extension": ".jpg",
-          "size_bytes": 208775,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "e684b5b131d7964b9029ddbaff46fe1ff752486b0f01d2c3a818c06a15840e2c"
-        },
-        {
-          "filename": "ambazari-3.jpg",
-          "path": "assets/images/projects/ambazari/ambazari-3.jpg",
-          "extension": ".jpg",
-          "size_bytes": 276933,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "ebe34a826ad2116f64b3c767f6064e52d3fe8bfe92cb81840dc78a87da9565d3"
-        },
-        {
-          "filename": "ambazari-4.jpg",
-          "path": "assets/images/projects/ambazari/ambazari-4.jpg",
-          "extension": ".jpg",
-          "size_bytes": 212602,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "286a308b36c7cd311e31f3d109b4de38fbabdef490a2e45d689f31aefe6f35b3"
-        },
-        {
-          "filename": "ambazari-5.jpg",
-          "path": "assets/images/projects/ambazari/ambazari-5.jpg",
-          "extension": ".jpg",
-          "size_bytes": 235008,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "971db89f4bb712838aa37d9071b661b84d272c11e76f7f133391fac6daf52092"
-        }
-      ]
-    },
-    {
-      "collection_type": "legacy_project",
       "folder_id": "atul-borkar",
       "folder_path": "assets/images/projects/atul-borkar",
       "file_count": 2,
@@ -3715,31 +3372,6 @@
     },
     {
       "collection_type": "legacy_project",
-      "folder_id": "caribean-sand",
-      "folder_path": "assets/images/projects/caribean-sand",
-      "file_count": 1,
-      "total_size_bytes": 219132,
-      "nested_subfolders": [],
-      "cover_candidates_unconfirmed": [
-        "assets/images/projects/caribean-sand/cover.jpeg"
-      ],
-      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
-      "files": [
-        {
-          "filename": "cover.jpeg",
-          "path": "assets/images/projects/caribean-sand/cover.jpeg",
-          "extension": ".jpeg",
-          "size_bytes": 219132,
-          "dimensions": {
-            "width": 1443,
-            "height": 526
-          },
-          "sha256": "84c7aff72a3fe444be62902acef8f7027747656e59318ee7e5ef7b3e0abd233a"
-        }
-      ]
-    },
-    {
-      "collection_type": "legacy_project",
       "folder_id": "chandrakant-yenurkar",
       "folder_path": "assets/images/projects/chandrakant-yenurkar",
       "file_count": 1,
@@ -3818,75 +3450,6 @@
             "height": 1024
           },
           "sha256": "9fec38d08b8a23087fdb6ecc1c75bc08c49247f0cde3564131a77af2eb63233d"
-        }
-      ]
-    },
-    {
-      "collection_type": "legacy_project",
-      "folder_id": "food-court",
-      "folder_path": "assets/images/projects/food-court",
-      "file_count": 5,
-      "total_size_bytes": 1230960,
-      "nested_subfolders": [],
-      "cover_candidates_unconfirmed": [
-        "assets/images/projects/food-court/food-court-1.jpg"
-      ],
-      "cover_candidate_method": "no filename match; first file in filename order",
-      "files": [
-        {
-          "filename": "food-court-1.jpg",
-          "path": "assets/images/projects/food-court/food-court-1.jpg",
-          "extension": ".jpg",
-          "size_bytes": 225608,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "2c68e5da72e23a7fc292a6dabe3002f30cc04b5f62f84ef4bb4c55bada0853da"
-        },
-        {
-          "filename": "food-court-2.jpg",
-          "path": "assets/images/projects/food-court/food-court-2.jpg",
-          "extension": ".jpg",
-          "size_bytes": 232209,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "1f292493f59ce2cc50ffad79b33e017134a3529d23edb44b9db23034b9bfe5ce"
-        },
-        {
-          "filename": "food-court-3.jpg",
-          "path": "assets/images/projects/food-court/food-court-3.jpg",
-          "extension": ".jpg",
-          "size_bytes": 276380,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "cb62e880e1160b1e9de098649e897871ae5b8ddfb550be4b9c7ca24ab5215a59"
-        },
-        {
-          "filename": "food-court-4.jpg",
-          "path": "assets/images/projects/food-court/food-court-4.jpg",
-          "extension": ".jpg",
-          "size_bytes": 207000,
-          "dimensions": {
-            "width": 1024,
-            "height": 576
-          },
-          "sha256": "cef44913791746d26414a8c55fe00f8f9b5a430c1cfd25fea8403cab61783f23"
-        },
-        {
-          "filename": "food-court-5.jpg",
-          "path": "assets/images/projects/food-court/food-court-5.jpg",
-          "extension": ".jpg",
-          "size_bytes": 289763,
-          "dimensions": {
-            "width": 809,
-            "height": 1024
-          },
-          "sha256": "bdc5e4027d53c082f6dc3c7b8888e31fa07df474e57323aece469bfcd6e5f1bf"
         }
       ]
     },
@@ -4921,30 +4484,8 @@
   ],
   "project_tiles": {
     "folder_path": "assets/images/project-tiles",
-    "file_count": 31,
+    "file_count": 29,
     "files": [
-      {
-        "filename": "1.1-ambazari.jpg",
-        "path": "assets/images/project-tiles/1.1-ambazari.jpg",
-        "extension": ".jpg",
-        "size_bytes": 1143218,
-        "dimensions": {
-          "width": 1579,
-          "height": 2160
-        },
-        "sha256": "deecff031bbf91ab2cbd7a5d6fd939ab833937ba5283d9971d259a806ce7284b"
-      },
-      {
-        "filename": "1.2-food-court.jpg",
-        "path": "assets/images/project-tiles/1.2-food-court.jpg",
-        "extension": ".jpg",
-        "size_bytes": 988135,
-        "dimensions": {
-          "width": 2909,
-          "height": 1531
-        },
-        "sha256": "7f2e4575ccdb4a9dacab6a946ee27ba8beacab0f2163102734ecb9112e214896"
-      },
       {
         "filename": "1.3-babasaheb-ambedkar-bhavan.jpg",
         "path": "assets/images/project-tiles/1.3-babasaheb-ambedkar-bhavan.jpg",

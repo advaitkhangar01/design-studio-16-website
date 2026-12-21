@@ -70,20 +70,6 @@ interface VerifiedMeta {
 }
 
 const VERIFIED_DS16_META: Record<string, VerifiedMeta> = {
-  "1.1": {
-    title: "Ambazari Garden",
-    categoryId: "01",
-    location: "Nagpur",
-    status: "Pending",
-    verificationStatus: "verified",
-  },
-  "1.2": {
-    title: "Food Court — Manish Nagar",
-    categoryId: "01",
-    location: "Manish Nagar, Nagpur",
-    status: "Completed",
-    verificationStatus: "verified",
-  },
   "2.1": {
     title: "Balaji Banquets",
     categoryId: "02",
@@ -119,13 +105,6 @@ const VERIFIED_DS16_META: Record<string, VerifiedMeta> = {
     categoryId: "04",
     location: "Kondhali",
     status: "Completed",
-    verificationStatus: "verified",
-  },
-  "4.3": {
-    title: "Caribean Sand, Futala",
-    categoryId: "04",
-    location: "Futala, Nagpur",
-    status: "Under Sanction",
     verificationStatus: "verified",
   },
   "5.1": {
@@ -428,7 +407,7 @@ export const LEGACY_PROJECTS: ProjectRecord[] = legacyRaw.map((col) => ({
 
 export const ALL_PROJECTS: ProjectRecord[] = [...DS16_PROJECTS, ...LEGACY_PROJECTS];
 
-const FEATURED_IDS = ["1.2", "2.1", "4.1", "6.1", "8.1", "9.4", "11.4", "12.4"];
+const FEATURED_IDS = ["3.1", "2.1", "4.1", "6.1", "8.1", "9.4", "11.4", "12.4"];
 
 export function getFeaturedProjects(): ProjectRecord[] {
   return FEATURED_IDS.map((id) => DS16_PROJECTS.find((p) => p.folderId === id)).filter(

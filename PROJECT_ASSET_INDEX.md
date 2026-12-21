@@ -6,12 +6,12 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 
 ## Summary
 
-- ds16_project_folders: 39
-- legacy_project_folders: 33
-- ds16_files: 239
-- legacy_files: 104
-- project_tiles_files: 31
-- total_media_files_in_repo: 395
+- ds16_project_folders: 36
+- legacy_project_folders: 30
+- ds16_files: 219
+- legacy_files: 93
+- project_tiles_files: 29
+- total_media_files_in_repo: 362
 
 ## Issues, duplicates and ambiguities
 
@@ -28,7 +28,7 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 - category 9: missing sub-ids ['9.3'] (gaps in sequence; may be intentional)
 - category 11: missing sub-ids ['11.11'] (gaps in sequence; may be intentional)
 - category 12: missing sub-ids ['12.3', '12.5', '12.6', '12.9'] (gaps in sequence; may be intentional)
-- categories present: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12]; absent from 1..12: [10]
+- categories present: [2, 3, 4, 5, 6, 7, 8, 9, 11, 12]; absent from 1..12: [1, 10]
 
 **notes**
 
@@ -38,14 +38,11 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 
 **identical_content_across_paths**
 
-- ['assets/images/projects/ds16/1.1/cover-1.1-ambazari.jpg', 'assets/images/project-tiles/1.1-ambazari.jpg']
-- ['assets/images/projects/ds16/1.2/cover-1.2-food-court.jpg', 'assets/images/project-tiles/1.2-food-court.jpg']
 - ['assets/images/projects/ds16/2.1/0-balaji-banquets.jpg', 'assets/images/projects/ds16/2.1/cover-2.1-balaji-banquet.jpg', 'assets/images/project-tiles/2.1-balaji-banquet.jpg']
 - ['assets/images/projects/ds16/2.2/cover-2.2-babasaheb-ambedkar-bhavan.jpg', 'assets/images/project-tiles/1.3-babasaheb-ambedkar-bhavan.jpg']
 - ['assets/images/projects/ds16/3.1/cover-3.1-balaji-multiplex.jpg', 'assets/images/project-tiles/3.1-balaji-multiplex.jpg']
 - ['assets/images/projects/ds16/4.1/cover-4.1-hotel-galaxy.jpg', 'assets/images/project-tiles/4.1-hotel-galaxy.jpg']
 - ['assets/images/projects/ds16/4.2/cover-4.2-dwarka-garden-restaurant.jpg', 'assets/images/project-tiles/4.2-dwarka-garden-restaurant.jpg']
-- ['assets/images/projects/ds16/4.3/cover-4.3-caribean-sand-futala.jpeg', 'assets/images/projects/caribean-sand/cover.jpeg']
 - ['assets/images/projects/ds16/5.1/1-489541194-2831062810409083-4905705341976325284-n-1-.jpg', 'assets/images/projects/ds16/5.1/2-489541194-2831062810409083-4905705341976325284-n.jpg']
 - ['assets/images/projects/ds16/5.1/3-489679178-2831062603742437-6929320972906489891-n.jpg', 'assets/images/projects/ds16/5.1/cover-5.1-tadoba-resort.jpg', 'assets/images/project-tiles/5.1-tadoba-resort.jpg']
 - ['assets/images/projects/ds16/5.2/cover-5.2-ramtek-mansar.jpg', 'assets/images/project-tiles/5.2-ramtek-mansar.jpg']
@@ -79,14 +76,11 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 
 | Folder ID | Path | Files | Size | Cover candidate(s) |
 |---|---|---|---|---|
-| `1.1` | `assets/images/projects/ds16/1.1` | 8 | 45437.1 KB | `cover-1.1-ambazari.jpg` |
-| `1.2` | `assets/images/projects/ds16/1.2` | 8 | 38168.6 KB | `cover-1.2-food-court.jpg` |
 | `2.1` | `assets/images/projects/ds16/2.1` | 3 | 6648.6 KB | `cover-2.1-balaji-banquet.jpg` |
 | `2.2` | `assets/images/projects/ds16/2.2` | 5 | 18395.2 KB | `cover-2.2-babasaheb-ambedkar-bhavan.jpg` |
 | `3.1` | `assets/images/projects/ds16/3.1` | 3 | 7161.1 KB | `cover-3.1-balaji-multiplex.jpg` |
 | `4.1` | `assets/images/projects/ds16/4.1` | 26 | 208423.6 KB | `cover-4.1-hotel-galaxy.jpg` |
 | `4.2` | `assets/images/projects/ds16/4.2` | 5 | 2908.7 KB | `cover-4.2-dwarka-garden-restaurant.jpg` |
-| `4.3` | `assets/images/projects/ds16/4.3` | 4 | 3817.4 KB | `cover-4.3-caribean-sand-futala.jpeg` |
 | `5.1` | `assets/images/projects/ds16/5.1` | 11 | 4547.4 KB | `cover-5.1-tadoba-resort.jpg` |
 | `5.2` | `assets/images/projects/ds16/5.2` | 14 | 52733.9 KB | `cover-5.2-ramtek-mansar.jpg` |
 | `6.1` | `assets/images/projects/ds16/6.1` | 11 | 17813.3 KB | `cover-6.1-yashoda-public-school.jpg` |
@@ -127,15 +121,12 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 | `abhishek` | `assets/images/projects/abhishek` | 1 | 175.2 KB | `abhishek-1.jpg` |
 | `abhishek-singh` | `assets/images/projects/abhishek-singh` | 1 | 175.2 KB | `singh-1.jpg` |
 | `adv-motwani` | `assets/images/projects/adv-motwani` | 2 | 509.6 KB | `motwani-1.jpg` |
-| `ambazari` | `assets/images/projects/ambazari` | 5 | 1126.3 KB | `ambazari-1.jpg` |
 | `atul-borkar` | `assets/images/projects/atul-borkar` | 2 | 367.1 KB | `atul-1.jpg` |
 | `babbu-sheikh` | `assets/images/projects/babbu-sheikh` | 5 | 619.9 KB | `babbu-1.jpg` |
 | `balaji-banquets` | `assets/images/projects/balaji-banquets` | 2 | 357.8 KB | `banquet-1.jpg` |
 | `balaji-multiplex` | `assets/images/projects/balaji-multiplex` | 3 | 379.3 KB | `multiplex-1.jpg` |
-| `caribean-sand` | `assets/images/projects/caribean-sand` | 1 | 214.0 KB | `cover.jpeg` |
 | `chandrakant-yenurkar` | `assets/images/projects/chandrakant-yenurkar` | 1 | 99.0 KB | `yenurkar-1.jpg` |
 | `community-hall` | `assets/images/projects/community-hall` | 4 | 665.0 KB | `community-hall-1.jpg` |
-| `food-court` | `assets/images/projects/food-court` | 5 | 1202.1 KB | `food-court-1.jpg` |
 | `friends-colony` | `assets/images/projects/friends-colony` | 5 | 1097.6 KB | `friends-1.jpg` |
 | `galaxy-hotel` | `assets/images/projects/galaxy-hotel` | 4 | 531.0 KB | `galaxy-1.jpg` |
 | `ghatole-residence` | `assets/images/projects/ghatole-residence` | 5 | 419.0 KB | `ghatole-1.jpg` |
@@ -159,10 +150,8 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 
 ## Project tiles
 
-`assets/images/project-tiles/` (31 files)
+`assets/images/project-tiles/` (29 files)
 
-- `1.1-ambazari.jpg` (1116.4 KB)
-- `1.2-food-court.jpg` (965.0 KB)
 - `1.3-babasaheb-ambedkar-bhavan.jpg` (463.9 KB)
 - `1.4-sunshine-club.bmp` (2074.2 KB)
 - `2.1-balaji-banquet.jpg` (3100.4 KB)
@@ -214,28 +203,6 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 - `assets/images/logo-white.jpg`
 
 ## File listing per collection
-
-### ds16_project `1.1`
-
-- `0-frames-1-photo.jpg` · 7392.5 KB · 3840x2160 · `c4b810c4a5708850…`
-- `1-frames-11-photo.jpg` · 7346.5 KB · 3840x2160 · `0682bdaa9a74b270…`
-- `2-frames-19-photo.jpg` · 8679.1 KB · 3840x2160 · `38891097fa43c6af…`
-- `3-frames-20-photo.jpg` · 5043.0 KB · 3840x2160 · `3e5072a66ea57e7e…`
-- `4-frames-24-photo.jpg` · 1030.3 KB · 1280x720 · `c3d4734d033dd863…`
-- `5-frames-7-photo.jpg` · 7492.2 KB · 3840x2160 · `4f9a2fc16fbf344c…`
-- `6-frames-8-photo.jpg` · 7337.2 KB · 3840x2160 · `a9510d3e84764a70…`
-- `cover-1.1-ambazari.jpg` · 1116.4 KB · 1579x2160 · `deecff031bbf91ab…`
-
-### ds16_project `1.2`
-
-- `0-combines-foor-court.jpg` · 11635.1 KB · 3508x4440 · `e97e7c171adc0acd…`
-- `1-food-court-final-10-photo-copy.jpg` · 6789.4 KB · 3840x2160 · `09f1f5a63940dd2a…`
-- `2-food-court-final-4-photo.jpg` · 1993.9 KB · 1920x1080 · `18455b961fd9ca2c…`
-- `3-food-court-final-5-photo-copy.jpg` · 2259.4 KB · 1920x1080 · `f1392917c3546d34…`
-- `4-food-court-final-7-photo.jpg` · 1978.0 KB · 1920x1080 · `40b1d67c891c6906…`
-- `5-food-court-final-8-photo-copy.jpg` · 6075.3 KB · 3840x2160 · `d97d955ce0099f2e…`
-- `6-food-court-final-9-photo-copy.jpg` · 6472.6 KB · 3840x2160 · `26ebce835eb80093…`
-- `cover-1.2-food-court.jpg` · 965.0 KB · 2909x1531 · `7f2e4575ccdb4a9d…`
 
 ### ds16_project `2.1`
 
@@ -293,13 +260,6 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 - `2-311681841-480282757482415-4597399100938628534-n.jpg` · 588.9 KB · 2048x1536 · `6767ca337a35f9cb…`
 - `3-311772289-480282210815803-8474022931299440985-n.jpg` · 208.1 KB · 2048x1536 · `0648025382808484…`
 - `cover-4.2-dwarka-garden-restaurant.jpg` · 727.0 KB · 1765x1120 · `09a77e002e5b9dfb…`
-
-### ds16_project `4.3`
-
-- `0-futala-lake-2-photo.jpg.jpeg` · 1695.2 KB · 1920x1276 · `ea954b93fe608ac2…`
-- `1-futala-lake-4-photo.jpg.jpeg` · 1824.4 KB · 1920x1080 · `52c6c5e83a98558c…`
-- `2-futala-lake-8-photo.jpg.jpeg` · 83.8 KB · 1920x1076 · `490bd89fd7b973b6…`
-- `cover-4.3-caribean-sand-futala.jpeg` · 214.0 KB · 1443x526 · `84c7aff72a3fe444…`
 
 ### ds16_project `5.1`
 
@@ -591,14 +551,6 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 - `motwani-1.jpg` · 245.1 KB · 1024x768 · `e1cb15ef48b28231…`
 - `motwani-2.jpg` · 264.5 KB · 1024x768 · `e2d29cd51fc9721b…`
 
-### legacy_project `ambazari`
-
-- `ambazari-1.jpg` · 214.9 KB · 1024x576 · `c1ed7ad551f768c4…`
-- `ambazari-2.jpg` · 203.9 KB · 1024x576 · `e684b5b131d7964b…`
-- `ambazari-3.jpg` · 270.4 KB · 1024x576 · `ebe34a826ad2116f…`
-- `ambazari-4.jpg` · 207.6 KB · 1024x576 · `286a308b36c7cd31…`
-- `ambazari-5.jpg` · 229.5 KB · 1024x576 · `971db89f4bb71283…`
-
 ### legacy_project `atul-borkar`
 
 - `atul-1.jpg` · 254.5 KB · 1024x861 · `6c787a47ff560cd0…`
@@ -623,10 +575,6 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 - `multiplex-2.jpg` · 79.4 KB · 736x552 · `9645ba67d9a8a718…`
 - `multiplex-3.jpg` · 149.9 KB · 1024x682 · `09a3ab47fd8d68a4…`
 
-### legacy_project `caribean-sand`
-
-- `cover.jpeg` · 214.0 KB · 1443x526 · `84c7aff72a3fe444…`
-
 ### legacy_project `chandrakant-yenurkar`
 
 - `yenurkar-1.jpg` · 99.0 KB · 736x675 · `0deb68a5750fc8c7…`
@@ -637,14 +585,6 @@ Cover images listed are **candidates only**, not confirmed. No names, clients or
 - `community-hall-2.jpg` · 141.4 KB · 1024x512 · `290105a9fa1ceab7…`
 - `community-hall-3.jpg` · 192.4 KB · 1024x546 · `2cf3f4f749c9d53c…`
 - `community-hall-4.jpg` · 199.2 KB · 809x1024 · `9fec38d08b8a2308…`
-
-### legacy_project `food-court`
-
-- `food-court-1.jpg` · 220.3 KB · 1024x576 · `2c68e5da72e23a7f…`
-- `food-court-2.jpg` · 226.8 KB · 1024x576 · `1f292493f59ce2cc…`
-- `food-court-3.jpg` · 269.9 KB · 1024x576 · `cb62e880e1160b1e…`
-- `food-court-4.jpg` · 202.1 KB · 1024x576 · `cef44913791746d2…`
-- `food-court-5.jpg` · 283.0 KB · 809x1024 · `bdc5e4027d53c082…`
 
 ### legacy_project `friends-colony`
 
