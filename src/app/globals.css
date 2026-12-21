@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+:root {
+  --ds16-obsidian: #0B0B0D;
+  --ds16-orange: #DF6A34;
+  --ds16-ivory: #F4F1EB;
+  --ds16-white: #FFFFFF;
+  --ds16-stone: #77736E;
+  --ds16-concrete: #B9B5AF;
+  --ds16-sand: #E8E2D8;
+  --ds16-charcoal: #242424;
+}
+
+@layer base {
+  html {
+    background-color: var(--ds16-ivory);
+    color: var(--ds16-obsidian);
+    font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--ds16-ivory);
+    color: var(--ds16-obsidian);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--ds16-orange);
+    color: var(--ds16-white);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ds16-orange);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-barlow-condensed), sans-serif;
+  letter-spacing: -0.015em;
+}
+
+.font-sans {
+  font-family: var(--font-manrope), system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: var(--font-ibm-plex-mono), monospace;
+}
+
+/* Absolute zero-cropping policy for all architectural photography */
+.ds16-media-frame {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  background-color: transparent;
+}
+
+.ds16-media-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Subtle architectural container */
+.ds16-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: clamp(1.25rem, 4vw, 5rem);
+  padding-right: clamp(1.25rem, 4vw, 5rem);
+}
+
+.ds16-section {
+  padding-top: clamp(3.5rem, 7vw, 8.5rem);
+  padding-bottom: clamp(3.5rem, 7vw, 8.5rem);
+}
+
+@keyframes ds16FadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ds16-reveal {
+  animation: ds16FadeUp 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
