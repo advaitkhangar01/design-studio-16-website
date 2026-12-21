@@ -1,1 +1,0 @@
-import"../global-CKYDHAvZ.js";/* empty css                  */import{r as t}from"../project-loader-DBKXY-nc.js";import"../project-data-Bsm4Qxju.js";document.addEventListener("DOMContentLoaded",()=>{t("ongoingProjectsGrid",{status:"Ongoing",detailPageUrl:"./project-detail.html"})});

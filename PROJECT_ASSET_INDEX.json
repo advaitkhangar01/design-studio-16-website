@@ -1,0 +1,5551 @@
+{
+  "generated_from": "actual image folders",
+  "source_commit_sha": "d38a26908d4dcb1044cf6393817c283d975a922d",
+  "archive_branch": "archive/pre-redesign-2026-12-22",
+  "checksum_algorithm": "SHA-256",
+  "ordering": "natural filename order (numeric-aware, case-insensitive) within each folder",
+  "cover_candidates_note": "Candidates only; none are confirmed covers.",
+  "summary": {
+    "ds16_project_folders": 39,
+    "legacy_project_folders": 33,
+    "ds16_files": 239,
+    "legacy_files": 104,
+    "project_tiles_files": 31,
+    "total_media_files_in_repo": 395
+  },
+  "issues": {
+    "duplicate_ds16_folder_ids": [],
+    "ambiguous": [],
+    "missing_ds16_gaps": [
+      "category 9: missing sub-ids ['9.3'] (gaps in sequence; may be intentional)",
+      "category 11: missing sub-ids ['11.11'] (gaps in sequence; may be intentional)",
+      "category 12: missing sub-ids ['12.3', '12.5', '12.6', '12.9'] (gaps in sequence; may be intentional)",
+      "categories present: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12]; absent from 1..12: [10]"
+    ],
+    "notes": [
+      "Legacy project folders under assets/images/projects/ (outside ds16) are kept as separate collections; no mapping to ds16 IDs is inferred.",
+      "Project JS database was NOT used; metadata (names, clients, locations) intentionally not inferred.",
+      "Mapping between ds16 ids, legacy folders and project-tiles is unverified and must be confirmed later."
+    ],
+    "identical_content_across_paths": [
+      [
+        "assets/images/projects/ds16/1.1/cover-1.1-ambazari.jpg",
+        "assets/images/project-tiles/1.1-ambazari.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/1.2/cover-1.2-food-court.jpg",
+        "assets/images/project-tiles/1.2-food-court.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/2.1/0-balaji-banquets.jpg",
+        "assets/images/projects/ds16/2.1/cover-2.1-balaji-banquet.jpg",
+        "assets/images/project-tiles/2.1-balaji-banquet.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/2.2/cover-2.2-babasaheb-ambedkar-bhavan.jpg",
+        "assets/images/project-tiles/1.3-babasaheb-ambedkar-bhavan.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/3.1/cover-3.1-balaji-multiplex.jpg",
+        "assets/images/project-tiles/3.1-balaji-multiplex.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/4.1/cover-4.1-hotel-galaxy.jpg",
+        "assets/images/project-tiles/4.1-hotel-galaxy.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/4.2/cover-4.2-dwarka-garden-restaurant.jpg",
+        "assets/images/project-tiles/4.2-dwarka-garden-restaurant.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/4.3/cover-4.3-caribean-sand-futala.jpeg",
+        "assets/images/projects/caribean-sand/cover.jpeg"
+      ],
+      [
+        "assets/images/projects/ds16/5.1/1-489541194-2831062810409083-4905705341976325284-n-1-.jpg",
+        "assets/images/projects/ds16/5.1/2-489541194-2831062810409083-4905705341976325284-n.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/5.1/3-489679178-2831062603742437-6929320972906489891-n.jpg",
+        "assets/images/projects/ds16/5.1/cover-5.1-tadoba-resort.jpg",
+        "assets/images/project-tiles/5.1-tadoba-resort.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/5.2/cover-5.2-ramtek-mansar.jpg",
+        "assets/images/project-tiles/5.2-ramtek-mansar.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/6.1/8-20250410-114945.jpg",
+        "assets/images/projects/ds16/6.1/cover-6.1-yashoda-public-school.jpg",
+        "assets/images/project-tiles/6.1-yashoda-public-school.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/8.1/cover-8.1-dr.-vikas-bhute.jpg",
+        "assets/images/project-tiles/8.1-dr.-vikas-bhute.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/8.2/cover-8.2-numbhorkar.jpg",
+        "assets/images/project-tiles/8.2-numbhorkar.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/9.1/cover-9.1-swami-pride-apartments.jpg",
+        "assets/images/project-tiles/9.1-swami-pride-apartments.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/9.2/cover-9.2-pratap-nagar-apartment.jpg",
+        "assets/images/project-tiles/9.2-pratap-nagar-apartment.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/9.4/cover-9.4-friends-colony.jpg",
+        "assets/images/project-tiles/9.4-friends-colony.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.1/cover-11.1-dr.-sachin-patil.jpg",
+        "assets/images/project-tiles/11.1-dr.-sachin-patil.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.2/cover-11.2-atul-borkar.jpg",
+        "assets/images/project-tiles/11.2-atul-borkar.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.4/cover-11.4-ghatole-residence.jpg",
+        "assets/images/project-tiles/11.4-ghatole-residence.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.5/cover-11.5-rajesh-gorle.jpg",
+        "assets/images/project-tiles/11.5-rajesh-gorle.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.6/cover-11.6-raju-kotewar.jpg",
+        "assets/images/project-tiles/11.6-raju-kotewar.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.7/cover-11.7-sulekha-tai-kumbhare.jpg",
+        "assets/images/project-tiles/11.7-sulekha-tai-kumbhare.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.8/cover-11.8-ad-motwani.jpg",
+        "assets/images/project-tiles/11.8-ad-motwani.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.9/cover-11.9-abhishek.jpg",
+        "assets/images/project-tiles/11.9-abhishek.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.10/cover-11.10-babbu-sheikh.jpg",
+        "assets/images/project-tiles/11.10-babbu-sheikh.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.12/cover-11.12-tushar-shelke.jpg",
+        "assets/images/project-tiles/11.12-tushar-shelke.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.13/cover-11.13-rajesh-ghangane.jpg",
+        "assets/images/project-tiles/11.13-rajesh-ghangane.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/11.14/cover-11.14-ajay-sard.jpg",
+        "assets/images/project-tiles/11.14-ajay-sard.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/12.2/0-bedroom.jpg",
+        "assets/images/projects/ds16/12.2/cover-12.2-chandrakant-yenurkar.jpg",
+        "assets/images/project-tiles/12.2-chandrakant-yenurkar.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/12.4/0-living-room.jpg",
+        "assets/images/projects/ds16/12.4/cover-12.4-hemant-balekar.jpg",
+        "assets/images/project-tiles/12.4-hemant-balekar.jpg"
+      ],
+      [
+        "assets/images/projects/ds16/12.8/cover-12.8-kriims-hospital.jpg",
+        "assets/images/project-tiles/7.1-kriims-hospital.jpg"
+      ],
+      [
+        "assets/images/projects/abhishek/abhishek-1.jpg",
+        "assets/images/projects/abhishek-singh/singh-1.jpg"
+      ],
+      [
+        "assets/images/projects/balaji-multiplex/multiplex-1.jpg",
+        "assets/images/projects/balaji-multiplex/multiplex-3.jpg"
+      ],
+      [
+        "assets/images/projects/nimbhorkar-farmhouse/nimbhorkar-1.jpg",
+        "assets/images/projects/nimbhorkar-interior/nimbhorkar-1.jpg"
+      ],
+      [
+        "assets/images/projects/nimbhorkar-farmhouse/nimbhorkar-2.jpg",
+        "assets/images/projects/nimbhorkar-interior/nimbhorkar-2.jpg"
+      ]
+    ]
+  },
+  "ds16_projects": [
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "1.1",
+      "folder_path": "assets/images/projects/ds16/1.1",
+      "file_count": 8,
+      "total_size_bytes": 46527592,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/1.1/cover-1.1-ambazari.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-frames-1-photo.jpg",
+          "path": "assets/images/projects/ds16/1.1/0-frames-1-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7569918,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "c4b810c4a57088500f6afc705d7ebfee1862259fb45726f404c4c892e3ec3d35"
+        },
+        {
+          "filename": "1-frames-11-photo.jpg",
+          "path": "assets/images/projects/ds16/1.1/1-frames-11-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7522785,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "0682bdaa9a74b270a8b44a7ca50bc8ce531e6fb01df196e4bc0f8e0e94a5fd5f"
+        },
+        {
+          "filename": "2-frames-19-photo.jpg",
+          "path": "assets/images/projects/ds16/1.1/2-frames-19-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 8887368,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "38891097fa43c6af7995c28f709d2bb3bd339caa52ac24bc5c09413d2c688a72"
+        },
+        {
+          "filename": "3-frames-20-photo.jpg",
+          "path": "assets/images/projects/ds16/1.1/3-frames-20-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5164021,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "3e5072a66ea57e7e5e6969cfe73d3341b61590758094f93f7401bb468f00ff77"
+        },
+        {
+          "filename": "4-frames-24-photo.jpg",
+          "path": "assets/images/projects/ds16/1.1/4-frames-24-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1055050,
+          "dimensions": {
+            "width": 1280,
+            "height": 720
+          },
+          "sha256": "c3d4734d033dd86352dbbe0cd1cb80f8b7de0d33f1d0a3079ae0cea21288c589"
+        },
+        {
+          "filename": "5-frames-7-photo.jpg",
+          "path": "assets/images/projects/ds16/1.1/5-frames-7-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7671967,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "4f9a2fc16fbf344cd8fb5d27830a1731d7142419d1709870bc7c49b8a1f0f2c9"
+        },
+        {
+          "filename": "6-frames-8-photo.jpg",
+          "path": "assets/images/projects/ds16/1.1/6-frames-8-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7513265,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "a9510d3e84764a705af197e83065c905d99ffa4ace2962b85ae9cf04a4fc0dad"
+        },
+        {
+          "filename": "cover-1.1-ambazari.jpg",
+          "path": "assets/images/projects/ds16/1.1/cover-1.1-ambazari.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1143218,
+          "dimensions": {
+            "width": 1579,
+            "height": 2160
+          },
+          "sha256": "deecff031bbf91ab2cbd7a5d6fd939ab833937ba5283d9971d259a806ce7284b"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "1.2",
+      "folder_path": "assets/images/projects/ds16/1.2",
+      "file_count": 8,
+      "total_size_bytes": 39084663,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/1.2/cover-1.2-food-court.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-combines-foor-court.jpg",
+          "path": "assets/images/projects/ds16/1.2/0-combines-foor-court.jpg",
+          "extension": ".jpg",
+          "size_bytes": 11914300,
+          "dimensions": {
+            "width": 3508,
+            "height": 4440
+          },
+          "sha256": "e97e7c171adc0acdd477d15fe1095fa20fa8d368efdc86b4611aac89c921709d"
+        },
+        {
+          "filename": "1-food-court-final-10-photo-copy.jpg",
+          "path": "assets/images/projects/ds16/1.2/1-food-court-final-10-photo-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6952295,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "09f1f5a63940dd2a537e9bdbb9f842d1ad2b36799bec36059723a3b01ec8526c"
+        },
+        {
+          "filename": "2-food-court-final-4-photo.jpg",
+          "path": "assets/images/projects/ds16/1.2/2-food-court-final-4-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2041744,
+          "dimensions": {
+            "width": 1920,
+            "height": 1080
+          },
+          "sha256": "18455b961fd9ca2c45ab68d3db75c0aa3866d708494a8ca1deb38cab616c6410"
+        },
+        {
+          "filename": "3-food-court-final-5-photo-copy.jpg",
+          "path": "assets/images/projects/ds16/1.2/3-food-court-final-5-photo-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2313620,
+          "dimensions": {
+            "width": 1920,
+            "height": 1080
+          },
+          "sha256": "f1392917c3546d349b1e45d27f791f9092165cb0abdc24bafc06425bf9c566df"
+        },
+        {
+          "filename": "4-food-court-final-7-photo.jpg",
+          "path": "assets/images/projects/ds16/1.2/4-food-court-final-7-photo.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2025503,
+          "dimensions": {
+            "width": 1920,
+            "height": 1080
+          },
+          "sha256": "40b1d67c891c6906b605d2d82b67d18e402df5c4cad3612355209dcdb7535363"
+        },
+        {
+          "filename": "5-food-court-final-8-photo-copy.jpg",
+          "path": "assets/images/projects/ds16/1.2/5-food-court-final-8-photo-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6221106,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "d97d955ce0099f2e5b9a22e205e9db0b1c6ce19939fa100ec9a82b074f8a9225"
+        },
+        {
+          "filename": "6-food-court-final-9-photo-copy.jpg",
+          "path": "assets/images/projects/ds16/1.2/6-food-court-final-9-photo-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6627960,
+          "dimensions": {
+            "width": 3840,
+            "height": 2160
+          },
+          "sha256": "26ebce835eb80093e9534eb64922200a08cc9708c2f275241e9691cc6a4e9f92"
+        },
+        {
+          "filename": "cover-1.2-food-court.jpg",
+          "path": "assets/images/projects/ds16/1.2/cover-1.2-food-court.jpg",
+          "extension": ".jpg",
+          "size_bytes": 988135,
+          "dimensions": {
+            "width": 2909,
+            "height": 1531
+          },
+          "sha256": "7f2e4575ccdb4a9dacab6a946ee27ba8beacab0f2163102734ecb9112e214896"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "2.1",
+      "folder_path": "assets/images/projects/ds16/2.1",
+      "file_count": 3,
+      "total_size_bytes": 6808166,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/2.1/cover-2.1-balaji-banquet.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-balaji-banquets.jpg",
+          "path": "assets/images/projects/ds16/2.1/0-balaji-banquets.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3174798,
+          "dimensions": {
+            "width": 3508,
+            "height": 2869
+          },
+          "sha256": "7e7475a7ebd33928a8be8a2f7ccef4539743838926acd4966daee0dfaeb3ccd7"
+        },
+        {
+          "filename": "1-balaji-banquets-01.jpg",
+          "path": "assets/images/projects/ds16/2.1/1-balaji-banquets-01.jpg",
+          "extension": ".jpg",
+          "size_bytes": 458570,
+          "dimensions": {
+            "width": 1334,
+            "height": 600
+          },
+          "sha256": "0661adb539f4a6b00926c77d6fc6bb823198f4210720a016e04f0165bd8089f1"
+        },
+        {
+          "filename": "cover-2.1-balaji-banquet.jpg",
+          "path": "assets/images/projects/ds16/2.1/cover-2.1-balaji-banquet.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3174798,
+          "dimensions": {
+            "width": 3508,
+            "height": 2869
+          },
+          "sha256": "7e7475a7ebd33928a8be8a2f7ccef4539743838926acd4966daee0dfaeb3ccd7"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "2.2",
+      "folder_path": "assets/images/projects/ds16/2.2",
+      "file_count": 5,
+      "total_size_bytes": 18836663,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/2.2/cover-2.2-babasaheb-ambedkar-bhavan.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-hall-cam01-copy.jpg",
+          "path": "assets/images/projects/ds16/2.2/0-hall-cam01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3410801,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "b8bf4cf7962ba069fd3f3d202fe5f9604af0aa8900b3c7ae91c2e4bac376b8fb"
+        },
+        {
+          "filename": "1-hall-cam01-combine.jpg",
+          "path": "assets/images/projects/ds16/2.2/1-hall-cam01-combine.jpg",
+          "extension": ".jpg",
+          "size_bytes": 8252308,
+          "dimensions": {
+            "width": 3508,
+            "height": 4440
+          },
+          "sha256": "d3842be9952c1835828d73f5b84b5dcdcf6be800b3ae32a0629ed2f8f524b71d"
+        },
+        {
+          "filename": "2-hall-cam02-copy.jpg",
+          "path": "assets/images/projects/ds16/2.2/2-hall-cam02-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3441760,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "79326f6fb6804dfb7aa4b2d6dc5b1d01f16d8aa016d6f32483b4d4aa4335ebe3"
+        },
+        {
+          "filename": "3-hall-cam03-copy.jpg",
+          "path": "assets/images/projects/ds16/2.2/3-hall-cam03-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3256736,
+          "dimensions": {
+            "width": 2734,
+            "height": 1458
+          },
+          "sha256": "d48b243658338bd684f6d51f0a59fb999354fe4e4c35f990099dafab400d55bf"
+        },
+        {
+          "filename": "cover-2.2-babasaheb-ambedkar-bhavan.jpg",
+          "path": "assets/images/projects/ds16/2.2/cover-2.2-babasaheb-ambedkar-bhavan.jpg",
+          "extension": ".jpg",
+          "size_bytes": 475058,
+          "dimensions": {
+            "width": 2054,
+            "height": 1088
+          },
+          "sha256": "c71ccc1bd175357aa68b76fa3bb67bd18379ce6f18bc967fcb341d95ee66406d"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "3.1",
+      "folder_path": "assets/images/projects/ds16/3.1",
+      "file_count": 3,
+      "total_size_bytes": 7332996,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/3.1/cover-3.1-balaji-multiplex.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-umred-mall-option-01-1-copy.jpg",
+          "path": "assets/images/projects/ds16/3.1/0-umred-mall-option-01-1-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5738675,
+          "dimensions": {
+            "width": 5400,
+            "height": 3600
+          },
+          "sha256": "39d3a9c9bf0c4501e773705f4f9248442ac48ef54acafe746096f0664a457961"
+        },
+        {
+          "filename": "1-umred-mall-option-02-1-copy.jpg",
+          "path": "assets/images/projects/ds16/3.1/1-umred-mall-option-02-1-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 64430,
+          "dimensions": {
+            "width": 736,
+            "height": 552
+          },
+          "sha256": "79b4991683a5d59b7b22aec6085e6684ddb0e3f9c59d1a58faf5da70545ac17f"
+        },
+        {
+          "filename": "cover-3.1-balaji-multiplex.jpg",
+          "path": "assets/images/projects/ds16/3.1/cover-3.1-balaji-multiplex.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1529891,
+          "dimensions": {
+            "width": 4736,
+            "height": 2262
+          },
+          "sha256": "e3f1d44c4017099df16d3ba0a57c391d4f914343079d4f6de20a246c63fc3a8d"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "4.1",
+      "folder_path": "assets/images/projects/ds16/4.1",
+      "file_count": 26,
+      "total_size_bytes": 213425811,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/4.1/cover-4.1-hotel-galaxy.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-banquet.mp4",
+          "path": "assets/images/projects/ds16/4.1/0-banquet.mp4",
+          "extension": ".mp4",
+          "size_bytes": 39584042,
+          "dimensions": null,
+          "sha256": "118f9b62a68ad9a6a17753ef7af6733b73f7d608f752d1e658db3129afd429ce"
+        },
+        {
+          "filename": "1-dsc00660.jpg",
+          "path": "assets/images/projects/ds16/4.1/1-dsc00660.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5559782,
+          "dimensions": {
+            "width": 4056,
+            "height": 2320
+          },
+          "sha256": "bea5cdf408d807cbe93308829bc4886a4d9e7e8c1c5fa60610be517283e137be"
+        },
+        {
+          "filename": "2-dsc00666.jpg",
+          "path": "assets/images/projects/ds16/4.1/2-dsc00666.jpg",
+          "extension": ".jpg",
+          "size_bytes": 9437247,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "b5a59d42f18106421049978e18f17c226918116d72cadf0273147c46d259093c"
+        },
+        {
+          "filename": "3-dsc00677.jpg",
+          "path": "assets/images/projects/ds16/4.1/3-dsc00677.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5578923,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "e3f7dd06f44be7bf10aa21fa94853e07c4f02db1e8247de75e18149e0bc22708"
+        },
+        {
+          "filename": "4-dsc00685.jpg",
+          "path": "assets/images/projects/ds16/4.1/4-dsc00685.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6806911,
+          "dimensions": {
+            "width": 3760,
+            "height": 2832
+          },
+          "sha256": "9724b544539eb935f1b36a843c95389dd6c151ab69c226c4f903c086bbb8a6d2"
+        },
+        {
+          "filename": "5-dsc00690.jpg",
+          "path": "assets/images/projects/ds16/4.1/5-dsc00690.jpg",
+          "extension": ".jpg",
+          "size_bytes": 8272419,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "acc20935c63c95684a239437e67d2b13da4c28306c01129295b5734f0d54c02d"
+        },
+        {
+          "filename": "6-dsc00700.jpg",
+          "path": "assets/images/projects/ds16/4.1/6-dsc00700.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5811570,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "1765c517d2cf62b7b9b34170d63b8f7bdb6fdfa52953f1c515bf4b58120dda24"
+        },
+        {
+          "filename": "7-dsc00706.jpg",
+          "path": "assets/images/projects/ds16/4.1/7-dsc00706.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5770361,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "4c131326092632da1b277eab8419d3abb2c75ab50d83c3ac0195bbcc2ce9b15d"
+        },
+        {
+          "filename": "8-dsc00711.jpg",
+          "path": "assets/images/projects/ds16/4.1/8-dsc00711.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6150776,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "a8bab6e75df7add2414c57c498348ba05124678bb63db281a9fe22585121a433"
+        },
+        {
+          "filename": "9-dsc00758.jpg",
+          "path": "assets/images/projects/ds16/4.1/9-dsc00758.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6274041,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "a9db43accb7c3f5167074584d8639839b62d5143c457877a993fb8df8e153ff0"
+        },
+        {
+          "filename": "10-dsc00768.jpg",
+          "path": "assets/images/projects/ds16/4.1/10-dsc00768.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5964335,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "a0d50312797f7199aaf8f9acc02abbbb58fa506d3e975b92fc28bf22e3190986"
+        },
+        {
+          "filename": "11-dsc00774.jpg",
+          "path": "assets/images/projects/ds16/4.1/11-dsc00774.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6140085,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "ed595defc2494abcc0688f8a39d0280486d970c1a7b39ad093bc1ca2056889e0"
+        },
+        {
+          "filename": "12-dsc00780.jpg",
+          "path": "assets/images/projects/ds16/4.1/12-dsc00780.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4570258,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "fcf3f5dd47794bd57cb1e108f3940d502953b3a70c47b224fdcd1c87ad886284"
+        },
+        {
+          "filename": "13-dsc00852.jpg",
+          "path": "assets/images/projects/ds16/4.1/13-dsc00852.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7152415,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "eca22983b597b286ab3cd22337c8c15bf0f590bfef6e87e3865c5ae72dbada8f"
+        },
+        {
+          "filename": "14-dsc00864.jpg",
+          "path": "assets/images/projects/ds16/4.1/14-dsc00864.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6128851,
+          "dimensions": {
+            "width": 4240,
+            "height": 2832
+          },
+          "sha256": "f1c12cd0966e5611b04bdb91ad9d750ce2a3d7e84519d44fbf7249504648a8f4"
+        },
+        {
+          "filename": "15-dsc04968.jpg",
+          "path": "assets/images/projects/ds16/4.1/15-dsc04968.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4790201,
+          "dimensions": {
+            "width": 3936,
+            "height": 2216
+          },
+          "sha256": "458d7b1ae9787302ec89572c1a9d57fd9e27ecd7bc129a44cce941c53043ddb8"
+        },
+        {
+          "filename": "16-dsc05003-recovered.jpg",
+          "path": "assets/images/projects/ds16/4.1/16-dsc05003-recovered.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4058791,
+          "dimensions": {
+            "width": 2649,
+            "height": 2216
+          },
+          "sha256": "aa4eb73facdd7b8f520604c311c84a0a73aa9eafb5602b8bb1130f2fe986771b"
+        },
+        {
+          "filename": "17-dsc05068.jpg",
+          "path": "assets/images/projects/ds16/4.1/17-dsc05068.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4821368,
+          "dimensions": {
+            "width": 3936,
+            "height": 2216
+          },
+          "sha256": "dccdb7a02cacb247a056bed8c62761bd69820c047556fb0a9223adc6bc1f5bcb"
+        },
+        {
+          "filename": "18-dsc05070.jpg",
+          "path": "assets/images/projects/ds16/4.1/18-dsc05070.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3456972,
+          "dimensions": {
+            "width": 3936,
+            "height": 2216
+          },
+          "sha256": "c1b8f84c42be477019303621527d7e977d14fd789e21e20c78ea2818a186bc60"
+        },
+        {
+          "filename": "19-dsc05075.jpg",
+          "path": "assets/images/projects/ds16/4.1/19-dsc05075.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4493840,
+          "dimensions": {
+            "width": 3936,
+            "height": 2216
+          },
+          "sha256": "b5aa7651bc376a1f12489d3a01bfb45c1589abefcc11b8b090b1220321f366c4"
+        },
+        {
+          "filename": "20-dsc05184.jpg",
+          "path": "assets/images/projects/ds16/4.1/20-dsc05184.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3074488,
+          "dimensions": {
+            "width": 3936,
+            "height": 2216
+          },
+          "sha256": "6574640f1776d5ed38fa3b645c00d842998e101a6b290a323f15dd60405e7841"
+        },
+        {
+          "filename": "21-dsc05274.jpg",
+          "path": "assets/images/projects/ds16/4.1/21-dsc05274.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4287561,
+          "dimensions": {
+            "width": 3936,
+            "height": 2216
+          },
+          "sha256": "4e25907b8ecf7fe20b8d287c99e8a4209879749ffcfd5dd1a666114aeaf0ae0a"
+        },
+        {
+          "filename": "22-galaxy-day-shoot.mp4",
+          "path": "assets/images/projects/ds16/4.1/22-galaxy-day-shoot.mp4",
+          "extension": ".mp4",
+          "size_bytes": 40392039,
+          "dimensions": null,
+          "sha256": "549d70918fb403d453fdc86e969daab3cb4604319224ac45afee39cb7a2d8408"
+        },
+        {
+          "filename": "23-whatsapp-video-2025-03-28-at-11.05.14-896cfb3e.mp4",
+          "path": "assets/images/projects/ds16/4.1/23-whatsapp-video-2025-03-28-at-11.05.14-896cfb3e.mp4",
+          "extension": ".mp4",
+          "size_bytes": 7080202,
+          "dimensions": null,
+          "sha256": "5086c42878e8d0b4af81caa2abc6320c5bbea2cf442acf0e33732e2bb9ac25cc"
+        },
+        {
+          "filename": "24-whatsapp-video-2025-03-28-at-11.12.53-c9b2ae1f.mp4",
+          "path": "assets/images/projects/ds16/4.1/24-whatsapp-video-2025-03-28-at-11.12.53-c9b2ae1f.mp4",
+          "extension": ".mp4",
+          "size_bytes": 7089035,
+          "dimensions": null,
+          "sha256": "0a36debca422da948b330a5f1b5b197ca97f8038cc2ec1fbfa8b2e7776ab4b05"
+        },
+        {
+          "filename": "cover-4.1-hotel-galaxy.jpg",
+          "path": "assets/images/projects/ds16/4.1/cover-4.1-hotel-galaxy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 679298,
+          "dimensions": {
+            "width": 1460,
+            "height": 2216
+          },
+          "sha256": "30640028e7d799bc8a362c89a201b71d981e97417f071142821dd903fb236aa0"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "4.2",
+      "folder_path": "assets/images/projects/ds16/4.2",
+      "file_count": 5,
+      "total_size_bytes": 2978552,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/4.2/cover-4.2-dwarka-garden-restaurant.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-311498363-480282000815824-5758579133910203784-n.jpg",
+          "path": "assets/images/projects/ds16/4.2/0-311498363-480282000815824-5758579133910203784-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 785446,
+          "dimensions": {
+            "width": 2048,
+            "height": 1536
+          },
+          "sha256": "f0bcd7821fe77b7472583547ff9f54b6b26e4c6c39521a9b63b155dd9088b26b"
+        },
+        {
+          "filename": "1-311643163-480281660815858-2541020538605131211-n.jpg",
+          "path": "assets/images/projects/ds16/4.2/1-311643163-480281660815858-2541020538605131211-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 632485,
+          "dimensions": {
+            "width": 2048,
+            "height": 1536
+          },
+          "sha256": "e478270d1035d0853bdaaeabfd1902ebc6cc95d36c743a6932c66ff72e7e31be"
+        },
+        {
+          "filename": "2-311681841-480282757482415-4597399100938628534-n.jpg",
+          "path": "assets/images/projects/ds16/4.2/2-311681841-480282757482415-4597399100938628534-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 603084,
+          "dimensions": {
+            "width": 2048,
+            "height": 1536
+          },
+          "sha256": "6767ca337a35f9cb3c33a2e409b91e61f4d51f768ddeb157905af3cd1fca59a2"
+        },
+        {
+          "filename": "3-311772289-480282210815803-8474022931299440985-n.jpg",
+          "path": "assets/images/projects/ds16/4.2/3-311772289-480282210815803-8474022931299440985-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 213112,
+          "dimensions": {
+            "width": 2048,
+            "height": 1536
+          },
+          "sha256": "064802538280848438747a964a6c36d35f0bf099b9afa168d0b197abacdd6c1f"
+        },
+        {
+          "filename": "cover-4.2-dwarka-garden-restaurant.jpg",
+          "path": "assets/images/projects/ds16/4.2/cover-4.2-dwarka-garden-restaurant.jpg",
+          "extension": ".jpg",
+          "size_bytes": 744425,
+          "dimensions": {
+            "width": 1765,
+            "height": 1120
+          },
+          "sha256": "09a77e002e5b9dfba00f52038054bf153f3cd39f91c1d6b4734ee4c313006822"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "4.3",
+      "folder_path": "assets/images/projects/ds16/4.3",
+      "file_count": 4,
+      "total_size_bytes": 3908974,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/4.3/cover-4.3-caribean-sand-futala.jpeg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-futala-lake-2-photo.jpg.jpeg",
+          "path": "assets/images/projects/ds16/4.3/0-futala-lake-2-photo.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 1735865,
+          "dimensions": {
+            "width": 1920,
+            "height": 1276
+          },
+          "sha256": "ea954b93fe608ac24a2e37ef958d6d5b859b72b89d9d96287f8cc3c03426210e"
+        },
+        {
+          "filename": "1-futala-lake-4-photo.jpg.jpeg",
+          "path": "assets/images/projects/ds16/4.3/1-futala-lake-4-photo.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 1868178,
+          "dimensions": {
+            "width": 1920,
+            "height": 1080
+          },
+          "sha256": "52c6c5e83a98558c996a0fce7934802afc27737215d7450185ca56cb99c3d54e"
+        },
+        {
+          "filename": "2-futala-lake-8-photo.jpg.jpeg",
+          "path": "assets/images/projects/ds16/4.3/2-futala-lake-8-photo.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 85799,
+          "dimensions": {
+            "width": 1920,
+            "height": 1076
+          },
+          "sha256": "490bd89fd7b973b6f46973bf8702b4f61f0f89e4730f34597f1028c268ad59be"
+        },
+        {
+          "filename": "cover-4.3-caribean-sand-futala.jpeg",
+          "path": "assets/images/projects/ds16/4.3/cover-4.3-caribean-sand-futala.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 219132,
+          "dimensions": {
+            "width": 1443,
+            "height": 526
+          },
+          "sha256": "84c7aff72a3fe444be62902acef8f7027747656e59318ee7e5ef7b3e0abd233a"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "5.1",
+      "folder_path": "assets/images/projects/ds16/5.1",
+      "file_count": 11,
+      "total_size_bytes": 4656570,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/5.1/cover-5.1-tadoba-resort.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-489478719-2831062747075756-2571211682221207556-n.jpg",
+          "path": "assets/images/projects/ds16/5.1/0-489478719-2831062747075756-2571211682221207556-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 97285,
+          "dimensions": {
+            "width": 544,
+            "height": 1152
+          },
+          "sha256": "11cafac8d34fb23f34d430aa8f44cb24988e762ae9dc01a4defcb3876b9b743a"
+        },
+        {
+          "filename": "1-489541194-2831062810409083-4905705341976325284-n-1-.jpg",
+          "path": "assets/images/projects/ds16/5.1/1-489541194-2831062810409083-4905705341976325284-n-1-.jpg",
+          "extension": ".jpg",
+          "size_bytes": 192944,
+          "dimensions": {
+            "width": 755,
+            "height": 1599
+          },
+          "sha256": "4d179196aeb7abbcb9b653fd81673b1368fa7a7cf858410573e0d8402a5d7ff8"
+        },
+        {
+          "filename": "2-489541194-2831062810409083-4905705341976325284-n.jpg",
+          "path": "assets/images/projects/ds16/5.1/2-489541194-2831062810409083-4905705341976325284-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 192944,
+          "dimensions": {
+            "width": 755,
+            "height": 1599
+          },
+          "sha256": "4d179196aeb7abbcb9b653fd81673b1368fa7a7cf858410573e0d8402a5d7ff8"
+        },
+        {
+          "filename": "3-489679178-2831062603742437-6929320972906489891-n.jpg",
+          "path": "assets/images/projects/ds16/5.1/3-489679178-2831062603742437-6929320972906489891-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 124523,
+          "dimensions": {
+            "width": 755,
+            "height": 1599
+          },
+          "sha256": "39e583359f180aedd4933a8c8e48ad8df07c6beee6aeca44496aa7772e7e8c06"
+        },
+        {
+          "filename": "4-489702156-2831062553742442-8519386066557038232-n.jpg",
+          "path": "assets/images/projects/ds16/5.1/4-489702156-2831062553742442-8519386066557038232-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 126795,
+          "dimensions": {
+            "width": 755,
+            "height": 1599
+          },
+          "sha256": "30553df06e2fd606a36d75d705b991dfba216b4d54c0e83e4f2548d1fc4693bd"
+        },
+        {
+          "filename": "5-489855608-2831062803742417-5702890439397535018-n.jpg",
+          "path": "assets/images/projects/ds16/5.1/5-489855608-2831062803742417-5702890439397535018-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 69344,
+          "dimensions": {
+            "width": 544,
+            "height": 1152
+          },
+          "sha256": "89a5b9049745d1d1d4203f8c2f57ab6b09f7cf197a755d6fe5bf09eae2e17e88"
+        },
+        {
+          "filename": "6-489916928-2831062883742409-576660402900729824-n.jpg",
+          "path": "assets/images/projects/ds16/5.1/6-489916928-2831062883742409-576660402900729824-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 124552,
+          "dimensions": {
+            "width": 1599,
+            "height": 755
+          },
+          "sha256": "0c04347d9f947ce0e36261184e3ac814b691f851b8db4907c16b7a85fcbda5af"
+        },
+        {
+          "filename": "7-490301544-2831062537075777-7339680263831801834-n.jpg",
+          "path": "assets/images/projects/ds16/5.1/7-490301544-2831062537075777-7339680263831801834-n.jpg",
+          "extension": ".jpg",
+          "size_bytes": 172935,
+          "dimensions": {
+            "width": 755,
+            "height": 1599
+          },
+          "sha256": "29888f17577627528fe5ab0018e66d482a2002b20b78bac4026d08d229dba60e"
+        },
+        {
+          "filename": "8-tadoba-copy.jpg",
+          "path": "assets/images/projects/ds16/5.1/8-tadoba-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1498608,
+          "dimensions": {
+            "width": 5400,
+            "height": 1950
+          },
+          "sha256": "86be411067343cfd722c490bf51d4f456b9829611c78544fb28a50905af07c65"
+        },
+        {
+          "filename": "9-tadoba.jpg",
+          "path": "assets/images/projects/ds16/5.1/9-tadoba.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1932117,
+          "dimensions": {
+            "width": 3508,
+            "height": 2869
+          },
+          "sha256": "da78d1eab70d4d94734dd4bdb6f3cb684c69f51636d30d59595b1426057b2b0c"
+        },
+        {
+          "filename": "cover-5.1-tadoba-resort.jpg",
+          "path": "assets/images/projects/ds16/5.1/cover-5.1-tadoba-resort.jpg",
+          "extension": ".jpg",
+          "size_bytes": 124523,
+          "dimensions": {
+            "width": 755,
+            "height": 1599
+          },
+          "sha256": "39e583359f180aedd4933a8c8e48ad8df07c6beee6aeca44496aa7772e7e8c06"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "5.2",
+      "folder_path": "assets/images/projects/ds16/5.2",
+      "file_count": 14,
+      "total_size_bytes": 53999524,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/5.2/cover-5.2-ramtek-mansar.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-11.jpg",
+          "path": "assets/images/projects/ds16/5.2/0-11.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3427014,
+          "dimensions": {
+            "width": 3508,
+            "height": 2869
+          },
+          "sha256": "8128aab9c78ab062f21b8cbdc1335dba3221704bba1b41d5c3e4ab1e5041fd5f"
+        },
+        {
+          "filename": "1-club-cam-01-copy.jpg",
+          "path": "assets/images/projects/ds16/5.2/1-club-cam-01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2693653,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "5a343076b52056a860d9509cf97d0a84908e61871b0fa199285575f648250179"
+        },
+        {
+          "filename": "2-club-cam-02-copy.jpg",
+          "path": "assets/images/projects/ds16/5.2/2-club-cam-02-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2901312,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "56b6a9678e122f82af7ebd0521e8081244dc2089ded7c676f1581e853e137d65"
+        },
+        {
+          "filename": "3-club-cam-03-copy.jpg",
+          "path": "assets/images/projects/ds16/5.2/3-club-cam-03-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2274577,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "ab49c3d2385b78e61f8dda2cb453247b2df457620594bcee0d0c499eeccbe160"
+        },
+        {
+          "filename": "4-club-cam-04-copy.jpg",
+          "path": "assets/images/projects/ds16/5.2/4-club-cam-04-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2189813,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "7cf89df62d62a0a54d4d620edf1cb2dc322aa7bf2ec7e9e934060e7389ccc9b7"
+        },
+        {
+          "filename": "5-hotel-unit-cam01.jpg",
+          "path": "assets/images/projects/ds16/5.2/5-hotel-unit-cam01.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3713080,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "6a9ef6a6c40aac6feae61768e504240770dedb6e92c18e2e8c28f3f45f819c2a"
+        },
+        {
+          "filename": "6-hotel-unit-cam02.jpg",
+          "path": "assets/images/projects/ds16/5.2/6-hotel-unit-cam02.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3717025,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "cad4634c79926278b004b8badf838f71944653fd660831910c36ec183a28a3f1"
+        },
+        {
+          "filename": "7-studio-cam02-01.jpg",
+          "path": "assets/images/projects/ds16/5.2/7-studio-cam02-01.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4884971,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "c19fe462132ea031abf5dcad9095e7065f53e4a8583cc6a8fb79fa40b0d566b4"
+        },
+        {
+          "filename": "8-studio-cam03.jpg",
+          "path": "assets/images/projects/ds16/5.2/8-studio-cam03.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4088724,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "491c93b1d1601cf4b5963078b4f6b1239b779e0ea609ec35c62465c1e33e3bf6"
+        },
+        {
+          "filename": "9-studio-cam07.jpg",
+          "path": "assets/images/projects/ds16/5.2/9-studio-cam07.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5136594,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "8413b31b31b665f4aa0995e547354bb432b82b15073021fc7f54e2c0def6c93e"
+        },
+        {
+          "filename": "10-studio-cam09.jpg",
+          "path": "assets/images/projects/ds16/5.2/10-studio-cam09.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5494342,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "c14364bebf3d3ea8c27beda17e6cd6370db5a211241b9ec0414385d275ea1fd4"
+        },
+        {
+          "filename": "11-two-bed-cottage-03.jpg",
+          "path": "assets/images/projects/ds16/5.2/11-two-bed-cottage-03.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7821157,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "e2bb635f6941c4a143a45e772f9533cfa6e2929cbd06d5215752d3e57fae5ee7"
+        },
+        {
+          "filename": "12-two-bed-cottage-03-02-corona-sky.jpg",
+          "path": "assets/images/projects/ds16/5.2/12-two-bed-cottage-03-02-corona-sky.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5141022,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "80f14f30e34bbce703be60ffcd88272fabe26a0a47d9836e6d6592d8e0bf8c20"
+        },
+        {
+          "filename": "cover-5.2-ramtek-mansar.jpg",
+          "path": "assets/images/projects/ds16/5.2/cover-5.2-ramtek-mansar.jpg",
+          "extension": ".jpg",
+          "size_bytes": 516240,
+          "dimensions": {
+            "width": 1926,
+            "height": 794
+          },
+          "sha256": "2378fb5baff5e035f20c71a9de97c7edb91bddac2b07e1a81ea24def0e8d3296"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "6.1",
+      "folder_path": "assets/images/projects/ds16/6.1",
+      "file_count": 11,
+      "total_size_bytes": 18240846,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/6.1/cover-6.1-yashoda-public-school.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-20250407-173428.jpg",
+          "path": "assets/images/projects/ds16/6.1/0-20250407-173428.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2040360,
+          "dimensions": {
+            "width": 3264,
+            "height": 2448
+          },
+          "sha256": "afe60843637fa4c5b87b8a7af297947ebcf1344c0c50e5cfa93515fd923d7d77"
+        },
+        {
+          "filename": "1-20250407-173432.jpg",
+          "path": "assets/images/projects/ds16/6.1/1-20250407-173432.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2024762,
+          "dimensions": {
+            "width": 3264,
+            "height": 2448
+          },
+          "sha256": "31c0f687e802e4201d7f59c345eea252108f397d15e30cfadad413d17185f553"
+        },
+        {
+          "filename": "2-20250407-173438.jpg",
+          "path": "assets/images/projects/ds16/6.1/2-20250407-173438.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2053480,
+          "dimensions": {
+            "width": 3264,
+            "height": 2448
+          },
+          "sha256": "b239be92535e023bf88de765c086ee7bf6c539df389583414bf300206ec33af6"
+        },
+        {
+          "filename": "3-20250410-114741.jpg",
+          "path": "assets/images/projects/ds16/6.1/3-20250410-114741.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2615603,
+          "dimensions": {
+            "width": 4080,
+            "height": 3060
+          },
+          "sha256": "144b751fa56dd49797bc8879af5651805d8eb39c3640974ccd2fda24d6d94b87"
+        },
+        {
+          "filename": "4-20250410-114749.jpg",
+          "path": "assets/images/projects/ds16/6.1/4-20250410-114749.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1648591,
+          "dimensions": {
+            "width": 4080,
+            "height": 1836
+          },
+          "sha256": "4f485c7403720cd3320312e3c2181aa49acc3c0acb8323a538644adecdcdc801"
+        },
+        {
+          "filename": "5-20250410-114758.jpg",
+          "path": "assets/images/projects/ds16/6.1/5-20250410-114758.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1328941,
+          "dimensions": {
+            "width": 3264,
+            "height": 1468
+          },
+          "sha256": "71af38c7038766fade2338602387a8bd5c4ceea2a6fca66b65dce6726f9ad9d1"
+        },
+        {
+          "filename": "6-20250410-114810.jpg",
+          "path": "assets/images/projects/ds16/6.1/6-20250410-114810.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1329614,
+          "dimensions": {
+            "width": 3264,
+            "height": 1468
+          },
+          "sha256": "21041653e0c16c11aa43c77ddd35080090150882707003c152de84c3100f251a"
+        },
+        {
+          "filename": "7-20250410-114834.jpg",
+          "path": "assets/images/projects/ds16/6.1/7-20250410-114834.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1315747,
+          "dimensions": {
+            "width": 3264,
+            "height": 1468
+          },
+          "sha256": "16a009db32a353f133f0aa9ba1c2c99b30b11a10cdc8fd3ea506012001ff8aca"
+        },
+        {
+          "filename": "8-20250410-114945.jpg",
+          "path": "assets/images/projects/ds16/6.1/8-20250410-114945.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1297738,
+          "dimensions": {
+            "width": 3264,
+            "height": 1468
+          },
+          "sha256": "bd09e90a7bc3fca1ab58ea524e61b6ed204c7d0bb3baf419c8227cfe6e1292e0"
+        },
+        {
+          "filename": "9-20250410-114951.jpg",
+          "path": "assets/images/projects/ds16/6.1/9-20250410-114951.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1288272,
+          "dimensions": {
+            "width": 3264,
+            "height": 1468
+          },
+          "sha256": "2fec098c920114f4e89af5428cb6651b085142c8212b8dab91351fd838cbd644"
+        },
+        {
+          "filename": "cover-6.1-yashoda-public-school.jpg",
+          "path": "assets/images/projects/ds16/6.1/cover-6.1-yashoda-public-school.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1297738,
+          "dimensions": {
+            "width": 3264,
+            "height": 1468
+          },
+          "sha256": "bd09e90a7bc3fca1ab58ea524e61b6ed204c7d0bb3baf419c8227cfe6e1292e0"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "7.1",
+      "folder_path": "assets/images/projects/ds16/7.1",
+      "file_count": 2,
+      "total_size_bytes": 5665731,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/7.1/0-gate-cam01.jpg.jpeg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-gate-cam01.jpg.jpeg",
+          "path": "assets/images/projects/ds16/7.1/0-gate-cam01.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 3001406,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "a02b846dce14725ede870264309cab3b65899654b9d3fb30550e952a1fdb975b"
+        },
+        {
+          "filename": "1-gate-cam03.jpg.jpeg",
+          "path": "assets/images/projects/ds16/7.1/1-gate-cam03.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 2664325,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "3f6874f9869e3233541b770bb7cad2c36e241d3501fc0ea399924b2676ce0e2b"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "8.1",
+      "folder_path": "assets/images/projects/ds16/8.1",
+      "file_count": 26,
+      "total_size_bytes": 116487117,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/8.1/cover-8.1-dr.-vikas-bhute.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-bhute-cam-med-01-copy.jpg",
+          "path": "assets/images/projects/ds16/8.1/0-bhute-cam-med-01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4126218,
+          "dimensions": {
+            "width": 3200,
+            "height": 2000
+          },
+          "sha256": "2800cf150874453815220c159a27414ee81d846bb11193798322fda42365ca19"
+        },
+        {
+          "filename": "1-bhute-cam-med-02-copy.jpg",
+          "path": "assets/images/projects/ds16/8.1/1-bhute-cam-med-02-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4381793,
+          "dimensions": {
+            "width": 3200,
+            "height": 2000
+          },
+          "sha256": "d2bfe6bc3069392110b5af7a8737b46ff4f8e9d5e76dd53e2287795b25d7cf9a"
+        },
+        {
+          "filename": "2-bhute-cam-med-03-copy.jpg",
+          "path": "assets/images/projects/ds16/8.1/2-bhute-cam-med-03-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5562380,
+          "dimensions": {
+            "width": 3200,
+            "height": 2000
+          },
+          "sha256": "bd278095c894b12e5d1029dcd79ff3f47f1805a5620720edeea429fe41aaf2d7"
+        },
+        {
+          "filename": "3-img-20250328-wa0019.jpg",
+          "path": "assets/images/projects/ds16/8.1/3-img-20250328-wa0019.jpg",
+          "extension": ".jpg",
+          "size_bytes": 204133,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "0dd5ed1380529e223c474dcee386c4718725febb0c0b46ca64c31385db14e9b0"
+        },
+        {
+          "filename": "4-img-20250328-wa0020.jpg",
+          "path": "assets/images/projects/ds16/8.1/4-img-20250328-wa0020.jpg",
+          "extension": ".jpg",
+          "size_bytes": 220099,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "ab892c258490562b7513410b01c8a4c2eed95de8e1d6580e3a3b672d35b3182e"
+        },
+        {
+          "filename": "5-img-20250328-wa0021.jpg",
+          "path": "assets/images/projects/ds16/8.1/5-img-20250328-wa0021.jpg",
+          "extension": ".jpg",
+          "size_bytes": 226209,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "a61a97fcb9417fa89bffbca5c410a492f304f4618d40c0b66c1c9f8dd7b896d7"
+        },
+        {
+          "filename": "6-img-20250328-wa0022.jpg",
+          "path": "assets/images/projects/ds16/8.1/6-img-20250328-wa0022.jpg",
+          "extension": ".jpg",
+          "size_bytes": 212279,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "ee6dc23d382d667f10e857192b575adda38bc202313575213977e43bc06445cf"
+        },
+        {
+          "filename": "7-img-20250328-wa0023.jpg",
+          "path": "assets/images/projects/ds16/8.1/7-img-20250328-wa0023.jpg",
+          "extension": ".jpg",
+          "size_bytes": 230159,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "4a7f37e70c04ad66e12c357eabffaf92309cfc2e39cd1d2efe4c1f5be50ffbde"
+        },
+        {
+          "filename": "8-img-20250328-wa0024.jpg",
+          "path": "assets/images/projects/ds16/8.1/8-img-20250328-wa0024.jpg",
+          "extension": ".jpg",
+          "size_bytes": 191869,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "9a300868821a490f2dc1fa5c6acc68816ceb061e2f4165ce88f603624bbddc99"
+        },
+        {
+          "filename": "9-img-20250328-wa0025.jpg",
+          "path": "assets/images/projects/ds16/8.1/9-img-20250328-wa0025.jpg",
+          "extension": ".jpg",
+          "size_bytes": 198674,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "62738e154bab02a41e7f7f49032b9c7d471b87f86320001227702f2367760490"
+        },
+        {
+          "filename": "10-img-20250328-wa0026.jpg",
+          "path": "assets/images/projects/ds16/8.1/10-img-20250328-wa0026.jpg",
+          "extension": ".jpg",
+          "size_bytes": 174249,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "ae4428550cbb44ff8eb0d98f6e634f56f6fea411605393c7c53087d6e0edb308"
+        },
+        {
+          "filename": "11-img-20250328-wa0027.jpg",
+          "path": "assets/images/projects/ds16/8.1/11-img-20250328-wa0027.jpg",
+          "extension": ".jpg",
+          "size_bytes": 185133,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "d627ffd82d2843e42828ff19a6e59367ec00876910a6099af2785b94e0db7130"
+        },
+        {
+          "filename": "12-img-20250328-wa0028.jpg",
+          "path": "assets/images/projects/ds16/8.1/12-img-20250328-wa0028.jpg",
+          "extension": ".jpg",
+          "size_bytes": 201078,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "694fa235762c5f81b96d3cae38b8b94a3b12d4b526a44881b619773d14e9bbcb"
+        },
+        {
+          "filename": "13-img-20250328-wa0029.jpg",
+          "path": "assets/images/projects/ds16/8.1/13-img-20250328-wa0029.jpg",
+          "extension": ".jpg",
+          "size_bytes": 186938,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "b3034b549b81b27e617abdfeea7b2e8c07984a7b1827ffb5c0a7c4148e0d9e10"
+        },
+        {
+          "filename": "14-img-20250328-wa0030.jpg",
+          "path": "assets/images/projects/ds16/8.1/14-img-20250328-wa0030.jpg",
+          "extension": ".jpg",
+          "size_bytes": 219248,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "e0727036eb3306cb3fabf6ccd352ad1bc1b7ddb6de660e8c1f5827bd422ecadc"
+        },
+        {
+          "filename": "15-img-20250328-wa0031.jpg",
+          "path": "assets/images/projects/ds16/8.1/15-img-20250328-wa0031.jpg",
+          "extension": ".jpg",
+          "size_bytes": 181502,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "8ec06453bfc8510a4a827aace8bebc7d5d7ffb6982bef8d379086ee85e93c4fd"
+        },
+        {
+          "filename": "16-img-20250328-wa0032.jpg",
+          "path": "assets/images/projects/ds16/8.1/16-img-20250328-wa0032.jpg",
+          "extension": ".jpg",
+          "size_bytes": 227762,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "038d4335f981d773e8fb9351e7f8dd2f1dfeda69b85af87f16683aa8b1a6988b"
+        },
+        {
+          "filename": "17-img-20250328-wa0033.jpg",
+          "path": "assets/images/projects/ds16/8.1/17-img-20250328-wa0033.jpg",
+          "extension": ".jpg",
+          "size_bytes": 302805,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "c9458bb9bbc1e17eafd63799f143407bec3dd6ccd77ea817a48d048cbf9613b7"
+        },
+        {
+          "filename": "18-img-20250328-wa0034.jpg",
+          "path": "assets/images/projects/ds16/8.1/18-img-20250328-wa0034.jpg",
+          "extension": ".jpg",
+          "size_bytes": 300542,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "0091d6d53c61b4b061ab8f5f5833790d6729ec233e26f67a4238385483c6ce55"
+        },
+        {
+          "filename": "19-img-20250328-wa0035.jpg",
+          "path": "assets/images/projects/ds16/8.1/19-img-20250328-wa0035.jpg",
+          "extension": ".jpg",
+          "size_bytes": 205274,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "062cb0766d8ac34ec7bacf1da8ce9e2ecab47b929f08ae3db5c494a7bdfdabb0"
+        },
+        {
+          "filename": "20-img-20250328-wa0036.jpg",
+          "path": "assets/images/projects/ds16/8.1/20-img-20250328-wa0036.jpg",
+          "extension": ".jpg",
+          "size_bytes": 244077,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "9d6ccea40ceaf5a46ccd55694d7bebe7e4990b927165710023a5c85d1616e0a9"
+        },
+        {
+          "filename": "21-img-20250328-wa0037.jpg",
+          "path": "assets/images/projects/ds16/8.1/21-img-20250328-wa0037.jpg",
+          "extension": ".jpg",
+          "size_bytes": 222623,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "9ac968f75127912a7ba3a2b0b7f02fa1da480d4bd1d9a656afd1aee603fc1597"
+        },
+        {
+          "filename": "22-img-20250328-wa0038.jpg",
+          "path": "assets/images/projects/ds16/8.1/22-img-20250328-wa0038.jpg",
+          "extension": ".jpg",
+          "size_bytes": 243814,
+          "dimensions": {
+            "width": 1600,
+            "height": 747
+          },
+          "sha256": "9cb2952832544f648d0c542e17704c0b7afeac504665275e73c0f5ccd527c072"
+        },
+        {
+          "filename": "23-vid-20250328-wa0004.mp4",
+          "path": "assets/images/projects/ds16/8.1/23-vid-20250328-wa0004.mp4",
+          "extension": ".mp4",
+          "size_bytes": 15771180,
+          "dimensions": null,
+          "sha256": "7e082c9ad25ea58306c96c6e0cbc8415c77be894fc3b1ae956ce2a931ab568cc"
+        },
+        {
+          "filename": "24-vid-20250328-wa0008.mp4",
+          "path": "assets/images/projects/ds16/8.1/24-vid-20250328-wa0008.mp4",
+          "extension": ".mp4",
+          "size_bytes": 81295611,
+          "dimensions": null,
+          "sha256": "0bc3f97659de712597e33eba02f5685284b81d1a6996dd9c07e66d6a1dceddc1"
+        },
+        {
+          "filename": "cover-8.1-dr.-vikas-bhute.jpg",
+          "path": "assets/images/projects/ds16/8.1/cover-8.1-dr.-vikas-bhute.jpg",
+          "extension": ".jpg",
+          "size_bytes": 971468,
+          "dimensions": {
+            "width": 3200,
+            "height": 1278
+          },
+          "sha256": "2572189156734cd39afce367bf409898ac9980e397cf500a821ec4e6fbd5e617"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "8.2",
+      "folder_path": "assets/images/projects/ds16/8.2",
+      "file_count": 3,
+      "total_size_bytes": 5291374,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/8.2/cover-8.2-numbhorkar.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-fam-house-11.jpg",
+          "path": "assets/images/projects/ds16/8.2/0-fam-house-11.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2122079,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "fed7a54f883c1d7b5888dabecb713d9887342f7588c5c18b926f9d99a4eaf70d"
+        },
+        {
+          "filename": "1-fam-house-12.jpg",
+          "path": "assets/images/projects/ds16/8.2/1-fam-house-12.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2211815,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "b07185c0714e4d65c2cb955831f7bbb8ff950209b1ca0ca00f4956ab4488c1cc"
+        },
+        {
+          "filename": "cover-8.2-numbhorkar.jpg",
+          "path": "assets/images/projects/ds16/8.2/cover-8.2-numbhorkar.jpg",
+          "extension": ".jpg",
+          "size_bytes": 957480,
+          "dimensions": {
+            "width": 2871,
+            "height": 1417
+          },
+          "sha256": "1277b395231af13d7f39d3a9e1ec45ac186f752a3ec47eb8525698dbca69bc44"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.1",
+      "folder_path": "assets/images/projects/ds16/9.1",
+      "file_count": 5,
+      "total_size_bytes": 20011465,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/9.1/cover-9.1-swami-pride-apartments.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-cam-option2-01-copy.jpg",
+          "path": "assets/images/projects/ds16/9.1/0-cam-option2-01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4949612,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "374a708937a021dfd661e374e7ba107ef8aeca9a18dbffc996fe397dc45190ea"
+        },
+        {
+          "filename": "1-cam-option2-01-day-copy.jpg",
+          "path": "assets/images/projects/ds16/9.1/1-cam-option2-01-day-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4746742,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "7240283ae79ef893ac7a5ce3b3166af59a656fc9cd0da2904a18ba2a370096fe"
+        },
+        {
+          "filename": "2-cam-option2-02-day-copy.jpg",
+          "path": "assets/images/projects/ds16/9.1/2-cam-option2-02-day-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4827887,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "16248445579e1fdbde10017201f44f1097ca599b85e41e552acb8f740d78bce4"
+        },
+        {
+          "filename": "3-cam-option2-02-night-copy.jpg",
+          "path": "assets/images/projects/ds16/9.1/3-cam-option2-02-night-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4929000,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "72aabf1d71f4d79626478a0d8a4f077eb834748066ae41c9d084214f5978b797"
+        },
+        {
+          "filename": "cover-9.1-swami-pride-apartments.jpg",
+          "path": "assets/images/projects/ds16/9.1/cover-9.1-swami-pride-apartments.jpg",
+          "extension": ".jpg",
+          "size_bytes": 558224,
+          "dimensions": {
+            "width": 1121,
+            "height": 2400
+          },
+          "sha256": "ac168b1fea05fc0bb76d88656723ddafb8a306eacde0f88d6d7602e6c8c5f721"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.2",
+      "folder_path": "assets/images/projects/ds16/9.2",
+      "file_count": 3,
+      "total_size_bytes": 9740306,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/9.2/cover-9.2-pratap-nagar-apartment.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-cam-01-option-21-copy.jpg",
+          "path": "assets/images/projects/ds16/9.2/0-cam-01-option-21-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4369047,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "79e1dd44d380e9b60dde4f87844fb76b446fba37086dca3bdd7297871c453ad1"
+        },
+        {
+          "filename": "1-cam-02-option-22-copy.jpg",
+          "path": "assets/images/projects/ds16/9.2/1-cam-02-option-22-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4426724,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "97a1f4033e7243010721abf77dbd3e817225284270a929b69a5e0e736bcc1e9c"
+        },
+        {
+          "filename": "cover-9.2-pratap-nagar-apartment.jpg",
+          "path": "assets/images/projects/ds16/9.2/cover-9.2-pratap-nagar-apartment.jpg",
+          "extension": ".jpg",
+          "size_bytes": 944535,
+          "dimensions": {
+            "width": 1982,
+            "height": 2400
+          },
+          "sha256": "6ef708bd19b5eedba16ad7781d204f080259addfd0cce51a21c8b8fbaadb913d"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.4",
+      "folder_path": "assets/images/projects/ds16/9.4",
+      "file_count": 9,
+      "total_size_bytes": 40418591,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/9.4/cover-9.4-friends-colony.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-view-evening-01-day-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/0-view-evening-01-day-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6798773,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "a530eaf1af9cf5d1a35eb22eee9b40e5743eee24066dcf1972ef27f5a73d8d42"
+        },
+        {
+          "filename": "1-view-evening-02-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/1-view-evening-02-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5228408,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "8b0991d90d1f64d1215be88976ac5bc2fc3e29f0f335894d4d2840914ec85c01"
+        },
+        {
+          "filename": "2-view-evening-021-day-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/2-view-evening-021-day-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4000334,
+          "dimensions": {
+            "width": 2400,
+            "height": 3600
+          },
+          "sha256": "0dbe7b578f82e5696be7e6e189f9f014b3a45526c58b787f334ffe65b5908b39"
+        },
+        {
+          "filename": "3-view-evening-02-day-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/3-view-evening-02-day-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4828823,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "965b5ee6e76d4254921786b413167ad4562405ba1a803be53f5e81d1d14f82f0"
+        },
+        {
+          "filename": "4-view-evening-03-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/4-view-evening-03-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4901065,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "0829f0ed8b96c3d10d58d8b67f93c115188c08028f0ff3f05807e8e06d9f8b6d"
+        },
+        {
+          "filename": "5-view-evening-03-day-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/5-view-evening-03-day-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4924079,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "1efa48bedd53fcba455246d18119aa3b2d4d452a0987e6f77a60441be2604a2b"
+        },
+        {
+          "filename": "6-view-evening-04-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/6-view-evening-04-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4974615,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "012c968a1e7f142d01c49ad34ddd72d75a9590484fc0c1b912c87646e7bb3854"
+        },
+        {
+          "filename": "7-view-evening-05-copy.jpg",
+          "path": "assets/images/projects/ds16/9.4/7-view-evening-05-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 4224611,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "bfd918a3f9dc485a9b370ba445864fef84d8e5b3d73a6a6be33fe87db53a2e3f"
+        },
+        {
+          "filename": "cover-9.4-friends-colony.jpg",
+          "path": "assets/images/projects/ds16/9.4/cover-9.4-friends-colony.jpg",
+          "extension": ".jpg",
+          "size_bytes": 537883,
+          "dimensions": {
+            "width": 1124,
+            "height": 2400
+          },
+          "sha256": "d509614cbac66be5cbff9e78b7bb4f2c1f6031f4df85d9e1cf1ca7964fbc84e6"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.5",
+      "folder_path": "assets/images/projects/ds16/9.5",
+      "file_count": 5,
+      "total_size_bytes": 22746214,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/9.5/0-cam01.jpg.jpeg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-cam01.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.5/0-cam01.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 4672541,
+          "dimensions": {
+            "width": 4000,
+            "height": 2000
+          },
+          "sha256": "b214689f1daaaf70631ca8044147780f625bb9873e2b3dcda92b481375eeac7e"
+        },
+        {
+          "filename": "1-cam01-01.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.5/1-cam01-01.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 4911265,
+          "dimensions": {
+            "width": 4000,
+            "height": 2000
+          },
+          "sha256": "916ac1e2ccaf8104b85856e0fbd87adf6ebffb5f50d64610e27eed587ab3b560"
+        },
+        {
+          "filename": "2-cam05-01.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.5/2-cam05-01.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 4738784,
+          "dimensions": {
+            "width": 4000,
+            "height": 2000
+          },
+          "sha256": "f087b219a7c3fb9c128cbf945c011aa4f36dab1b963a9a34b2f1238d03220292"
+        },
+        {
+          "filename": "3-cam07-01.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.5/3-cam07-01.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 4586123,
+          "dimensions": {
+            "width": 4000,
+            "height": 2000
+          },
+          "sha256": "582c551bd66a0855a2afe9c9b7d4e05f7ab32634a28465267a7f84d87084684d"
+        },
+        {
+          "filename": "4-gate-cam02.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.5/4-gate-cam02.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 3837501,
+          "dimensions": {
+            "width": 4000,
+            "height": 2000
+          },
+          "sha256": "8328714de573c9c1c7046d431a32199618cb96feb9f29d661bf06ec6f221041b"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.6",
+      "folder_path": "assets/images/projects/ds16/9.6",
+      "file_count": 2,
+      "total_size_bytes": 14366092,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/9.6/0-pipri-51-cam01.jpg.jpeg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-pipri-51-cam01.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.6/0-pipri-51-cam01.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 7074867,
+          "dimensions": {
+            "width": 5400,
+            "height": 3600
+          },
+          "sha256": "e2e39034abb3155ff81ee8b8aa6918f73df43e910392c442699b7bfb8b68466c"
+        },
+        {
+          "filename": "1-pipri-51-cam02.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.6/1-pipri-51-cam02.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 7291225,
+          "dimensions": {
+            "width": 5400,
+            "height": 3600
+          },
+          "sha256": "f8dd0b1d36f8084fd6c1f70b3143aac7e49788bbc407980c356ddb9f2f447f00"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.7",
+      "folder_path": "assets/images/projects/ds16/9.7",
+      "file_count": 1,
+      "total_size_bytes": 4383209,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/9.7/0-deshmukh-copy.jpg.jpeg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-deshmukh-copy.jpg.jpeg",
+          "path": "assets/images/projects/ds16/9.7/0-deshmukh-copy.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 4383209,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "f8464db1a4ff01b366224832dd1180aa0f967fd8a79bb9cfd7463243c4518b92"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.1",
+      "folder_path": "assets/images/projects/ds16/11.1",
+      "file_count": 5,
+      "total_size_bytes": 15702392,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.1/cover-11.1-dr.-sachin-patil.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-sachin-patil-before-after.jpg",
+          "path": "assets/images/projects/ds16/11.1/0-sachin-patil-before-after.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7173254,
+          "dimensions": {
+            "width": 3508,
+            "height": 4961
+          },
+          "sha256": "ec6b59fc9bd7275ef0522703c690360c6e987ee7c578b5dcb2db314266998337"
+        },
+        {
+          "filename": "1-sachin-patil.jpg",
+          "path": "assets/images/projects/ds16/11.1/1-sachin-patil.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5089634,
+          "dimensions": {
+            "width": 4128,
+            "height": 3096
+          },
+          "sha256": "29cc89aedc01e596ff71c91aa262908f0d2e6f229a4f56859ff3dc0160ba2b38"
+        },
+        {
+          "filename": "2-sachin-patil-02-cam01-copy.jpg",
+          "path": "assets/images/projects/ds16/11.1/2-sachin-patil-02-cam01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2563921,
+          "dimensions": {
+            "width": 3200,
+            "height": 1600
+          },
+          "sha256": "fe4b393a5d5bda886a8df826f5f847ed059d8a6b4d76904a3254153ceaee9973"
+        },
+        {
+          "filename": "3-sachin-patil-after.jpg",
+          "path": "assets/images/projects/ds16/11.1/3-sachin-patil-after.jpg",
+          "extension": ".jpg",
+          "size_bytes": 365085,
+          "dimensions": {
+            "width": 1040,
+            "height": 492
+          },
+          "sha256": "88b06bfad0961a28b228bd09f2d0a9f766d1523050af403c94780088d2a40335"
+        },
+        {
+          "filename": "cover-11.1-dr.-sachin-patil.jpg",
+          "path": "assets/images/projects/ds16/11.1/cover-11.1-dr.-sachin-patil.jpg",
+          "extension": ".jpg",
+          "size_bytes": 510498,
+          "dimensions": {
+            "width": 1887,
+            "height": 1585
+          },
+          "sha256": "5160a458f9e4d85c749ee1d14b650d9ffde200135c9147616c71df32c48c2524"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.2",
+      "folder_path": "assets/images/projects/ds16/11.2",
+      "file_count": 1,
+      "total_size_bytes": 1034883,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.2/cover-11.2-atul-borkar.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "cover-11.2-atul-borkar.jpg",
+          "path": "assets/images/projects/ds16/11.2/cover-11.2-atul-borkar.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1034883,
+          "dimensions": {
+            "width": 1557,
+            "height": 2416
+          },
+          "sha256": "8f7ed12bce32375cb35affd73a109a69a63bea497adf20026184d1aadefc63d9"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.3",
+      "folder_path": "assets/images/projects/ds16/11.3",
+      "file_count": 6,
+      "total_size_bytes": 7620170,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.3/0-11.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-11.jpg",
+          "path": "assets/images/projects/ds16/11.3/0-11.jpg",
+          "extension": ".jpg",
+          "size_bytes": 180045,
+          "dimensions": {
+            "width": 969,
+            "height": 2048
+          },
+          "sha256": "272ca2663d3e714dcb2af837fef156bc444de97d64428accd8a426f6283888ef"
+        },
+        {
+          "filename": "1-atul-borker-31-final.jpg",
+          "path": "assets/images/projects/ds16/11.3/1-atul-borker-31-final.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6575865,
+          "dimensions": {
+            "width": 3200,
+            "height": 2693
+          },
+          "sha256": "27e4e448c8f24c4d6b048e82f2efeda512d985efe3d8c328f37b1dd830ba8a92"
+        },
+        {
+          "filename": "2-borkar-02.jpg.jpeg",
+          "path": "assets/images/projects/ds16/11.3/2-borkar-02.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 219633,
+          "dimensions": {
+            "width": 2048,
+            "height": 969
+          },
+          "sha256": "26244aa68fc679809386b9f693fbbb19d3c6f02fe3004e5e7f68a7ec1d16b27f"
+        },
+        {
+          "filename": "3-borkar-03.jpg.jpeg",
+          "path": "assets/images/projects/ds16/11.3/3-borkar-03.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 216818,
+          "dimensions": {
+            "width": 969,
+            "height": 2048
+          },
+          "sha256": "24357799e66d76ddf6cf872fd42c876512736e8e59893639d960aa3266b77d88"
+        },
+        {
+          "filename": "4-borkar-05.jpg.jpeg",
+          "path": "assets/images/projects/ds16/11.3/4-borkar-05.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 180703,
+          "dimensions": {
+            "width": 2048,
+            "height": 969
+          },
+          "sha256": "f3b1679e3e6ccf5f033c9f891ff9061e065f0ee3991d05945f24d1821f533d8d"
+        },
+        {
+          "filename": "5-borkar-06.jpg.jpeg",
+          "path": "assets/images/projects/ds16/11.3/5-borkar-06.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 247106,
+          "dimensions": {
+            "width": 969,
+            "height": 2048
+          },
+          "sha256": "d7a39408c70311b1d2ec9116b684ab9fae72c1e26852d5bad6abc41d93450a26"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.4",
+      "folder_path": "assets/images/projects/ds16/11.4",
+      "file_count": 1,
+      "total_size_bytes": 114589,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.4/cover-11.4-ghatole-residence.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "cover-11.4-ghatole-residence.jpg",
+          "path": "assets/images/projects/ds16/11.4/cover-11.4-ghatole-residence.jpg",
+          "extension": ".jpg",
+          "size_bytes": 114589,
+          "dimensions": {
+            "width": 1230,
+            "height": 552
+          },
+          "sha256": "5d62c5fee1579cfed99b43f85f4478637a9961dec6352b4991313d73869e28a5"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.5",
+      "folder_path": "assets/images/projects/ds16/11.5",
+      "file_count": 3,
+      "total_size_bytes": 11225841,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.5/cover-11.5-rajesh-gorle.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-rajesh-gorle-01-copy.jpg",
+          "path": "assets/images/projects/ds16/11.5/0-rajesh-gorle-01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5331609,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "fc52c1ee65e988025740dc8df97bd6e1bbb42760cc47890789e9fd47b2c27104"
+        },
+        {
+          "filename": "1-rajesh-gorle-02-copy.jpg",
+          "path": "assets/images/projects/ds16/11.5/1-rajesh-gorle-02-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5017196,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "d41203dc837ffcbb4e2551b5db5fcded139bec773eb58fe6f8203cd1f69b90cb"
+        },
+        {
+          "filename": "cover-11.5-rajesh-gorle.jpg",
+          "path": "assets/images/projects/ds16/11.5/cover-11.5-rajesh-gorle.jpg",
+          "extension": ".jpg",
+          "size_bytes": 877036,
+          "dimensions": {
+            "width": 2057,
+            "height": 1550
+          },
+          "sha256": "4a96a3a954be83ccdb8c6768b6a30a1da15a82b8411bdc89f5b014b7f8d1bb20"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.6",
+      "folder_path": "assets/images/projects/ds16/11.6",
+      "file_count": 3,
+      "total_size_bytes": 5571083,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.6/cover-11.6-raju-kotewar.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-kotewar-01-copy.jpg",
+          "path": "assets/images/projects/ds16/11.6/0-kotewar-01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2646434,
+          "dimensions": {
+            "width": 2000,
+            "height": 1371
+          },
+          "sha256": "e57ce0cf6a237539f5672afbce96c8b59ea7ef8ffd5fd2886c2fcce738e4470d"
+        },
+        {
+          "filename": "1-kotewar-01.jpg",
+          "path": "assets/images/projects/ds16/11.6/1-kotewar-01.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2212113,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "d0998cc055e130c7536da5d6d0927157c6bf54bc724635193049df4f1aa20bc6"
+        },
+        {
+          "filename": "cover-11.6-raju-kotewar.jpg",
+          "path": "assets/images/projects/ds16/11.6/cover-11.6-raju-kotewar.jpg",
+          "extension": ".jpg",
+          "size_bytes": 712536,
+          "dimensions": {
+            "width": 1718,
+            "height": 2159
+          },
+          "sha256": "eee708e707ae1798a7dee73f7515ed6736cb6f15c54a04f8d96fe5514b5265e6"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.7",
+      "folder_path": "assets/images/projects/ds16/11.7",
+      "file_count": 2,
+      "total_size_bytes": 809655,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.7/cover-11.7-sulekha-tai-kumbhare.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-view.jpg",
+          "path": "assets/images/projects/ds16/11.7/0-view.jpg",
+          "extension": ".jpg",
+          "size_bytes": 691004,
+          "dimensions": {
+            "width": 1257,
+            "height": 534
+          },
+          "sha256": "4e79c945a0a70e97a3a6dfc3d5242993b170e3b98b5996e2560ef37d52c44f63"
+        },
+        {
+          "filename": "cover-11.7-sulekha-tai-kumbhare.jpg",
+          "path": "assets/images/projects/ds16/11.7/cover-11.7-sulekha-tai-kumbhare.jpg",
+          "extension": ".jpg",
+          "size_bytes": 118651,
+          "dimensions": {
+            "width": 795,
+            "height": 452
+          },
+          "sha256": "dc53db7304daebadffa31666cdf08ed3ed63d09a051d5b4694bced3d54c75864"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.8",
+      "folder_path": "assets/images/projects/ds16/11.8",
+      "file_count": 3,
+      "total_size_bytes": 16469272,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.8/cover-11.8-ad-motwani.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-motwani-option-044-cam-01-copy.jpg",
+          "path": "assets/images/projects/ds16/11.8/0-motwani-option-044-cam-01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7950308,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "e2af61a1bf153644ccc037f2d960b98fd4c07b32818d2555242f14332d642d25"
+        },
+        {
+          "filename": "1-motwani-option-044-cam-02-copy.jpg",
+          "path": "assets/images/projects/ds16/11.8/1-motwani-option-044-cam-02-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 7181568,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "09c32943880ac004a83de8f4f449ae4e5940fa4a91908ccc0606f0a1fba88c8d"
+        },
+        {
+          "filename": "cover-11.8-ad-motwani.jpg",
+          "path": "assets/images/projects/ds16/11.8/cover-11.8-ad-motwani.jpg",
+          "extension": ".jpg",
+          "size_bytes": 1337396,
+          "dimensions": {
+            "width": 1754,
+            "height": 2400
+          },
+          "sha256": "41970ee3eec8269734136973c8ed733cbe9e35bb647a6d6529a2e86c96b24e24"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.9",
+      "folder_path": "assets/images/projects/ds16/11.9",
+      "file_count": 2,
+      "total_size_bytes": 4428591,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.9/cover-11.9-abhishek.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-22-day.jpg",
+          "path": "assets/images/projects/ds16/11.9/0-22-day.jpg",
+          "extension": ".jpg",
+          "size_bytes": 3865481,
+          "dimensions": {
+            "width": 3200,
+            "height": 1800
+          },
+          "sha256": "ec2cac27b1e87ee6ea38baafc86c478c55fc4338d14a9d089d9a444d506bc4ff"
+        },
+        {
+          "filename": "cover-11.9-abhishek.jpg",
+          "path": "assets/images/projects/ds16/11.9/cover-11.9-abhishek.jpg",
+          "extension": ".jpg",
+          "size_bytes": 563110,
+          "dimensions": {
+            "width": 1386,
+            "height": 1800
+          },
+          "sha256": "e503acd12375940633bae7cbd5c28922119198e7f2d248909ae519401ede32f9"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.10",
+      "folder_path": "assets/images/projects/ds16/11.10",
+      "file_count": 8,
+      "total_size_bytes": 730945,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.10/cover-11.10-babbu-sheikh.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-00.jpeg",
+          "path": "assets/images/projects/ds16/11.10/0-00.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 86498,
+          "dimensions": {
+            "width": 1280,
+            "height": 622
+          },
+          "sha256": "6e778c84dfe0ead0f4dc6c40c9a632470d339f1f8dd2732ce648a016cfebb0fe"
+        },
+        {
+          "filename": "1-12.jpeg",
+          "path": "assets/images/projects/ds16/11.10/1-12.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 99961,
+          "dimensions": {
+            "width": 1280,
+            "height": 622
+          },
+          "sha256": "a640ecddc34420fb48faf124f6c534b7696e2ed848b4d7c15064ba63bd3ac1c2"
+        },
+        {
+          "filename": "2-13.jpeg",
+          "path": "assets/images/projects/ds16/11.10/2-13.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 94532,
+          "dimensions": {
+            "width": 1280,
+            "height": 622
+          },
+          "sha256": "b38fbab5f40df1cef8893585554d5b65d4d4e691aa841efcc4de5fb02026de1f"
+        },
+        {
+          "filename": "3-14.jpeg",
+          "path": "assets/images/projects/ds16/11.10/3-14.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 152213,
+          "dimensions": {
+            "width": 1280,
+            "height": 836
+          },
+          "sha256": "960b36c22103924d53633d493880e4349e768b10ac0f6724b205ef7c6a035487"
+        },
+        {
+          "filename": "4-17.jpeg",
+          "path": "assets/images/projects/ds16/11.10/4-17.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 81426,
+          "dimensions": {
+            "width": 498,
+            "height": 1024
+          },
+          "sha256": "92dc72d5af9381ac8c921b1cd5eac4982c115b4b9f2a82ddce58d4faf3f85af8"
+        },
+        {
+          "filename": "5-18.jpeg",
+          "path": "assets/images/projects/ds16/11.10/5-18.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 93143,
+          "dimensions": {
+            "width": 575,
+            "height": 1024
+          },
+          "sha256": "95d3a9c96823251224f726436e8a950b097e6360ef713a7774c90e0e44eca9a9"
+        },
+        {
+          "filename": "6-site-pic-after-completion.jpg",
+          "path": "assets/images/projects/ds16/11.10/6-site-pic-after-completion.jpg",
+          "extension": ".jpg",
+          "size_bytes": 57817,
+          "dimensions": {
+            "width": 1280,
+            "height": 622
+          },
+          "sha256": "ade88502d8183dd8efe755d26afc0195d62c323c500e92e6cd728ab4aa537599"
+        },
+        {
+          "filename": "cover-11.10-babbu-sheikh.jpg",
+          "path": "assets/images/projects/ds16/11.10/cover-11.10-babbu-sheikh.jpg",
+          "extension": ".jpg",
+          "size_bytes": 65355,
+          "dimensions": {
+            "width": 1063,
+            "height": 414
+          },
+          "sha256": "bfcd0bb8f2e6c1f51d1805be5c7a92806d8312e777792c8487f5dfae7266a2a4"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.12",
+      "folder_path": "assets/images/projects/ds16/11.12",
+      "file_count": 2,
+      "total_size_bytes": 6755233,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.12/cover-11.12-tushar-shelke.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-option-04-cam-01-copy.jpg",
+          "path": "assets/images/projects/ds16/11.12/0-option-04-cam-01-copy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5926443,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "7e4f36ad9f224ea0423d833a57ec393c96ea42ef89222ebbaa2936ddf29bd7e3"
+        },
+        {
+          "filename": "cover-11.12-tushar-shelke.jpg",
+          "path": "assets/images/projects/ds16/11.12/cover-11.12-tushar-shelke.jpg",
+          "extension": ".jpg",
+          "size_bytes": 828790,
+          "dimensions": {
+            "width": 1730,
+            "height": 2335
+          },
+          "sha256": "2106c4c9ec545d4cbd05af96b2c2959195614992d47b1b2ddd6b0e0ac1c55f0b"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.13",
+      "folder_path": "assets/images/projects/ds16/11.13",
+      "file_count": 5,
+      "total_size_bytes": 15126322,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.13/cover-11.13-rajesh-ghangane.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-11.jpg",
+          "path": "assets/images/projects/ds16/11.13/0-11.jpg",
+          "extension": ".jpg",
+          "size_bytes": 565802,
+          "dimensions": {
+            "width": 1269,
+            "height": 534
+          },
+          "sha256": "ef1c2896b11942cd6b31fe13e2c88523279c99e44f4d0feb5690362a61ab8039"
+        },
+        {
+          "filename": "1-final-view.jpg",
+          "path": "assets/images/projects/ds16/11.13/1-final-view.jpg",
+          "extension": ".jpg",
+          "size_bytes": 6074396,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "0716d6c4e868e10aee0e6a07d566e663b507cab219797df0b3b87cf20c129a7b"
+        },
+        {
+          "filename": "2-final-view-day.jpg",
+          "path": "assets/images/projects/ds16/11.13/2-final-view-day.jpg",
+          "extension": ".jpg",
+          "size_bytes": 5571427,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "aba88d94edc22e83d44385814263078fbda17e8a7b6fa43f4e55b1dc06ba90f7"
+        },
+        {
+          "filename": "3-final-view-top.jpg",
+          "path": "assets/images/projects/ds16/11.13/3-final-view-top.jpg",
+          "extension": ".jpg",
+          "size_bytes": 2468048,
+          "dimensions": {
+            "width": 3200,
+            "height": 2400
+          },
+          "sha256": "59fd5d9d274bf7f60ac10a5f2864c1ad603c9f245791b6728d35a9116497c7af"
+        },
+        {
+          "filename": "cover-11.13-rajesh-ghangane.jpg",
+          "path": "assets/images/projects/ds16/11.13/cover-11.13-rajesh-ghangane.jpg",
+          "extension": ".jpg",
+          "size_bytes": 446649,
+          "dimensions": {
+            "width": 1017,
+            "height": 1894
+          },
+          "sha256": "b41fcd86a88f3099039c81036c315b6a5329a623c140f2ee0f928e493c92829d"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.14",
+      "folder_path": "assets/images/projects/ds16/11.14",
+      "file_count": 1,
+      "total_size_bytes": 124173,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/11.14/cover-11.14-ajay-sard.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "cover-11.14-ajay-sard.jpg",
+          "path": "assets/images/projects/ds16/11.14/cover-11.14-ajay-sard.jpg",
+          "extension": ".jpg",
+          "size_bytes": 124173,
+          "dimensions": {
+            "width": 988,
+            "height": 508
+          },
+          "sha256": "01f5b766f431a1eb5561c921ad7427c14b2a0ea0af060f440ec6fab109418d5f"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "12.1",
+      "folder_path": "assets/images/projects/ds16/12.1",
+      "file_count": 7,
+      "total_size_bytes": 2392159,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/12.1/0-whatsapp-image-2026-01-20-at-4.56.36-pm-1-.jpeg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-whatsapp-image-2026-01-20-at-4.56.36-pm-1-.jpeg",
+          "path": "assets/images/projects/ds16/12.1/0-whatsapp-image-2026-01-20-at-4.56.36-pm-1-.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 281331,
+          "dimensions": {
+            "width": 1436,
+            "height": 954
+          },
+          "sha256": "8ee272c8acdaaa7d82e957d58dfaa0f2bb6d5c673846e1bb959c85fc7fa3c838"
+        },
+        {
+          "filename": "1-whatsapp-image-2026-01-20-at-4.56.36-pm-2-.jpeg",
+          "path": "assets/images/projects/ds16/12.1/1-whatsapp-image-2026-01-20-at-4.56.36-pm-2-.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 320123,
+          "dimensions": {
+            "width": 1437,
+            "height": 966
+          },
+          "sha256": "4cf3908579c376e891a60ecc3a55b7d95ae71d269fb9934152ffa2d0e466871a"
+        },
+        {
+          "filename": "2-whatsapp-image-2026-01-20-at-5.04.02-pm.jpeg",
+          "path": "assets/images/projects/ds16/12.1/2-whatsapp-image-2026-01-20-at-5.04.02-pm.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 352483,
+          "dimensions": {
+            "width": 1438,
+            "height": 959
+          },
+          "sha256": "dd9c59d315cf3bf7516c05ef55fe6e06a3679b544279d3a17e2895f051f489ca"
+        },
+        {
+          "filename": "3-whatsapp-image-2026-01-20-at-5.04.03-pm-1-.jpeg",
+          "path": "assets/images/projects/ds16/12.1/3-whatsapp-image-2026-01-20-at-5.04.03-pm-1-.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 353141,
+          "dimensions": {
+            "width": 1437,
+            "height": 954
+          },
+          "sha256": "b4f34956783da8da8c810eee09f2c69e269ea47dc0a41dd661b86ffa0f0aa9ac"
+        },
+        {
+          "filename": "4-whatsapp-image-2026-01-20-at-5.04.03-pm-2-.jpeg",
+          "path": "assets/images/projects/ds16/12.1/4-whatsapp-image-2026-01-20-at-5.04.03-pm-2-.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 399104,
+          "dimensions": {
+            "width": 1436,
+            "height": 958
+          },
+          "sha256": "777d8a3125f1086b27d3619c4aac848b36ccd55218431e7510d2b02e36b0edf5"
+        },
+        {
+          "filename": "5-whatsapp-image-2026-01-20-at-5.04.03-pm-3-.jpeg",
+          "path": "assets/images/projects/ds16/12.1/5-whatsapp-image-2026-01-20-at-5.04.03-pm-3-.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 331202,
+          "dimensions": {
+            "width": 1437,
+            "height": 959
+          },
+          "sha256": "793ac80cd60379c557a317ce9ea700446d5ef6f7c5dcb82c8880d9a06913e4e7"
+        },
+        {
+          "filename": "6-whatsapp-image-2026-01-20-at-5.04.04-pm.jpeg",
+          "path": "assets/images/projects/ds16/12.1/6-whatsapp-image-2026-01-20-at-5.04.04-pm.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 354775,
+          "dimensions": {
+            "width": 1438,
+            "height": 953
+          },
+          "sha256": "d573c55bbc8f533d8c73c1b7f5ff75925f992e94405d1b720c5abf61e6b403ae"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "12.2",
+      "folder_path": "assets/images/projects/ds16/12.2",
+      "file_count": 10,
+      "total_size_bytes": 20626825,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/12.2/cover-12.2-chandrakant-yenurkar.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-bedroom.jpg",
+          "path": "assets/images/projects/ds16/12.2/0-bedroom.jpg",
+          "extension": ".jpg",
+          "size_bytes": 81583,
+          "dimensions": {
+            "width": 736,
+            "height": 675
+          },
+          "sha256": "9bd4e2d9997a914a7806a7a497da7b69c94f8f75503442626a8835ba09c85c3b"
+        },
+        {
+          "filename": "1-vid-20250423-wa0003.mp4",
+          "path": "assets/images/projects/ds16/12.2/1-vid-20250423-wa0003.mp4",
+          "extension": ".mp4",
+          "size_bytes": 2759219,
+          "dimensions": null,
+          "sha256": "6268ece1c847f2110b91b016d219fd6a07c710373ce4a74667629f749ded5eaa"
+        },
+        {
+          "filename": "2-vid-20250423-wa0004.mp4",
+          "path": "assets/images/projects/ds16/12.2/2-vid-20250423-wa0004.mp4",
+          "extension": ".mp4",
+          "size_bytes": 1875607,
+          "dimensions": null,
+          "sha256": "cce41dea93687647dc9eab92cc923b9f0d0196dec9be824aaa3514c0b995ec96"
+        },
+        {
+          "filename": "3-vid-20250423-wa0005.mp4",
+          "path": "assets/images/projects/ds16/12.2/3-vid-20250423-wa0005.mp4",
+          "extension": ".mp4",
+          "size_bytes": 1200197,
+          "dimensions": null,
+          "sha256": "49d580175e1bbcb80e28bf145934866be9e10522f9259afd341332a4dc94b4de"
+        },
+        {
+          "filename": "4-vid-20250423-wa0006.mp4",
+          "path": "assets/images/projects/ds16/12.2/4-vid-20250423-wa0006.mp4",
+          "extension": ".mp4",
+          "size_bytes": 6263988,
+          "dimensions": null,
+          "sha256": "ee8ab9303ce0453534d7046dc983f9755cf8884698966754d593bb9794c04445"
+        },
+        {
+          "filename": "5-vid-20250423-wa0007.mp4",
+          "path": "assets/images/projects/ds16/12.2/5-vid-20250423-wa0007.mp4",
+          "extension": ".mp4",
+          "size_bytes": 901906,
+          "dimensions": null,
+          "sha256": "b990236887fca3a83e43a5b9f3d2e8a7e74760cdcc875874bd66292f19832a0e"
+        },
+        {
+          "filename": "6-vid-20250423-wa0008.mp4",
+          "path": "assets/images/projects/ds16/12.2/6-vid-20250423-wa0008.mp4",
+          "extension": ".mp4",
+          "size_bytes": 2277597,
+          "dimensions": null,
+          "sha256": "7d68044b1c246a88fc8a25817a1168f3c57a39769e780306a643e7f75d7e3655"
+        },
+        {
+          "filename": "7-vid-20250423-wa0009.mp4",
+          "path": "assets/images/projects/ds16/12.2/7-vid-20250423-wa0009.mp4",
+          "extension": ".mp4",
+          "size_bytes": 2436410,
+          "dimensions": null,
+          "sha256": "d23d7d971387dae6550ddf01b4cc1cdca719dbbc21fa537b5cbdb94cf7158076"
+        },
+        {
+          "filename": "8-vid-20250423-wa0010.mp4",
+          "path": "assets/images/projects/ds16/12.2/8-vid-20250423-wa0010.mp4",
+          "extension": ".mp4",
+          "size_bytes": 2748735,
+          "dimensions": null,
+          "sha256": "20fc00f0e9802911f9aff090ae4a9f5f786624f4297b8680647fb52e3b508978"
+        },
+        {
+          "filename": "cover-12.2-chandrakant-yenurkar.jpg",
+          "path": "assets/images/projects/ds16/12.2/cover-12.2-chandrakant-yenurkar.jpg",
+          "extension": ".jpg",
+          "size_bytes": 81583,
+          "dimensions": {
+            "width": 736,
+            "height": 675
+          },
+          "sha256": "9bd4e2d9997a914a7806a7a497da7b69c94f8f75503442626a8835ba09c85c3b"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "12.4",
+      "folder_path": "assets/images/projects/ds16/12.4",
+      "file_count": 2,
+      "total_size_bytes": 106722,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/12.4/cover-12.4-hemant-balekar.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-living-room.jpg",
+          "path": "assets/images/projects/ds16/12.4/0-living-room.jpg",
+          "extension": ".jpg",
+          "size_bytes": 53361,
+          "dimensions": {
+            "width": 564,
+            "height": 564
+          },
+          "sha256": "1c093a1c451eb3970cc90483e8a75c6b2083b013b4831a2b59fe88d7a51feec2"
+        },
+        {
+          "filename": "cover-12.4-hemant-balekar.jpg",
+          "path": "assets/images/projects/ds16/12.4/cover-12.4-hemant-balekar.jpg",
+          "extension": ".jpg",
+          "size_bytes": 53361,
+          "dimensions": {
+            "width": 564,
+            "height": 564
+          },
+          "sha256": "1c093a1c451eb3970cc90483e8a75c6b2083b013b4831a2b59fe88d7a51feec2"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "12.7",
+      "folder_path": "assets/images/projects/ds16/12.7",
+      "file_count": 6,
+      "total_size_bytes": 744331,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/12.7/0-ghatole.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-ghatole.jpg",
+          "path": "assets/images/projects/ds16/12.7/0-ghatole.jpg",
+          "extension": ".jpg",
+          "size_bytes": 283729,
+          "dimensions": {
+            "width": 1280,
+            "height": 575
+          },
+          "sha256": "4dd7c1ec2771ac3b347f4cd5e4b862e153ab32253c1f67c08abc10ef3ef57350"
+        },
+        {
+          "filename": "1-whatsapp-image-2023-01-05-at-19.05.49.jpg",
+          "path": "assets/images/projects/ds16/12.7/1-whatsapp-image-2023-01-05-at-19.05.49.jpg",
+          "extension": ".jpg",
+          "size_bytes": 84789,
+          "dimensions": {
+            "width": 1600,
+            "height": 719
+          },
+          "sha256": "e29d1a1d61088518c49507765ef36d1a15959d8c405def0ce22fae0eb289c22f"
+        },
+        {
+          "filename": "2-whatsapp-image-2023-01-05-at-19.05.50.jpg",
+          "path": "assets/images/projects/ds16/12.7/2-whatsapp-image-2023-01-05-at-19.05.50.jpg",
+          "extension": ".jpg",
+          "size_bytes": 102646,
+          "dimensions": {
+            "width": 1600,
+            "height": 719
+          },
+          "sha256": "78172bbc0e217908420b16b89dd1010432c021a3054c13db1d822470eb16bbe1"
+        },
+        {
+          "filename": "3-whatsapp-image-2023-01-05-at-19.05.51.jpg",
+          "path": "assets/images/projects/ds16/12.7/3-whatsapp-image-2023-01-05-at-19.05.51.jpg",
+          "extension": ".jpg",
+          "size_bytes": 91474,
+          "dimensions": {
+            "width": 1600,
+            "height": 719
+          },
+          "sha256": "c24008b1d2c0ef8b2fea35b450035341e0d5d6d352e4f02ab70cdc04491d676d"
+        },
+        {
+          "filename": "4-whatsapp-image-2023-01-05-at-19.05.52.jpg",
+          "path": "assets/images/projects/ds16/12.7/4-whatsapp-image-2023-01-05-at-19.05.52.jpg",
+          "extension": ".jpg",
+          "size_bytes": 86633,
+          "dimensions": {
+            "width": 1600,
+            "height": 719
+          },
+          "sha256": "dbc285e3879e2985cf25f160e593d76a50822b3f5f9333a24a8fb1f0b6fc7767"
+        },
+        {
+          "filename": "5-whatsapp-image-2023-01-05-at-19.05.53.jpg",
+          "path": "assets/images/projects/ds16/12.7/5-whatsapp-image-2023-01-05-at-19.05.53.jpg",
+          "extension": ".jpg",
+          "size_bytes": 95060,
+          "dimensions": {
+            "width": 1600,
+            "height": 1037
+          },
+          "sha256": "9091c9c3b2c2ce7a520fe1de2646a0ee16bcebe1371cbe82de7af608c6d3995e"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "12.8",
+      "folder_path": "assets/images/projects/ds16/12.8",
+      "file_count": 11,
+      "total_size_bytes": 6470114,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/12.8/cover-12.8-kriims-hospital.jpg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "0-pharmacy.jpg",
+          "path": "assets/images/projects/ds16/12.8/0-pharmacy.jpg",
+          "extension": ".jpg",
+          "size_bytes": 546785,
+          "dimensions": {
+            "width": 1280,
+            "height": 960
+          },
+          "sha256": "713adb1b562a9d9d977cd9a90512c1c86f24b529890cbbd29344ede1c54cc0ff"
+        },
+        {
+          "filename": "1-whatsapp-image-2023-07-30-at-11.48.27-am.jpeg",
+          "path": "assets/images/projects/ds16/12.8/1-whatsapp-image-2023-07-30-at-11.48.27-am.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 149324,
+          "dimensions": {
+            "width": 1600,
+            "height": 719
+          },
+          "sha256": "b6c808602c3a7f78dae7c3c0169170bdccdf492cb526f1ae32d743a9487c9c87"
+        },
+        {
+          "filename": "2-whatsapp-image-2023-07-30-at-11.48.28-am-1-.jpeg",
+          "path": "assets/images/projects/ds16/12.8/2-whatsapp-image-2023-07-30-at-11.48.28-am-1-.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 122896,
+          "dimensions": {
+            "width": 1600,
+            "height": 719
+          },
+          "sha256": "d127fbd6cd6318661d1a61586894dfc49b6d8c685ad8bde8f9af53c114a3a40d"
+        },
+        {
+          "filename": "3-whatsapp-image-2023-07-30-at-11.48.28-am.jpeg",
+          "path": "assets/images/projects/ds16/12.8/3-whatsapp-image-2023-07-30-at-11.48.28-am.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 147136,
+          "dimensions": {
+            "width": 1600,
+            "height": 719
+          },
+          "sha256": "9ea4cde169d098a80e2d4f6135682d4cdb5ceecfa603c553393717ab6212ac98"
+        },
+        {
+          "filename": "4-whatsapp-image-2023-12-18-at-12.25.30-01e701ca.jpg",
+          "path": "assets/images/projects/ds16/12.8/4-whatsapp-image-2023-12-18-at-12.25.30-01e701ca.jpg",
+          "extension": ".jpg",
+          "size_bytes": 128648,
+          "dimensions": {
+            "width": 1200,
+            "height": 1600
+          },
+          "sha256": "f7a763d742236aae842e738b8cbd4fe1f6dcdb2e454935a117893c08ffea0f93"
+        },
+        {
+          "filename": "5-whatsapp-image-2023-12-18-at-12.25.30-3aa09ed7.jpg",
+          "path": "assets/images/projects/ds16/12.8/5-whatsapp-image-2023-12-18-at-12.25.30-3aa09ed7.jpg",
+          "extension": ".jpg",
+          "size_bytes": 179478,
+          "dimensions": {
+            "width": 1600,
+            "height": 1200
+          },
+          "sha256": "720488d1be9ccb217704eab7061a631c192cb196a00fdd1c6f59b2acfdef7ed3"
+        },
+        {
+          "filename": "6-whatsapp-image-2023-12-18-at-12.25.30-4acbfa97.jpg",
+          "path": "assets/images/projects/ds16/12.8/6-whatsapp-image-2023-12-18-at-12.25.30-4acbfa97.jpg",
+          "extension": ".jpg",
+          "size_bytes": 139260,
+          "dimensions": {
+            "width": 1200,
+            "height": 1600
+          },
+          "sha256": "dc46b746a8a474aed833081e9c3fdfab8bcc8faaafe03c6053a45ecf130cc319"
+        },
+        {
+          "filename": "7-whatsapp-image-2023-12-18-at-12.25.30-543421c8.jpg",
+          "path": "assets/images/projects/ds16/12.8/7-whatsapp-image-2023-12-18-at-12.25.30-543421c8.jpg",
+          "extension": ".jpg",
+          "size_bytes": 180972,
+          "dimensions": {
+            "width": 1600,
+            "height": 1200
+          },
+          "sha256": "5c3556565b2495c166a6822a9b11a4306a9893d0c0b2f075da286d018a005094"
+        },
+        {
+          "filename": "8-whatsapp-image-2023-12-18-at-12.25.30-d313a62d.jpg",
+          "path": "assets/images/projects/ds16/12.8/8-whatsapp-image-2023-12-18-at-12.25.30-d313a62d.jpg",
+          "extension": ".jpg",
+          "size_bytes": 156088,
+          "dimensions": {
+            "width": 1200,
+            "height": 1600
+          },
+          "sha256": "7d5c719c3aad1d7e41c25723bce9687560414b99da603de982cc7113c1f62444"
+        },
+        {
+          "filename": "9-whatsapp-video-2023-12-18-at-12.25.30-78037ebb.mp4",
+          "path": "assets/images/projects/ds16/12.8/9-whatsapp-video-2023-12-18-at-12.25.30-78037ebb.mp4",
+          "extension": ".mp4",
+          "size_bytes": 4469664,
+          "dimensions": null,
+          "sha256": "97b902b025eafd1b5be4c839d62a9e992e919bfc658d96c96526d404e61dbf52"
+        },
+        {
+          "filename": "cover-12.8-kriims-hospital.jpg",
+          "path": "assets/images/projects/ds16/12.8/cover-12.8-kriims-hospital.jpg",
+          "extension": ".jpg",
+          "size_bytes": 249863,
+          "dimensions": {
+            "width": 1078,
+            "height": 1439
+          },
+          "sha256": "a724fe6f642af34fed48b63f6ccc21b2b526557cfea10b0e974db06744bc1d73"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "12.10",
+      "folder_path": "assets/images/projects/ds16/12.10",
+      "file_count": 7,
+      "total_size_bytes": 19876355,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ds16/12.10/0-bedroom-cam-1.jpg.jpeg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "0-bedroom-cam-1.jpg.jpeg",
+          "path": "assets/images/projects/ds16/12.10/0-bedroom-cam-1.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 2896406,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "9a723107eae2bb854ad881ed574f5272a4e8dc49956a57d3270da62283aea084"
+        },
+        {
+          "filename": "1-bedroom-cam-2.jpg.jpeg",
+          "path": "assets/images/projects/ds16/12.10/1-bedroom-cam-2.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 2865420,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "59bc75b3e198a2ae1067b86f2ef93d70e7100e3b9f0f66f7179059796707b314"
+        },
+        {
+          "filename": "2-bedroom-cam-3.jpg.jpeg",
+          "path": "assets/images/projects/ds16/12.10/2-bedroom-cam-3.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 2755523,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "3f6cdfaa67d1ad54d4d5a15ef42921f6f780443c1d19bca6fd9c1c484c909744"
+        },
+        {
+          "filename": "3-cam-1.jpg.jpeg",
+          "path": "assets/images/projects/ds16/12.10/3-cam-1.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 2656606,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "aa9c801a147582f4eee7466594434654b333e35a4dc365cc15c1e367b9efee2b"
+        },
+        {
+          "filename": "4-cam-1-1.jpg.jpeg",
+          "path": "assets/images/projects/ds16/12.10/4-cam-1-1.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 2882800,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "f8a6ab74b3f712da7a44f18bb7ee5c2af39697132d4416c6a24bf24b38b5bce0"
+        },
+        {
+          "filename": "5-cam-2.jpg.jpeg",
+          "path": "assets/images/projects/ds16/12.10/5-cam-2.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 2742891,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "71b36487d03f84a2414023248a656c155978cfa5a46b0de45ca8a1270855e29a"
+        },
+        {
+          "filename": "6-cam-2-1.jpg.jpeg",
+          "path": "assets/images/projects/ds16/12.10/6-cam-2-1.jpg.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 3076709,
+          "dimensions": {
+            "width": 3600,
+            "height": 2400
+          },
+          "sha256": "59516f4d786f021c395b8c4ef702f3926f37d67202b2bc2f07f8364cfad55fde"
+        }
+      ]
+    }
+  ],
+  "legacy_projects": [
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "a-frame-house",
+      "folder_path": "assets/images/projects/a-frame-house",
+      "file_count": 4,
+      "total_size_bytes": 425462,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/a-frame-house/a-frame-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "a-frame-1.jpg",
+          "path": "assets/images/projects/a-frame-house/a-frame-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 157854,
+          "dimensions": {
+            "width": 483,
+            "height": 1024
+          },
+          "sha256": "cf49f9ce84172d3b81072998796d5d6373ac676ba130e62e7fb5c2d15032298b"
+        },
+        {
+          "filename": "a-frame-2.jpg",
+          "path": "assets/images/projects/a-frame-house/a-frame-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 113025,
+          "dimensions": {
+            "width": 1024,
+            "height": 483
+          },
+          "sha256": "924032740bcb96a1faeae73da706ccf8b05938f6f84e1ea03f31c4045a41bf0c"
+        },
+        {
+          "filename": "a-frame-3.jpg",
+          "path": "assets/images/projects/a-frame-house/a-frame-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 116754,
+          "dimensions": {
+            "width": 483,
+            "height": 1024
+          },
+          "sha256": "302a2747dcc6d14a82dfce7fb61cf8c8c8539ca48eabb5ba9831079973b6dec3"
+        },
+        {
+          "filename": "a-frame-4.jpg",
+          "path": "assets/images/projects/a-frame-house/a-frame-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 37829,
+          "dimensions": {
+            "width": 1024,
+            "height": 369
+          },
+          "sha256": "3ec0691cd642396ee7fbcc502d50be1f77618777c982f7021f6d9cbe7708a217"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "abhishek",
+      "folder_path": "assets/images/projects/abhishek",
+      "file_count": 1,
+      "total_size_bytes": 179370,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/abhishek/abhishek-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "abhishek-1.jpg",
+          "path": "assets/images/projects/abhishek/abhishek-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 179370,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "d9a5bacd033979a9d2227e5f0a5c07329fb9230c24606ec495082668632f012b"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "abhishek-singh",
+      "folder_path": "assets/images/projects/abhishek-singh",
+      "file_count": 1,
+      "total_size_bytes": 179370,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/abhishek-singh/singh-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "singh-1.jpg",
+          "path": "assets/images/projects/abhishek-singh/singh-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 179370,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "d9a5bacd033979a9d2227e5f0a5c07329fb9230c24606ec495082668632f012b"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "adv-motwani",
+      "folder_path": "assets/images/projects/adv-motwani",
+      "file_count": 2,
+      "total_size_bytes": 521819,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/adv-motwani/motwani-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "motwani-1.jpg",
+          "path": "assets/images/projects/adv-motwani/motwani-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 250989,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "e1cb15ef48b28231df64a3fa22ccce5e659769c4cafed4d863a5b96f45fe9800"
+        },
+        {
+          "filename": "motwani-2.jpg",
+          "path": "assets/images/projects/adv-motwani/motwani-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 270830,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "e2d29cd51fc9721bcc2b283dfc64f7a48cbef4fa906be767aa068ac63823a85b"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "ambazari",
+      "folder_path": "assets/images/projects/ambazari",
+      "file_count": 5,
+      "total_size_bytes": 1153361,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ambazari/ambazari-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "ambazari-1.jpg",
+          "path": "assets/images/projects/ambazari/ambazari-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 220043,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "c1ed7ad551f768c4e1ea9721da66b14b6167e8a8c3ebb6bbc9a24264aa5f504d"
+        },
+        {
+          "filename": "ambazari-2.jpg",
+          "path": "assets/images/projects/ambazari/ambazari-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 208775,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "e684b5b131d7964b9029ddbaff46fe1ff752486b0f01d2c3a818c06a15840e2c"
+        },
+        {
+          "filename": "ambazari-3.jpg",
+          "path": "assets/images/projects/ambazari/ambazari-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 276933,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "ebe34a826ad2116f64b3c767f6064e52d3fe8bfe92cb81840dc78a87da9565d3"
+        },
+        {
+          "filename": "ambazari-4.jpg",
+          "path": "assets/images/projects/ambazari/ambazari-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 212602,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "286a308b36c7cd311e31f3d109b4de38fbabdef490a2e45d689f31aefe6f35b3"
+        },
+        {
+          "filename": "ambazari-5.jpg",
+          "path": "assets/images/projects/ambazari/ambazari-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 235008,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "971db89f4bb712838aa37d9071b661b84d272c11e76f7f133391fac6daf52092"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "atul-borkar",
+      "folder_path": "assets/images/projects/atul-borkar",
+      "file_count": 2,
+      "total_size_bytes": 375876,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/atul-borkar/atul-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "atul-1.jpg",
+          "path": "assets/images/projects/atul-borkar/atul-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 260613,
+          "dimensions": {
+            "width": 1024,
+            "height": 861
+          },
+          "sha256": "6c787a47ff560cd0c9800560a5633b06913f517934cd31a643ecf27265df21c9"
+        },
+        {
+          "filename": "atul-2.jpg",
+          "path": "assets/images/projects/atul-borkar/atul-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 115263,
+          "dimensions": {
+            "width": 484,
+            "height": 1024
+          },
+          "sha256": "6c2616e20d36fa771300a2193597b17d08488488cf1f86d46e3c3da9ac9e6862"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "babbu-sheikh",
+      "folder_path": "assets/images/projects/babbu-sheikh",
+      "file_count": 5,
+      "total_size_bytes": 634784,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/babbu-sheikh/babbu-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "babbu-1.jpg",
+          "path": "assets/images/projects/babbu-sheikh/babbu-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 122215,
+          "dimensions": {
+            "width": 1024,
+            "height": 497
+          },
+          "sha256": "07ff5f988b66da91e1349d70e29a59d7f718c369628abb69f43ab21031abe33a"
+        },
+        {
+          "filename": "babbu-2.jpg",
+          "path": "assets/images/projects/babbu-sheikh/babbu-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 106398,
+          "dimensions": {
+            "width": 1024,
+            "height": 497
+          },
+          "sha256": "c552270bead5262d2e23e2ba4ebe1427c49f69e0d8f741617be0690134c645ee"
+        },
+        {
+          "filename": "babbu-3.jpg",
+          "path": "assets/images/projects/babbu-sheikh/babbu-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 116953,
+          "dimensions": {
+            "width": 1024,
+            "height": 497
+          },
+          "sha256": "091c35d93a81c3c246ab10edc9b7696da11a8ad0c2c73a78d989758bb906fdc7"
+        },
+        {
+          "filename": "babbu-4.jpg",
+          "path": "assets/images/projects/babbu-sheikh/babbu-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 182589,
+          "dimensions": {
+            "width": 1024,
+            "height": 668
+          },
+          "sha256": "567c067b469df53794683111d09ad4bc4ccef89b0f7553685170c860a73041ee"
+        },
+        {
+          "filename": "babbu-5.jpg",
+          "path": "assets/images/projects/babbu-sheikh/babbu-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 106629,
+          "dimensions": {
+            "width": 498,
+            "height": 1024
+          },
+          "sha256": "18379621e46064781563e926be7f1a0c48b643c6f840af2c570f9fb3f484a8e3"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "balaji-banquets",
+      "folder_path": "assets/images/projects/balaji-banquets",
+      "file_count": 2,
+      "total_size_bytes": 366435,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/balaji-banquets/banquet-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "banquet-1.jpg",
+          "path": "assets/images/projects/balaji-banquets/banquet-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 130352,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "b5943b74bd0cc1d3d29bd710013b2fb97953446e93c80aecab2adfdd7996779a"
+        },
+        {
+          "filename": "banquet-2.jpg",
+          "path": "assets/images/projects/balaji-banquets/banquet-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 236083,
+          "dimensions": {
+            "width": 1024,
+            "height": 837
+          },
+          "sha256": "ef22cb39261cc1ee1d44a95f3a9b46d267bb4d744c3b8ad33fe78683e934794f"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "balaji-multiplex",
+      "folder_path": "assets/images/projects/balaji-multiplex",
+      "file_count": 3,
+      "total_size_bytes": 388372,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/balaji-multiplex/multiplex-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "multiplex-1.jpg",
+          "path": "assets/images/projects/balaji-multiplex/multiplex-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 153546,
+          "dimensions": {
+            "width": 1024,
+            "height": 682
+          },
+          "sha256": "09a3ab47fd8d68a479d5fbe7403c31587268600658af6267a37a020f3937551f"
+        },
+        {
+          "filename": "multiplex-2.jpg",
+          "path": "assets/images/projects/balaji-multiplex/multiplex-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 81280,
+          "dimensions": {
+            "width": 736,
+            "height": 552
+          },
+          "sha256": "9645ba67d9a8a718f02c1b01e71d012cd654a59d88a97aa162b96004acb518dc"
+        },
+        {
+          "filename": "multiplex-3.jpg",
+          "path": "assets/images/projects/balaji-multiplex/multiplex-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 153546,
+          "dimensions": {
+            "width": 1024,
+            "height": 682
+          },
+          "sha256": "09a3ab47fd8d68a479d5fbe7403c31587268600658af6267a37a020f3937551f"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "caribean-sand",
+      "folder_path": "assets/images/projects/caribean-sand",
+      "file_count": 1,
+      "total_size_bytes": 219132,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/caribean-sand/cover.jpeg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "cover.jpeg",
+          "path": "assets/images/projects/caribean-sand/cover.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 219132,
+          "dimensions": {
+            "width": 1443,
+            "height": 526
+          },
+          "sha256": "84c7aff72a3fe444be62902acef8f7027747656e59318ee7e5ef7b3e0abd233a"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "chandrakant-yenurkar",
+      "folder_path": "assets/images/projects/chandrakant-yenurkar",
+      "file_count": 1,
+      "total_size_bytes": 101406,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/chandrakant-yenurkar/yenurkar-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "yenurkar-1.jpg",
+          "path": "assets/images/projects/chandrakant-yenurkar/yenurkar-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 101406,
+          "dimensions": {
+            "width": 736,
+            "height": 675
+          },
+          "sha256": "0deb68a5750fc8c75fa1d8962e6bad8c748b19a2ad37e2f2cc4c0d5f2a3612e2"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "community-hall",
+      "folder_path": "assets/images/projects/community-hall",
+      "file_count": 4,
+      "total_size_bytes": 681006,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/community-hall/community-hall-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "community-hall-1.jpg",
+          "path": "assets/images/projects/community-hall/community-hall-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 135189,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "74add52801c5386508c5d202f4ec6c25643f1a631899eacedf45738d74d53347"
+        },
+        {
+          "filename": "community-hall-2.jpg",
+          "path": "assets/images/projects/community-hall/community-hall-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 144781,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "290105a9fa1ceab730799374ce12081f9bdf7a38b5318cb318bf9aa6bdd80e33"
+        },
+        {
+          "filename": "community-hall-3.jpg",
+          "path": "assets/images/projects/community-hall/community-hall-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 197009,
+          "dimensions": {
+            "width": 1024,
+            "height": 546
+          },
+          "sha256": "2cf3f4f749c9d53ce21d4904864268aa17583ac2d75cbd1fe75dc97e93ae1618"
+        },
+        {
+          "filename": "community-hall-4.jpg",
+          "path": "assets/images/projects/community-hall/community-hall-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 204027,
+          "dimensions": {
+            "width": 809,
+            "height": 1024
+          },
+          "sha256": "9fec38d08b8a23087fdb6ecc1c75bc08c49247f0cde3564131a77af2eb63233d"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "food-court",
+      "folder_path": "assets/images/projects/food-court",
+      "file_count": 5,
+      "total_size_bytes": 1230960,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/food-court/food-court-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "food-court-1.jpg",
+          "path": "assets/images/projects/food-court/food-court-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 225608,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "2c68e5da72e23a7fc292a6dabe3002f30cc04b5f62f84ef4bb4c55bada0853da"
+        },
+        {
+          "filename": "food-court-2.jpg",
+          "path": "assets/images/projects/food-court/food-court-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 232209,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "1f292493f59ce2cc50ffad79b33e017134a3529d23edb44b9db23034b9bfe5ce"
+        },
+        {
+          "filename": "food-court-3.jpg",
+          "path": "assets/images/projects/food-court/food-court-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 276380,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "cb62e880e1160b1e9de098649e897871ae5b8ddfb550be4b9c7ca24ab5215a59"
+        },
+        {
+          "filename": "food-court-4.jpg",
+          "path": "assets/images/projects/food-court/food-court-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 207000,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "cef44913791746d26414a8c55fe00f8f9b5a430c1cfd25fea8403cab61783f23"
+        },
+        {
+          "filename": "food-court-5.jpg",
+          "path": "assets/images/projects/food-court/food-court-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 289763,
+          "dimensions": {
+            "width": 809,
+            "height": 1024
+          },
+          "sha256": "bdc5e4027d53c082f6dc3c7b8888e31fa07df474e57323aece469bfcd6e5f1bf"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "friends-colony",
+      "folder_path": "assets/images/projects/friends-colony",
+      "file_count": 5,
+      "total_size_bytes": 1123984,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/friends-colony/friends-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "friends-1.jpg",
+          "path": "assets/images/projects/friends-colony/friends-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 188498,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "6f95e6275bd4e80f36929def393313aac22222f21889228aea72c608e8eef0d2"
+        },
+        {
+          "filename": "friends-2.jpg",
+          "path": "assets/images/projects/friends-colony/friends-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 208889,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "ba8bc1260c3f1a5f475aba1b1df6f963ff1bf75ea789e0b6a97a6599184e211e"
+        },
+        {
+          "filename": "friends-3.jpg",
+          "path": "assets/images/projects/friends-colony/friends-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 216528,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "bc9e0d6af1ea808acd57a07f5d88cc53dd4108e8736fe61b548f78c38c10c8f1"
+        },
+        {
+          "filename": "friends-4.jpg",
+          "path": "assets/images/projects/friends-colony/friends-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 208319,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "967fa14876e44a703cecec527685e73d0bd09cd3a3fdb2e2e8cdaa2c863755d9"
+        },
+        {
+          "filename": "friends-5.jpg",
+          "path": "assets/images/projects/friends-colony/friends-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 301750,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "bd6c4312a77f922319b4faa9ce3711f88837b6c2f0b3609b0ba2d2ffe1de5554"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "galaxy-hotel",
+      "folder_path": "assets/images/projects/galaxy-hotel",
+      "file_count": 4,
+      "total_size_bytes": 543711,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/galaxy-hotel/galaxy-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "galaxy-1.jpg",
+          "path": "assets/images/projects/galaxy-hotel/galaxy-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 160295,
+          "dimensions": {
+            "width": 1024,
+            "height": 585
+          },
+          "sha256": "f40ff45413fea38665433a3f890a956f12d1ccdec9c13f44cf5d29400b350bf6"
+        },
+        {
+          "filename": "galaxy-2.jpg",
+          "path": "assets/images/projects/galaxy-hotel/galaxy-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 114638,
+          "dimensions": {
+            "width": 1024,
+            "height": 683
+          },
+          "sha256": "48cb4789874171d0949692d5a748b5a65c7f2c89d1ed6c0607d2ace7bf785ef1"
+        },
+        {
+          "filename": "galaxy-3.jpg",
+          "path": "assets/images/projects/galaxy-hotel/galaxy-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 141468,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "38b6e9ec4498749a981196ff1de865e57257d12603139fe329e285d3b8a03183"
+        },
+        {
+          "filename": "galaxy-4.jpg",
+          "path": "assets/images/projects/galaxy-hotel/galaxy-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 127310,
+          "dimensions": {
+            "width": 1024,
+            "height": 683
+          },
+          "sha256": "9ae93f3d0ea970026c0d0e6b93dc29c6f85e40e010bd0b7f5ec0b53e4ef71873"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "ghatole-residence",
+      "folder_path": "assets/images/projects/ghatole-residence",
+      "file_count": 5,
+      "total_size_bytes": 429055,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/ghatole-residence/ghatole-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "ghatole-1.jpg",
+          "path": "assets/images/projects/ghatole-residence/ghatole-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 81383,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "45a793f53ad86e9147dfacbe24ab8e355270fd5fdb69ebcbe295a43272628a01"
+        },
+        {
+          "filename": "ghatole-2.jpg",
+          "path": "assets/images/projects/ghatole-residence/ghatole-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 94836,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "e0f1617372b9a001fba0b0b0b1dfe37280ff04174636de7814ff60a6756a3748"
+        },
+        {
+          "filename": "ghatole-3.jpg",
+          "path": "assets/images/projects/ghatole-residence/ghatole-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 85148,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "d56c1fb157fcc780ac8c2a222a98d75e7de2bee172d706a20076405a8fd708d8"
+        },
+        {
+          "filename": "ghatole-4.jpg",
+          "path": "assets/images/projects/ghatole-residence/ghatole-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 88276,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "3dc92a0275579d0699ab5224469644907aa8362b3c88f6514f147aac32a211c4"
+        },
+        {
+          "filename": "ghatole-5.jpg",
+          "path": "assets/images/projects/ghatole-residence/ghatole-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 79412,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "49b092e0d815dfe15dd7211e9351c6ec7dd9820af39a5b05cd7ffb98ab9c49ef"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "hemant-balekar",
+      "folder_path": "assets/images/projects/hemant-balekar",
+      "file_count": 1,
+      "total_size_bytes": 63724,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/hemant-balekar/balekar-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "balekar-1.jpg",
+          "path": "assets/images/projects/hemant-balekar/balekar-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 63724,
+          "dimensions": {
+            "width": 564,
+            "height": 564
+          },
+          "sha256": "1abdc3b664e16af4caf34069706a4e0c8cc47615d50869f9e170bb8a2027cbcf"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "krims-hospital",
+      "folder_path": "assets/images/projects/krims-hospital",
+      "file_count": 5,
+      "total_size_bytes": 757372,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/krims-hospital/krims-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "krims-1.jpg",
+          "path": "assets/images/projects/krims-hospital/krims-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 135244,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "703244c17f3c9c89d538863ea206390a01d13b48c026bba09ca8beef4e77f290"
+        },
+        {
+          "filename": "krims-2.jpg",
+          "path": "assets/images/projects/krims-hospital/krims-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 172013,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "e7a3a2f8697a3a520c12feb9dec5b30b40f895c50e4bf25d67805f1427bda88b"
+        },
+        {
+          "filename": "krims-3.jpg",
+          "path": "assets/images/projects/krims-hospital/krims-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 169734,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "f83140456979a859a8d0067ef0cbf5b4a7e2d2348d7dd3214a791c7efbce34ea"
+        },
+        {
+          "filename": "krims-4.jpg",
+          "path": "assets/images/projects/krims-hospital/krims-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 163464,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "046507f5550c0c5a0ef3abcef38591095339cd48fe0a2d6341a21d713e81e2b8"
+        },
+        {
+          "filename": "krims-5.jpg",
+          "path": "assets/images/projects/krims-hospital/krims-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 116917,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "741034c6aad3d714b1e28f8afe6ee9d7b1dbaba3d280705682701d411f0a04aa"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "maharaja-restaurant",
+      "folder_path": "assets/images/projects/maharaja-restaurant",
+      "file_count": 4,
+      "total_size_bytes": 1132038,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/maharaja-restaurant/maharaja-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "maharaja-1.jpg",
+          "path": "assets/images/projects/maharaja-restaurant/maharaja-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 387206,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "b88084124b8d167424ff90854a0c5ed2a083f0f4771d1701bc0a305f8e1f5271"
+        },
+        {
+          "filename": "maharaja-2.jpg",
+          "path": "assets/images/projects/maharaja-restaurant/maharaja-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 299432,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "9eabf3c3c43f3b5c915368842f4e63b7d2c6880fafded4f6a047e1a44b01608a"
+        },
+        {
+          "filename": "maharaja-3.jpg",
+          "path": "assets/images/projects/maharaja-restaurant/maharaja-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 132953,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "df0bdeeb587a603ad794c502694ad376c8141acded0ba24ae64f629bd77763be"
+        },
+        {
+          "filename": "maharaja-4.jpg",
+          "path": "assets/images/projects/maharaja-restaurant/maharaja-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 312447,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "407f8bb90ec8516ef525b1f206dc6c273489c5494eeb1a474132a8192571b651"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "mansar-resort",
+      "folder_path": "assets/images/projects/mansar-resort",
+      "file_count": 5,
+      "total_size_bytes": 633907,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/mansar-resort/mansar-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "mansar-1.jpg",
+          "path": "assets/images/projects/mansar-resort/mansar-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 119202,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "96484cf008cfe1b4de1deaead7f7cfa5249cd35d1ede407b316b0ee28662ff48"
+        },
+        {
+          "filename": "mansar-2.jpg",
+          "path": "assets/images/projects/mansar-resort/mansar-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 116208,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "3d7cc25864f252712f5d3ffdce90aacf75b06074946faa68fa1b082f5918a126"
+        },
+        {
+          "filename": "mansar-3.jpg",
+          "path": "assets/images/projects/mansar-resort/mansar-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 157722,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "3597ef5d85d1ee098120289e27df80c1551915e062aee80cb58544379a4a5ca7"
+        },
+        {
+          "filename": "mansar-4.jpg",
+          "path": "assets/images/projects/mansar-resort/mansar-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 110135,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "f348cbc3b9185f8859a728a7fe419cfb2479e67533b72c4644c3f5d1d0217733"
+        },
+        {
+          "filename": "mansar-5.jpg",
+          "path": "assets/images/projects/mansar-resort/mansar-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 130640,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "7b1d550fbb000787456926f8fdf77bf9af652bcae386ecabc4ffa2091761cbe0"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "nimbhorkar-farmhouse",
+      "folder_path": "assets/images/projects/nimbhorkar-farmhouse",
+      "file_count": 2,
+      "total_size_bytes": 405549,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/nimbhorkar-farmhouse/nimbhorkar-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "nimbhorkar-1.jpg",
+          "path": "assets/images/projects/nimbhorkar-farmhouse/nimbhorkar-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 185435,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "d26c3eadc79b36bb5e3db167377693746b60b15e4103fca3361157f8c2d3a0a4"
+        },
+        {
+          "filename": "nimbhorkar-2.jpg",
+          "path": "assets/images/projects/nimbhorkar-farmhouse/nimbhorkar-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 220114,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "4be99db64393073341a5a3f57f0937f9f72ed3700d29ca3131dfde3eb54c0be0"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "nimbhorkar-interior",
+      "folder_path": "assets/images/projects/nimbhorkar-interior",
+      "file_count": 2,
+      "total_size_bytes": 405549,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/nimbhorkar-interior/nimbhorkar-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "nimbhorkar-1.jpg",
+          "path": "assets/images/projects/nimbhorkar-interior/nimbhorkar-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 185435,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "d26c3eadc79b36bb5e3db167377693746b60b15e4103fca3361157f8c2d3a0a4"
+        },
+        {
+          "filename": "nimbhorkar-2.jpg",
+          "path": "assets/images/projects/nimbhorkar-interior/nimbhorkar-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 220114,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "4be99db64393073341a5a3f57f0937f9f72ed3700d29ca3131dfde3eb54c0be0"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "rajesh-ghangane",
+      "folder_path": "assets/images/projects/rajesh-ghangane",
+      "file_count": 4,
+      "total_size_bytes": 785456,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/rajesh-ghangane/ghangane-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "ghangane-1.jpg",
+          "path": "assets/images/projects/rajesh-ghangane/ghangane-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 134283,
+          "dimensions": {
+            "width": 1024,
+            "height": 430
+          },
+          "sha256": "6654252318bc47a5648bea7332d04acab1005781303426679a8f54b5bbf25417"
+        },
+        {
+          "filename": "ghangane-2.jpg",
+          "path": "assets/images/projects/rajesh-ghangane/ghangane-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 193263,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "2527129b649c01dc0ec8f8d3e102430f5f80fe4c25dc7e0b404ca96b04ab2449"
+        },
+        {
+          "filename": "ghangane-3.jpg",
+          "path": "assets/images/projects/rajesh-ghangane/ghangane-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 239744,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "0dc4d58f103ece519b2b49330c024e1ae7a3da5f0ada8624e1da2cd634e6404f"
+        },
+        {
+          "filename": "ghangane-4.jpg",
+          "path": "assets/images/projects/rajesh-ghangane/ghangane-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 218166,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "d6c8c3bfda70653b327a15af719657056484021fb6602274df4de3e49fe152a8"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "rajesh-gorle",
+      "folder_path": "assets/images/projects/rajesh-gorle",
+      "file_count": 2,
+      "total_size_bytes": 360665,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/rajesh-gorle/rajesh-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "rajesh-1.jpg",
+          "path": "assets/images/projects/rajesh-gorle/rajesh-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 185551,
+          "dimensions": {
+            "width": 1024,
+            "height": 682
+          },
+          "sha256": "288f8a7bd7ed93634e5f3d978d62404917916a1c3ffecfd9f97fe28674f0ab7a"
+        },
+        {
+          "filename": "rajesh-2.jpg",
+          "path": "assets/images/projects/rajesh-gorle/rajesh-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 175114,
+          "dimensions": {
+            "width": 1024,
+            "height": 682
+          },
+          "sha256": "775b330e3e9e0313e455a57047f61495438b892d108c1d9b730ef2b481e59c2a"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "raju-kotewar",
+      "folder_path": "assets/images/projects/raju-kotewar",
+      "file_count": 2,
+      "total_size_bytes": 483216,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/raju-kotewar/raju-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "raju-1.jpg",
+          "path": "assets/images/projects/raju-kotewar/raju-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 259899,
+          "dimensions": {
+            "width": 1024,
+            "height": 701
+          },
+          "sha256": "be531e5895c6d6805ec6b56e1eabc0cf46485912c2040ee0381cedfc38334f75"
+        },
+        {
+          "filename": "raju-2.jpg",
+          "path": "assets/images/projects/raju-kotewar/raju-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 223317,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "cc2dacc17aea5dcfbe299010abdbf0ea67eaafa0b978247ab04a3fd4cf7ffd79"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "sachin-patil",
+      "folder_path": "assets/images/projects/sachin-patil",
+      "file_count": 4,
+      "total_size_bytes": 712638,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/sachin-patil/sachin-patil-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "sachin-patil-1.jpg",
+          "path": "assets/images/projects/sachin-patil/sachin-patil-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 143223,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "5d1a26282721ac494ad5a18407257ce27297cec0e0db70e16692c5bb082ca482"
+        },
+        {
+          "filename": "sachin-patil-2.jpg",
+          "path": "assets/images/projects/sachin-patil/sachin-patil-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 131724,
+          "dimensions": {
+            "width": 1024,
+            "height": 484
+          },
+          "sha256": "a2c382b22e14acef98f9114437d3f49d220f03e5ec76e2fdd9099f7162be3f44"
+        },
+        {
+          "filename": "sachin-patil-3.jpg",
+          "path": "assets/images/projects/sachin-patil/sachin-patil-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 216361,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "dc9bad428f531f3fd80c91f9d36304843f0610e9e78fbb1a7692d1da26f6fb55"
+        },
+        {
+          "filename": "sachin-patil-4.jpg",
+          "path": "assets/images/projects/sachin-patil/sachin-patil-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 221330,
+          "dimensions": {
+            "width": 724,
+            "height": 1024
+          },
+          "sha256": "dd23c3714230400990313dde5aff4807ff73b22a4557ebb27d11b2053d9a5d71"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "sulekha-kumbhare",
+      "folder_path": "assets/images/projects/sulekha-kumbhare",
+      "file_count": 1,
+      "total_size_bytes": 151464,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/sulekha-kumbhare/kumbhare-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "kumbhare-1.jpg",
+          "path": "assets/images/projects/sulekha-kumbhare/kumbhare-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 151464,
+          "dimensions": {
+            "width": 1024,
+            "height": 435
+          },
+          "sha256": "76cd8a79f28c5c41773314dd08d2fbe6107f4dc2a3e621f8091f97256e387136"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "sunshine-club",
+      "folder_path": "assets/images/projects/sunshine-club",
+      "file_count": 5,
+      "total_size_bytes": 1086234,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/sunshine-club/sunshine-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "sunshine-1.jpg",
+          "path": "assets/images/projects/sunshine-club/sunshine-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 137615,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "e8d5a9647ac96624cc516d6726a33bc2d6e4dea028ae981b59950bf34ae223f5"
+        },
+        {
+          "filename": "sunshine-2.jpg",
+          "path": "assets/images/projects/sunshine-club/sunshine-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 197844,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "abac8f7cc0f68cacd2b5a7eb3da0a8208b74da3bee4189fa200c22a77912a97f"
+        },
+        {
+          "filename": "sunshine-3.jpg",
+          "path": "assets/images/projects/sunshine-club/sunshine-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 236911,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "054b3c6f83c508cf159e6eaa21b828beddf4c87a2aadc58003dd80ff6eadfd25"
+        },
+        {
+          "filename": "sunshine-4.jpg",
+          "path": "assets/images/projects/sunshine-club/sunshine-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 266313,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "2c0c6cd16a0b6557e8787bb9c16f1dadd1638f6bdc3edd5307986c816745585b"
+        },
+        {
+          "filename": "sunshine-5.jpg",
+          "path": "assets/images/projects/sunshine-club/sunshine-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 247551,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "4c7cb0d7bd861c3bbc0237880a9d1b15e8c773d8ae5259006d77908fcac71494"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "swami-pride",
+      "folder_path": "assets/images/projects/swami-pride",
+      "file_count": 4,
+      "total_size_bytes": 876459,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/swami-pride/swami-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "swami-1.jpg",
+          "path": "assets/images/projects/swami-pride/swami-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 230955,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "db7128c29073fea452cdb1215e40c8d88c2c0c6fa8584d4d6dd7a2a87ea91beb"
+        },
+        {
+          "filename": "swami-2.jpg",
+          "path": "assets/images/projects/swami-pride/swami-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 227806,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "f20ebef379f4638984b0381fa12d812c68201a6ec5995d93c836b637168077bc"
+        },
+        {
+          "filename": "swami-3.jpg",
+          "path": "assets/images/projects/swami-pride/swami-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 206006,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "21f045e2297af6b6ea395a018f64dd0d1481e4019596b443a8391e8b0096c46c"
+        },
+        {
+          "filename": "swami-4.jpg",
+          "path": "assets/images/projects/swami-pride/swami-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 211692,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "acc483af4ab8f5aa9b8938ea1bf61aeb69df38743793ddc1cb84c7de2aa6f08e"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "tushar-shelke",
+      "folder_path": "assets/images/projects/tushar-shelke",
+      "file_count": 1,
+      "total_size_bytes": 220873,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/tushar-shelke/shelke-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "shelke-1.jpg",
+          "path": "assets/images/projects/tushar-shelke/shelke-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 220873,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "5b967cc55909af97213607dcb11baaa06da7d6dba93d897d658fd5c19d8a9358"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "vikas-bhute-farmhouse",
+      "folder_path": "assets/images/projects/vikas-bhute-farmhouse",
+      "file_count": 5,
+      "total_size_bytes": 945357,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/vikas-bhute-farmhouse/vikas-bhute-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "vikas-bhute-1.jpg",
+          "path": "assets/images/projects/vikas-bhute-farmhouse/vikas-bhute-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 241935,
+          "dimensions": {
+            "width": 1024,
+            "height": 640
+          },
+          "sha256": "1617b876537a60aec8dca244d2dcb745dffab01423b8332179003e2f2a85fddb"
+        },
+        {
+          "filename": "vikas-bhute-2.jpg",
+          "path": "assets/images/projects/vikas-bhute-farmhouse/vikas-bhute-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 193463,
+          "dimensions": {
+            "width": 1024,
+            "height": 640
+          },
+          "sha256": "df3b4aec7ecdb538a901569a2581b01a2f70741e73d69a4aba85963d9cc5d2df"
+        },
+        {
+          "filename": "vikas-bhute-3.jpg",
+          "path": "assets/images/projects/vikas-bhute-farmhouse/vikas-bhute-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 186915,
+          "dimensions": {
+            "width": 1024,
+            "height": 478
+          },
+          "sha256": "d626bb004c6a4f707a48dcced1413698295f1782ed14fb0d0c768239a8319128"
+        },
+        {
+          "filename": "vikas-bhute-4.jpg",
+          "path": "assets/images/projects/vikas-bhute-farmhouse/vikas-bhute-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 147875,
+          "dimensions": {
+            "width": 1024,
+            "height": 478
+          },
+          "sha256": "891548f103732804e36ec40cbc5c2f3b8ba46dd6ed51420b627af31621706b75"
+        },
+        {
+          "filename": "vikas-bhute-5.jpg",
+          "path": "assets/images/projects/vikas-bhute-farmhouse/vikas-bhute-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 175169,
+          "dimensions": {
+            "width": 1024,
+            "height": 478
+          },
+          "sha256": "6cc5c9f660dc51a1bd7018a89ebe664f6b8d43bf32f241a46439c85b4a0929e2"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "wardha-complex",
+      "folder_path": "assets/images/projects/wardha-complex",
+      "file_count": 2,
+      "total_size_bytes": 425702,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/wardha-complex/wardha-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "wardha-1.jpg",
+          "path": "assets/images/projects/wardha-complex/wardha-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 211298,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "ddbe3be31fd731f4bcbb30730dab33860cb5d8bf48d14ca2a5931d4219e36a4c"
+        },
+        {
+          "filename": "wardha-2.jpg",
+          "path": "assets/images/projects/wardha-complex/wardha-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 214404,
+          "dimensions": {
+            "width": 1024,
+            "height": 768
+          },
+          "sha256": "276573cc1bec7f6feabb2794e196909f7b9ecec2e93a2d0a45c21cd985dbb6c9"
+        }
+      ]
+    },
+    {
+      "collection_type": "legacy_project",
+      "folder_id": "yasodha-school",
+      "folder_path": "assets/images/projects/yasodha-school",
+      "file_count": 5,
+      "total_size_bytes": 589121,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/yasodha-school/yasodha-1.jpg"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "yasodha-1.jpg",
+          "path": "assets/images/projects/yasodha-school/yasodha-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 114532,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "1dacb9fb4689c061c37e5a3869361ae24b5c70e69e00c90ad7277d434b6493fb"
+        },
+        {
+          "filename": "yasodha-2.jpg",
+          "path": "assets/images/projects/yasodha-school/yasodha-2.jpg",
+          "extension": ".jpg",
+          "size_bytes": 113564,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "33ba1920183710e4daee9b3e71afd863ddbc377b66fe68c14af45da812d3aaed"
+        },
+        {
+          "filename": "yasodha-3.jpg",
+          "path": "assets/images/projects/yasodha-school/yasodha-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 109835,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "296da45ee4569cbcb7221f0c98625f87e35fa61c54bd5064b27b5c7930aee14b"
+        },
+        {
+          "filename": "yasodha-4.jpg",
+          "path": "assets/images/projects/yasodha-school/yasodha-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 105701,
+          "dimensions": {
+            "width": 1024,
+            "height": 460
+          },
+          "sha256": "db08a83e6db08a1538990110900e0ab3df51dfaf0d3e552d16975b0cf1104324"
+        },
+        {
+          "filename": "yasodha-5.jpg",
+          "path": "assets/images/projects/yasodha-school/yasodha-5.jpg",
+          "extension": ".jpg",
+          "size_bytes": 145489,
+          "dimensions": {
+            "width": 768,
+            "height": 1024
+          },
+          "sha256": "860b555ab434d9614b1bf25b1dd1f530da4b6e7f19d3f48ba61a3b5b5990fc30"
+        }
+      ]
+    }
+  ],
+  "project_tiles": {
+    "folder_path": "assets/images/project-tiles",
+    "file_count": 31,
+    "files": [
+      {
+        "filename": "1.1-ambazari.jpg",
+        "path": "assets/images/project-tiles/1.1-ambazari.jpg",
+        "extension": ".jpg",
+        "size_bytes": 1143218,
+        "dimensions": {
+          "width": 1579,
+          "height": 2160
+        },
+        "sha256": "deecff031bbf91ab2cbd7a5d6fd939ab833937ba5283d9971d259a806ce7284b"
+      },
+      {
+        "filename": "1.2-food-court.jpg",
+        "path": "assets/images/project-tiles/1.2-food-court.jpg",
+        "extension": ".jpg",
+        "size_bytes": 988135,
+        "dimensions": {
+          "width": 2909,
+          "height": 1531
+        },
+        "sha256": "7f2e4575ccdb4a9dacab6a946ee27ba8beacab0f2163102734ecb9112e214896"
+      },
+      {
+        "filename": "1.3-babasaheb-ambedkar-bhavan.jpg",
+        "path": "assets/images/project-tiles/1.3-babasaheb-ambedkar-bhavan.jpg",
+        "extension": ".jpg",
+        "size_bytes": 475058,
+        "dimensions": {
+          "width": 2054,
+          "height": 1088
+        },
+        "sha256": "c71ccc1bd175357aa68b76fa3bb67bd18379ce6f18bc967fcb341d95ee66406d"
+      },
+      {
+        "filename": "1.4-sunshine-club.bmp",
+        "path": "assets/images/project-tiles/1.4-sunshine-club.bmp",
+        "extension": ".bmp",
+        "size_bytes": 2124022,
+        "dimensions": {
+          "width": 1724,
+          "height": 308
+        },
+        "sha256": "011e73338c3f9cd23d543034d2c79d9afe1497eaed4fb982d662507a06c108f1"
+      },
+      {
+        "filename": "2.1-balaji-banquet.jpg",
+        "path": "assets/images/project-tiles/2.1-balaji-banquet.jpg",
+        "extension": ".jpg",
+        "size_bytes": 3174798,
+        "dimensions": {
+          "width": 3508,
+          "height": 2869
+        },
+        "sha256": "7e7475a7ebd33928a8be8a2f7ccef4539743838926acd4966daee0dfaeb3ccd7"
+      },
+      {
+        "filename": "3.1-balaji-multiplex.jpg",
+        "path": "assets/images/project-tiles/3.1-balaji-multiplex.jpg",
+        "extension": ".jpg",
+        "size_bytes": 1529891,
+        "dimensions": {
+          "width": 4736,
+          "height": 2262
+        },
+        "sha256": "e3f1d44c4017099df16d3ba0a57c391d4f914343079d4f6de20a246c63fc3a8d"
+      },
+      {
+        "filename": "4.1-hotel-galaxy.jpg",
+        "path": "assets/images/project-tiles/4.1-hotel-galaxy.jpg",
+        "extension": ".jpg",
+        "size_bytes": 679298,
+        "dimensions": {
+          "width": 1460,
+          "height": 2216
+        },
+        "sha256": "30640028e7d799bc8a362c89a201b71d981e97417f071142821dd903fb236aa0"
+      },
+      {
+        "filename": "4.2-dwarka-garden-restaurant.jpg",
+        "path": "assets/images/project-tiles/4.2-dwarka-garden-restaurant.jpg",
+        "extension": ".jpg",
+        "size_bytes": 744425,
+        "dimensions": {
+          "width": 1765,
+          "height": 1120
+        },
+        "sha256": "09a77e002e5b9dfba00f52038054bf153f3cd39f91c1d6b4734ee4c313006822"
+      },
+      {
+        "filename": "5.1-tadoba-resort.jpg",
+        "path": "assets/images/project-tiles/5.1-tadoba-resort.jpg",
+        "extension": ".jpg",
+        "size_bytes": 124523,
+        "dimensions": {
+          "width": 755,
+          "height": 1599
+        },
+        "sha256": "39e583359f180aedd4933a8c8e48ad8df07c6beee6aeca44496aa7772e7e8c06"
+      },
+      {
+        "filename": "5.2-ramtek-mansar.jpg",
+        "path": "assets/images/project-tiles/5.2-ramtek-mansar.jpg",
+        "extension": ".jpg",
+        "size_bytes": 516240,
+        "dimensions": {
+          "width": 1926,
+          "height": 794
+        },
+        "sha256": "2378fb5baff5e035f20c71a9de97c7edb91bddac2b07e1a81ea24def0e8d3296"
+      },
+      {
+        "filename": "6.1-yashoda-public-school.jpg",
+        "path": "assets/images/project-tiles/6.1-yashoda-public-school.jpg",
+        "extension": ".jpg",
+        "size_bytes": 1297738,
+        "dimensions": {
+          "width": 3264,
+          "height": 1468
+        },
+        "sha256": "bd09e90a7bc3fca1ab58ea524e61b6ed204c7d0bb3baf419c8227cfe6e1292e0"
+      },
+      {
+        "filename": "7.1-kriims-hospital.jpg",
+        "path": "assets/images/project-tiles/7.1-kriims-hospital.jpg",
+        "extension": ".jpg",
+        "size_bytes": 249863,
+        "dimensions": {
+          "width": 1078,
+          "height": 1439
+        },
+        "sha256": "a724fe6f642af34fed48b63f6ccc21b2b526557cfea10b0e974db06744bc1d73"
+      },
+      {
+        "filename": "8.1-dr.-vikas-bhute.jpg",
+        "path": "assets/images/project-tiles/8.1-dr.-vikas-bhute.jpg",
+        "extension": ".jpg",
+        "size_bytes": 971468,
+        "dimensions": {
+          "width": 3200,
+          "height": 1278
+        },
+        "sha256": "2572189156734cd39afce367bf409898ac9980e397cf500a821ec4e6fbd5e617"
+      },
+      {
+        "filename": "8.2-numbhorkar.jpg",
+        "path": "assets/images/project-tiles/8.2-numbhorkar.jpg",
+        "extension": ".jpg",
+        "size_bytes": 957480,
+        "dimensions": {
+          "width": 2871,
+          "height": 1417
+        },
+        "sha256": "1277b395231af13d7f39d3a9e1ec45ac186f752a3ec47eb8525698dbca69bc44"
+      },
+      {
+        "filename": "9.1-swami-pride-apartments.jpg",
+        "path": "assets/images/project-tiles/9.1-swami-pride-apartments.jpg",
+        "extension": ".jpg",
+        "size_bytes": 558224,
+        "dimensions": {
+          "width": 1121,
+          "height": 2400
+        },
+        "sha256": "ac168b1fea05fc0bb76d88656723ddafb8a306eacde0f88d6d7602e6c8c5f721"
+      },
+      {
+        "filename": "9.2-pratap-nagar-apartment.jpg",
+        "path": "assets/images/project-tiles/9.2-pratap-nagar-apartment.jpg",
+        "extension": ".jpg",
+        "size_bytes": 944535,
+        "dimensions": {
+          "width": 1982,
+          "height": 2400
+        },
+        "sha256": "6ef708bd19b5eedba16ad7781d204f080259addfd0cce51a21c8b8fbaadb913d"
+      },
+      {
+        "filename": "9.4-friends-colony.jpg",
+        "path": "assets/images/project-tiles/9.4-friends-colony.jpg",
+        "extension": ".jpg",
+        "size_bytes": 537883,
+        "dimensions": {
+          "width": 1124,
+          "height": 2400
+        },
+        "sha256": "d509614cbac66be5cbff9e78b7bb4f2c1f6031f4df85d9e1cf1ca7964fbc84e6"
+      },
+      {
+        "filename": "11.1-dr.-sachin-patil.jpg",
+        "path": "assets/images/project-tiles/11.1-dr.-sachin-patil.jpg",
+        "extension": ".jpg",
+        "size_bytes": 510498,
+        "dimensions": {
+          "width": 1887,
+          "height": 1585
+        },
+        "sha256": "5160a458f9e4d85c749ee1d14b650d9ffde200135c9147616c71df32c48c2524"
+      },
+      {
+        "filename": "11.2-atul-borkar.jpg",
+        "path": "assets/images/project-tiles/11.2-atul-borkar.jpg",
+        "extension": ".jpg",
+        "size_bytes": 1034883,
+        "dimensions": {
+          "width": 1557,
+          "height": 2416
+        },
+        "sha256": "8f7ed12bce32375cb35affd73a109a69a63bea497adf20026184d1aadefc63d9"
+      },
+      {
+        "filename": "11.4-ghatole-residence.jpg",
+        "path": "assets/images/project-tiles/11.4-ghatole-residence.jpg",
+        "extension": ".jpg",
+        "size_bytes": 114589,
+        "dimensions": {
+          "width": 1230,
+          "height": 552
+        },
+        "sha256": "5d62c5fee1579cfed99b43f85f4478637a9961dec6352b4991313d73869e28a5"
+      },
+      {
+        "filename": "11.5-rajesh-gorle.jpg",
+        "path": "assets/images/project-tiles/11.5-rajesh-gorle.jpg",
+        "extension": ".jpg",
+        "size_bytes": 877036,
+        "dimensions": {
+          "width": 2057,
+          "height": 1550
+        },
+        "sha256": "4a96a3a954be83ccdb8c6768b6a30a1da15a82b8411bdc89f5b014b7f8d1bb20"
+      },
+      {
+        "filename": "11.6-raju-kotewar.jpg",
+        "path": "assets/images/project-tiles/11.6-raju-kotewar.jpg",
+        "extension": ".jpg",
+        "size_bytes": 712536,
+        "dimensions": {
+          "width": 1718,
+          "height": 2159
+        },
+        "sha256": "eee708e707ae1798a7dee73f7515ed6736cb6f15c54a04f8d96fe5514b5265e6"
+      },
+      {
+        "filename": "11.7-sulekha-tai-kumbhare.jpg",
+        "path": "assets/images/project-tiles/11.7-sulekha-tai-kumbhare.jpg",
+        "extension": ".jpg",
+        "size_bytes": 118651,
+        "dimensions": {
+          "width": 795,
+          "height": 452
+        },
+        "sha256": "dc53db7304daebadffa31666cdf08ed3ed63d09a051d5b4694bced3d54c75864"
+      },
+      {
+        "filename": "11.8-ad-motwani.jpg",
+        "path": "assets/images/project-tiles/11.8-ad-motwani.jpg",
+        "extension": ".jpg",
+        "size_bytes": 1337396,
+        "dimensions": {
+          "width": 1754,
+          "height": 2400
+        },
+        "sha256": "41970ee3eec8269734136973c8ed733cbe9e35bb647a6d6529a2e86c96b24e24"
+      },
+      {
+        "filename": "11.9-abhishek.jpg",
+        "path": "assets/images/project-tiles/11.9-abhishek.jpg",
+        "extension": ".jpg",
+        "size_bytes": 563110,
+        "dimensions": {
+          "width": 1386,
+          "height": 1800
+        },
+        "sha256": "e503acd12375940633bae7cbd5c28922119198e7f2d248909ae519401ede32f9"
+      },
+      {
+        "filename": "11.10-babbu-sheikh.jpg",
+        "path": "assets/images/project-tiles/11.10-babbu-sheikh.jpg",
+        "extension": ".jpg",
+        "size_bytes": 65355,
+        "dimensions": {
+          "width": 1063,
+          "height": 414
+        },
+        "sha256": "bfcd0bb8f2e6c1f51d1805be5c7a92806d8312e777792c8487f5dfae7266a2a4"
+      },
+      {
+        "filename": "11.12-tushar-shelke.jpg",
+        "path": "assets/images/project-tiles/11.12-tushar-shelke.jpg",
+        "extension": ".jpg",
+        "size_bytes": 828790,
+        "dimensions": {
+          "width": 1730,
+          "height": 2335
+        },
+        "sha256": "2106c4c9ec545d4cbd05af96b2c2959195614992d47b1b2ddd6b0e0ac1c55f0b"
+      },
+      {
+        "filename": "11.13-rajesh-ghangane.jpg",
+        "path": "assets/images/project-tiles/11.13-rajesh-ghangane.jpg",
+        "extension": ".jpg",
+        "size_bytes": 446649,
+        "dimensions": {
+          "width": 1017,
+          "height": 1894
+        },
+        "sha256": "b41fcd86a88f3099039c81036c315b6a5329a623c140f2ee0f928e493c92829d"
+      },
+      {
+        "filename": "11.14-ajay-sard.jpg",
+        "path": "assets/images/project-tiles/11.14-ajay-sard.jpg",
+        "extension": ".jpg",
+        "size_bytes": 124173,
+        "dimensions": {
+          "width": 988,
+          "height": 508
+        },
+        "sha256": "01f5b766f431a1eb5561c921ad7427c14b2a0ea0af060f440ec6fab109418d5f"
+      },
+      {
+        "filename": "12.2-chandrakant-yenurkar.jpg",
+        "path": "assets/images/project-tiles/12.2-chandrakant-yenurkar.jpg",
+        "extension": ".jpg",
+        "size_bytes": 81583,
+        "dimensions": {
+          "width": 736,
+          "height": 675
+        },
+        "sha256": "9bd4e2d9997a914a7806a7a497da7b69c94f8f75503442626a8835ba09c85c3b"
+      },
+      {
+        "filename": "12.4-hemant-balekar.jpg",
+        "path": "assets/images/project-tiles/12.4-hemant-balekar.jpg",
+        "extension": ".jpg",
+        "size_bytes": 53361,
+        "dimensions": {
+          "width": 564,
+          "height": 564
+        },
+        "sha256": "1c093a1c451eb3970cc90483e8a75c6b2083b013b4831a2b59fe88d7a51feec2"
+      }
+    ]
+  },
+  "other_image_folders": [
+    {
+      "collection_type": "other_image_folder",
+      "folder_id": "hero",
+      "folder_path": "assets/images/hero",
+      "file_count": 5,
+      "total_size_bytes": 1322639,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/hero/hero-1.jpg",
+        "assets/images/hero/hero-2.jpeg",
+        "assets/images/hero/hero-3.jpg",
+        "assets/images/hero/hero-4.jpg",
+        "assets/images/hero/hero-5.jpeg"
+      ],
+      "cover_candidate_method": "filename starts with cover/thumb/main/hero",
+      "files": [
+        {
+          "filename": "hero-1.jpg",
+          "path": "assets/images/hero/hero-1.jpg",
+          "extension": ".jpg",
+          "size_bytes": 160295,
+          "dimensions": {
+            "width": 1024,
+            "height": 585
+          },
+          "sha256": "f40ff45413fea38665433a3f890a956f12d1ccdec9c13f44cf5d29400b350bf6"
+        },
+        {
+          "filename": "hero-2.jpeg",
+          "path": "assets/images/hero/hero-2.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 404647,
+          "dimensions": {
+            "width": 1600,
+            "height": 1066
+          },
+          "sha256": "5a11a87dfe63c5e84cf59e4ef40ebb882dfdd95f188889c94cb10aad33872938"
+        },
+        {
+          "filename": "hero-3.jpg",
+          "path": "assets/images/hero/hero-3.jpg",
+          "extension": ".jpg",
+          "size_bytes": 186657,
+          "dimensions": {
+            "width": 1024,
+            "height": 682
+          },
+          "sha256": "4ff3f34e6237fbdd3855ae3a0e03f56e1bae9021fc1e9ba4aa657badc938f8c3"
+        },
+        {
+          "filename": "hero-4.jpg",
+          "path": "assets/images/hero/hero-4.jpg",
+          "extension": ".jpg",
+          "size_bytes": 143223,
+          "dimensions": {
+            "width": 1024,
+            "height": 512
+          },
+          "sha256": "5d1a26282721ac494ad5a18407257ce27297cec0e0db70e16692c5bb082ca482"
+        },
+        {
+          "filename": "hero-5.jpeg",
+          "path": "assets/images/hero/hero-5.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 427817,
+          "dimensions": {
+            "width": 1600,
+            "height": 1066
+          },
+          "sha256": "794acac04a58d026502a1bd9653617a6116494212a8dc11fe6d78d3f28a5073c"
+        }
+      ]
+    },
+    {
+      "collection_type": "other_image_folder",
+      "folder_id": "services",
+      "folder_path": "assets/images/services",
+      "file_count": 6,
+      "total_size_bytes": 3326828,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/services/concept-development.png"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "concept-development.png",
+          "path": "assets/images/services/concept-development.png",
+          "extension": ".png",
+          "size_bytes": 258186,
+          "dimensions": {
+            "width": 750,
+            "height": 422
+          },
+          "sha256": "52e1032f094ae2ac728b9b8f5b3d81c8a08527c741028aba9d245ddfaf46dea4"
+        },
+        {
+          "filename": "interior-design.jpg",
+          "path": "assets/images/services/interior-design.jpg",
+          "extension": ".jpg",
+          "size_bytes": 415307,
+          "dimensions": {
+            "width": 1024,
+            "height": 682
+          },
+          "sha256": "2359f2d860a45ccc7ac3d976c05bef97ce3348dbea4ebc4ac469b98c98ed9556"
+        },
+        {
+          "filename": "landscape-architecture.png",
+          "path": "assets/images/services/landscape-architecture.png",
+          "extension": ".png",
+          "size_bytes": 969903,
+          "dimensions": {
+            "width": 1024,
+            "height": 506
+          },
+          "sha256": "457391c2cce2e03b07e628db22a6dc693828e9353f90a0f6334343220070102e"
+        },
+        {
+          "filename": "project-management.png",
+          "path": "assets/images/services/project-management.png",
+          "extension": ".png",
+          "size_bytes": 881850,
+          "dimensions": {
+            "width": 1024,
+            "height": 576
+          },
+          "sha256": "e239704fb4d4b8a523cb90f673f6c732a4484dedb2a6f992916d51355a3cae1a"
+        },
+        {
+          "filename": "renovation-restoration.jpg",
+          "path": "assets/images/services/renovation-restoration.jpg",
+          "extension": ".jpg",
+          "size_bytes": 404640,
+          "dimensions": {
+            "width": 1024,
+            "height": 682
+          },
+          "sha256": "1ae373c1f4367695cc2a559129db12efc5e5f714ccc01e51f27d22fa097a9c64"
+        },
+        {
+          "filename": "residential-commercial.png",
+          "path": "assets/images/services/residential-commercial.png",
+          "extension": ".png",
+          "size_bytes": 396942,
+          "dimensions": {
+            "width": 800,
+            "height": 531
+          },
+          "sha256": "24ebfcb0ee03746bb085b0e703fa15d2da9c6fb97b109fd9ed3e081169c7ab83"
+        }
+      ]
+    },
+    {
+      "collection_type": "other_image_folder",
+      "folder_id": "team",
+      "folder_path": "assets/images/team",
+      "file_count": 1,
+      "total_size_bytes": 659003,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/team/abhijit-gaulkar.png"
+      ],
+      "cover_candidate_method": "no filename match; first file in filename order",
+      "files": [
+        {
+          "filename": "abhijit-gaulkar.png",
+          "path": "assets/images/team/abhijit-gaulkar.png",
+          "extension": ".png",
+          "size_bytes": 659003,
+          "dimensions": {
+            "width": 584,
+            "height": 784
+          },
+          "sha256": "15d390835512ea74164610d1bc768f22764b808f193f063f000ff13b3ebdf55c"
+        }
+      ]
+    }
+  ],
+  "branding_files": [
+    {
+      "filename": "android-chrome-192x192.png",
+      "path": "assets/android-chrome-192x192.png",
+      "extension": ".png",
+      "size_bytes": 72275,
+      "dimensions": {
+        "width": 192,
+        "height": 192
+      },
+      "sha256": "b04fa12f8857a0ecee23d44ac4a6d30544ab9c9b79c000d35d9472369bd5fc2c"
+    },
+    {
+      "filename": "android-chrome-512x512.png",
+      "path": "assets/android-chrome-512x512.png",
+      "extension": ".png",
+      "size_bytes": 358817,
+      "dimensions": {
+        "width": 512,
+        "height": 512
+      },
+      "sha256": "1258e300b54cda799e8a224b5187cee9634d40db9a302d41425cde400de22aca"
+    },
+    {
+      "filename": "apple-touch-icon.png",
+      "path": "assets/apple-touch-icon.png",
+      "extension": ".png",
+      "size_bytes": 63944,
+      "dimensions": {
+        "width": 180,
+        "height": 180
+      },
+      "sha256": "1c539f248c306ea07afb58019b6ea49ff676f11166c0bb33dc8c24429e628ece"
+    },
+    {
+      "filename": "favicon-16x16.png",
+      "path": "assets/favicon-16x16.png",
+      "extension": ".png",
+      "size_bytes": 882,
+      "dimensions": {
+        "width": 16,
+        "height": 16
+      },
+      "sha256": "18a9a5a1c69767902f56ec0048900bcd1ddcf39c8bcc4f0cb33207a97c5bff6a"
+    },
+    {
+      "filename": "favicon-32x32.png",
+      "path": "assets/favicon-32x32.png",
+      "extension": ".png",
+      "size_bytes": 2841,
+      "dimensions": {
+        "width": 32,
+        "height": 32
+      },
+      "sha256": "7256a9c90f99185e81836180601d38042dd4bb256cc99757546c0cc73b00deec"
+    },
+    {
+      "filename": "favicon.ico",
+      "path": "assets/favicon.ico",
+      "extension": ".ico",
+      "size_bytes": 18795,
+      "dimensions": {
+        "width": 64,
+        "height": 64
+      },
+      "sha256": "130fc728728709ccd19dccb8c96d368437d5dd42c6c8e3d67af38e3a61ad2672"
+    },
+    {
+      "filename": "favicon-source-original.jpg",
+      "path": "assets/images/favicon-source-original.jpg",
+      "extension": ".jpg",
+      "size_bytes": 29105,
+      "dimensions": {
+        "width": 282,
+        "height": 277
+      },
+      "sha256": "84878fb5e19f323f20543b98b6225c52b3f8bf0105dd5dc94186f229c8a41d6f"
+    },
+    {
+      "filename": "logo-black.jpg",
+      "path": "assets/images/logo-black.jpg",
+      "extension": ".jpg",
+      "size_bytes": 16855,
+      "dimensions": {
+        "width": 1024,
+        "height": 576
+      },
+      "sha256": "f1fae6f7cc32711c19d0203ae22d9d93882ad6cd200d47991fc9937af9863b99"
+    },
+    {
+      "filename": "logo-white.jpg",
+      "path": "assets/images/logo-white.jpg",
+      "extension": ".jpg",
+      "size_bytes": 29105,
+      "dimensions": {
+        "width": 282,
+        "height": 277
+      },
+      "sha256": "84878fb5e19f323f20543b98b6225c52b3f8bf0105dd5dc94186f229c8a41d6f"
+    }
+  ],
+  "loose_files_directly_in_projects_dir": []
+}
