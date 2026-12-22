@@ -1,26 +1,38 @@
 "use client";
 
-import Link from "next/link";
-import { useMemo, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { motion } from "motion/react";
+import { RotateCcw } from "lucide-react";
+import { MOTION_CONFIG } from "@/lib/motion/config";
 import {
-  ALL_PROJECTS,
   DS16_PROJECTS,
   LEGACY_PROJECTS,
   PROJECT_CATEGORIES,
-  toAssetUrl,
 } from "@/data/projects";
-import { UncroppedMedia } from "@/components/UncroppedMedia";
+import { PROJECT_CATEGORY_INDEX } from "@/data/projectCategoryIndex";
+import {
+  ProjectCategoryFilter,
+  type CategoryFilterOption,
+} from "@/components/portfolio/ProjectCategoryFilter";
+import { ProjectCategoryIndex } from "@/components/portfolio/ProjectCategoryIndex";
+import { ProjectGrid } from "@/components/portfolio/ProjectGrid";
 import { trackEvent } from "@/lib/analytics";
 
 interface ProjectsExplorerProps {
   initialCategory?: string;
 }
 
-export function ProjectsExplorer({ initialCategory = "all" }: ProjectsExplorerProps) {
+export function ProjectsExplorer({
+  initialCategory = "all",
+}: ProjectsExplorerProps) {
   const [selectedFilter, setSelectedFilter] = useState<string>(initialCategory);
+  const listingsRef = useRef<HTMLDivElement>(null);
 
-  const availableCategories = useMemo(() => {
+  useEffect(() => {
+    setSelectedFilter(initialCategory);
+  }, [initialCategory]);
+
+  const availableCategories = useMemo<CategoryFilterOption[]>(() => {
     const counts = new Map<string, number>();
     for (const p of DS16_PROJECTS) {
       if (p.categoryId) {
@@ -29,137 +41,141 @@ export function ProjectsExplorer({ initialCategory = "all" }: ProjectsExplorerPr
     }
     return Object.entries(PROJECT_CATEGORIES)
       .filter(([id]) => (counts.get(id) ?? 0) > 0)
-      .map(([id, name]) => ({ id, name, count: counts.get(id) ?? 0 }));
+      .map(([id, name]) => ({
+        id,
+        label: name,
+        count: counts.get(id) ?? 0,
+      }));
   }, []);
+
+  const archiveOption: CategoryFilterOption = useMemo(
+    () => ({
+      id: "legacy",
+      label: "Archive Collections",
+      count: LEGACY_PROJECTS.length,
+      isArchive: true,
+    }),
+    []
+  );
+
+  const isArchiveView = selectedFilter === "legacy";
+
+  const activeIndexCategory = useMemo(
+    () => PROJECT_CATEGORY_INDEX.find((c) => c.id === selectedFilter) ?? null,
+    [selectedFilter]
+  );
 
   const filteredProjects = useMemo(() => {
     if (selectedFilter === "all") return DS16_PROJECTS;
     if (selectedFilter === "legacy") return LEGACY_PROJECTS;
-    if (selectedFilter === "all-collections") return ALL_PROJECTS;
     return DS16_PROJECTS.filter((p) => p.categoryId === selectedFilter);
   }, [selectedFilter]);
 
+  const syncUrl = (id: string) => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    if (id === "all") {
+      url.searchParams.delete("category");
+      url.hash = "";
+    } else {
+      url.searchParams.set("category", id);
+    }
+    window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+  };
+
+  const handleFilterChange = (id: string) => {
+    setSelectedFilter(id);
+    syncUrl(id);
+    trackEvent("project_filter", id);
+  };
+
+  const handleIndexSelect = (id: string) => {
+    setSelectedFilter(id);
+    if (typeof window !== "undefined") {
+      const url = new URL(window.location.href);
+      url.searchParams.set("category", id);
+      url.hash = "project-listings";
+      window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+    }
+    trackEvent("project_filter", id);
+    listingsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
   return (
     <div>
+      <ProjectCategoryIndex
+        selectedCategory={selectedFilter}
+        onSelectCategory={handleIndexSelect}
+      />
+
       <div
-        role="tablist"
-        aria-label="Filter projects by category"
-        className="flex flex-wrap gap-2 border-b border-[#B9B5AF] pb-6"
+        id="project-listings"
+        ref={listingsRef}
+        className="scroll-mt-24 border-t border-[#B9B5AF]/45 pt-10 md:pt-14"
       >
-        <button
-          type="button"
-          role="tab"
-          aria-selected={selectedFilter === "all"}
-          onClick={() => setSelectedFilter("all")}
-          className={`px-4 py-2 font-mono text-xs uppercase tracking-[0.08em] transition-colors ${
-            selectedFilter === "all"
-              ? "bg-[#0B0B0D] text-[#FFFFFF]"
-              : "border border-[#B9B5AF] bg-[#FFFFFF] text-[#242424] hover:border-[#0B0B0D]"
-          }`}
+        {activeIndexCategory && (
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-l-2 border-[#DF6A34] bg-[#FFFFFF]/75 px-4 py-3 sm:px-5">
+            <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#242424]">
+              <span className="text-[#DF6A34] tabular-nums">
+                {activeIndexCategory.number}
+              </span>
+              <span className="mx-2 text-[#B9B5AF]">/</span>
+              <span className="font-medium text-[#0B0B0D]">
+                {activeIndexCategory.label}
+              </span>
+              <span className="ml-2 text-[#77736E] tabular-nums">
+                ({filteredProjects.length}{" "}
+                {filteredProjects.length === 1 ? "project" : "projects"})
+              </span>
+            </p>
+            <button
+              type="button"
+              onClick={() => handleFilterChange("all")}
+              className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#77736E] transition-colors hover:text-[#DF6A34]"
+            >
+              <RotateCcw className="h-3 w-3" />
+              <span>View All Projects</span>
+            </button>
+          </div>
+        )}
+
+        <ProjectCategoryFilter
+          options={availableCategories}
+          selectedFilter={selectedFilter}
+          onSelect={handleFilterChange}
+          totalLabel="All Projects"
+          totalCount={DS16_PROJECTS.length}
+          archiveOption={archiveOption}
+        />
+
+        {isArchiveView && (
+          <div className="mt-6 border-l-2 border-[#77736E] bg-[#E8E2D8]/60 px-5 py-3.5 text-sm text-[#242424]">
+            <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#77736E]">
+              Archive Collections —{" "}
+            </span>
+            Preserved legacy studio directories retained with original folder
+            identifiers and uncropped imagery pending full metadata verification.
+          </div>
+        )}
+
+        <motion.div
+          key={selectedFilter}
+          initial={{ opacity: 0, y: 8 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: MOTION_CONFIG.duration.fast,
+            ease: MOTION_CONFIG.ease.architectural,
+          }}
+          className="mt-8 md:mt-12"
         >
-          DS16 Portfolio ({DS16_PROJECTS.length})
-        </button>
-
-        {availableCategories.map((cat) => (
-          <button
-            key={cat.id}
-            type="button"
-            role="tab"
-            aria-selected={selectedFilter === cat.id}
-            onClick={() => setSelectedFilter(cat.id)}
-            className={`px-4 py-2 font-mono text-xs uppercase tracking-[0.08em] transition-colors ${
-              selectedFilter === cat.id
-                ? "bg-[#DF6A34] text-[#FFFFFF]"
-                : "border border-[#B9B5AF] bg-[#FFFFFF] text-[#242424] hover:border-[#0B0B0D]"
-            }`}
-          >
-            {cat.id} · {cat.name} ({cat.count})
-          </button>
-        ))}
-
-        <button
-          type="button"
-          role="tab"
-          aria-selected={selectedFilter === "legacy"}
-          onClick={() => setSelectedFilter("legacy")}
-          className={`px-4 py-2 font-mono text-xs uppercase tracking-[0.08em] transition-colors ${
-            selectedFilter === "legacy"
-              ? "bg-[#0B0B0D] text-[#FFFFFF]"
-              : "border border-[#B9B5AF] bg-[#E8E2D8] text-[#242424] hover:border-[#0B0B0D]"
-          }`}
-        >
-          Archive Collections ({LEGACY_PROJECTS.length})
-        </button>
-      </div>
-
-      <div className="mt-10 grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-12">
-        {filteredProjects.map((project, idx) => {
-          const spanClass =
-            idx % 4 === 0
-              ? "md:col-span-7"
-              : idx % 4 === 1
-                ? "md:col-span-5"
-                : "md:col-span-6";
-
-          return (
-            <article key={project.slug} className={spanClass}>
-              <Link
-                href={`/projects/${project.slug}`}
-                onClick={() => trackEvent("project_visit", project.slug)}
-                className="group block border border-[#B9B5AF] bg-[#FFFFFF] p-3 transition-colors duration-200 hover:border-[#DF6A34]"
-              >
-                {project.coverImage ? (
-                  <div className="bg-[#F4F1EB] p-1.5">
-                    <UncroppedMedia
-                      src={toAssetUrl(project.coverImage.path)}
-                      alt={`${project.title} — ${project.categoryName}`}
-                      dimensions={project.coverImage.dimensions}
-                    />
-                  </div>
-                ) : (
-                  <div className="flex min-h-[180px] items-center justify-center bg-[#E8E2D8] p-6 font-mono text-xs text-[#77736E]">
-                    Media folder {project.folderPath} ({project.mediaFiles.length}{" "}
-                    files)
-                  </div>
-                )}
-
-                <div className="mt-4 flex flex-wrap items-start justify-between gap-3 px-1 pb-1">
-                  <div>
-                    <div className="flex flex-wrap items-center gap-2 font-mono text-xs uppercase tracking-[0.08em] text-[#77736E]">
-                      <span>{project.folderId}</span>
-                      <span>·</span>
-                      <span>{project.categoryName}</span>
-                      {project.status && (
-                        <>
-                          <span>·</span>
-                          <span className="text-[#DF6A34]">{project.status}</span>
-                        </>
-                      )}
-                    </div>
-                    <h2 className="font-display mt-1.5 text-2xl font-semibold uppercase text-[#0B0B0D] transition-colors group-hover:text-[#DF6A34] sm:text-3xl">
-                      {project.title}
-                    </h2>
-                    {project.location && (
-                      <p className="font-mono mt-1 text-xs text-[#77736E]">
-                        {project.location}
-                      </p>
-                    )}
-                    {project.verificationStatus === "requires-verification" && (
-                      <p className="font-mono mt-1.5 text-[11px] uppercase tracking-[0.06em] text-[#77736E]">
-                        Metadata pending verification
-                      </p>
-                    )}
-                  </div>
-
-                  <span className="inline-flex items-center gap-1 font-mono text-xs uppercase tracking-[0.08em] text-[#0B0B0D] group-hover:text-[#DF6A34]">
-                    {project.mediaFiles.length} Files
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </span>
-                </div>
-              </Link>
-            </article>
-          );
-        })}
+          <ProjectGrid
+            projects={filteredProjects}
+            enableEditorialHighlights={selectedFilter === "all"}
+            showAssetCount
+            showStatus={!isArchiveView}
+            prioritizeFirstRow
+          />
+        </motion.div>
       </div>
     </div>
   );

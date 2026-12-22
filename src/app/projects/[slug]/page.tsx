@@ -7,10 +7,11 @@ import {
   getAdjacentProjects,
   getProjectBySlug,
   getRelatedProjects,
-  isVideoFile,
   toAssetUrl,
 } from "@/data/projects";
 import { UncroppedMedia } from "@/components/UncroppedMedia";
+import { ProjectGallery } from "@/components/portfolio/ProjectGallery";
+import { TextReveal } from "@/components/motion";
 
 export function generateStaticParams() {
   return ALL_PROJECTS.map((project) => ({ slug: project.slug }));
@@ -47,7 +48,7 @@ export default async function ProjectDetailPage({
 
   return (
     <>
-      <section className="border-b border-[#B9B5AF] bg-[#F4F1EB] py-12 md:py-20">
+      <section className="ds16-surface-page-hero py-12 md:py-16">
         <div className="ds16-container">
           <Link
             href="/projects"
@@ -58,12 +59,12 @@ export default async function ProjectDetailPage({
 
           <div className="mt-6 grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
-              <p className="font-mono text-xs uppercase tracking-[0.14em] text-[#DF6A34]">
+              <TextReveal as="p" variant="eyebrow" immediate delay={0.04} className="font-mono text-xs uppercase tracking-[0.14em] text-[#DF6A34]">
                 {project.categoryName} · Folder ID {project.folderId}
-              </p>
-              <h1 className="font-display mt-3 text-[clamp(2.5rem,5vw,4.25rem)] font-bold uppercase leading-[0.95] text-[#0B0B0D]">
+              </TextReveal>
+              <TextReveal as="h1" variant="hero" immediate clipReveal delay={0.1} className="font-display mt-3 text-[clamp(2.5rem,5vw,4.25rem)] font-bold uppercase leading-[0.95] text-[#0B0B0D]">
                 {project.title}
-              </h1>
+              </TextReveal>
             </div>
 
             <div className="border-t border-[#B9B5AF] pt-4 lg:col-span-4 lg:border-t-0 lg:border-l lg:pl-6 lg:pt-0">
@@ -115,39 +116,16 @@ export default async function ProjectDetailPage({
         </div>
       </section>
 
-      <section className="ds16-section border-b border-[#B9B5AF] bg-[#FFFFFF]">
-        <div className="ds16-container space-y-10">
-          {project.mediaFiles.map((file, idx) => {
-            const video = isVideoFile(file);
-            return (
-              <figure
-                key={file.sha256 + file.path}
-                className="border border-[#E8E2D8] bg-[#F4F1EB] p-2 sm:p-4"
-              >
-                <UncroppedMedia
-                  src={toAssetUrl(file.path)}
-                  alt={`${project.title} — Media ${idx + 1} (${file.filename})`}
-                  dimensions={file.dimensions}
-                  priority={idx === 0}
-                  isVideo={video}
-                />
-                <figcaption className="mt-3 flex flex-wrap items-center justify-between gap-2 px-1 font-mono text-[11px] text-[#77736E]">
-                  <span>
-                    {String(idx + 1).padStart(2, "0")} / {file.filename}
-                  </span>
-                  <span>
-                    {file.dimensions
-                      ? `${file.dimensions.width} × ${file.dimensions.height} px`
-                      : file.extension.toUpperCase()}
-                  </span>
-                </figcaption>
-              </figure>
-            );
-          })}
+      <section className="ds16-section ds16-service-band-even">
+        <div className="ds16-container">
+          <ProjectGallery
+            projectTitle={project.title}
+            mediaFiles={project.mediaFiles}
+          />
         </div>
       </section>
 
-      <section className="border-b border-[#B9B5AF] bg-[#E8E2D8] py-12">
+      <section className="ds16-surface-sand-band py-12 md:py-16">
         <div className="ds16-container flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
           <div>
             <h2 className="font-display text-3xl font-bold uppercase text-[#0B0B0D]">
@@ -167,7 +145,7 @@ export default async function ProjectDetailPage({
       </section>
 
       {related.length > 0 && (
-        <section className="ds16-section border-b border-[#B9B5AF] bg-[#F4F1EB]">
+        <section className="ds16-section ds16-surface-principal">
           <div className="ds16-container">
             <h2 className="font-display text-3xl font-bold uppercase text-[#0B0B0D]">
               Related Projects
@@ -177,10 +155,10 @@ export default async function ProjectDetailPage({
                 <Link
                   key={item.slug}
                   href={`/projects/${item.slug}`}
-                  className="group block border border-[#B9B5AF] bg-[#FFFFFF] p-3 hover:border-[#DF6A34]"
+                  className="group ds16-glass-panel block p-3 transition-colors hover:border-[#DF6A34]"
                 >
                   {item.coverImage && (
-                    <div className="bg-[#F4F1EB] p-1">
+                    <div className="ds16-media-mat p-1">
                       <UncroppedMedia
                         src={toAssetUrl(item.coverImage.path)}
                         alt={item.title}
@@ -203,7 +181,7 @@ export default async function ProjectDetailPage({
 
       <nav
         aria-label="Previous and next project"
-        className="bg-[#FFFFFF] py-8"
+        className="ds16-surface-credibility py-10"
       >
         <div className="ds16-container flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           {prev ? (

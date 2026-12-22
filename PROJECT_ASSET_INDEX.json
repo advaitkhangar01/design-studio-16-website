@@ -6,12 +6,12 @@
   "ordering": "natural filename order (numeric-aware, case-insensitive) within each folder",
   "cover_candidates_note": "Candidates only; none are confirmed covers.",
   "summary": {
-    "ds16_project_folders": 36,
+    "ds16_project_folders": 45,
     "legacy_project_folders": 30,
-    "ds16_files": 219,
+    "ds16_files": 270,
     "legacy_files": 93,
     "project_tiles_files": 29,
-    "total_media_files_in_repo": 362
+    "total_media_files_in_repo": 413
   },
   "issues": {
     "duplicate_ds16_folder_ids": [],
@@ -170,6 +170,100 @@
   "ds16_projects": [
     {
       "collection_type": "ds16_project",
+      "folder_id": "1.1",
+      "folder_path": "assets/images/projects/Kalmeshwar Amenity Building",
+      "file_count": 2,
+      "total_size_bytes": 1190251,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Kalmeshwar Amenity Building/Day view.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "Day view.jpeg",
+          "path": "assets/images/projects/Kalmeshwar Amenity Building/Day view.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 626115,
+          "dimensions": {
+            "width": 1600,
+            "height": 900
+          },
+          "sha256": "7c5a7ed78ba0e2ec265d694c4ab30b010bcb3d3d38bfb8a70c07ae618c2ff5b7"
+        },
+        {
+          "filename": "Night View.jpeg",
+          "path": "assets/images/projects/Kalmeshwar Amenity Building/Night View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 564136,
+          "dimensions": {
+            "width": 1600,
+            "height": 900
+          },
+          "sha256": "d86322d6c7f371297c4767531e041de19d3b2956e70d42c87a64b3e36c79b445"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "1.2",
+      "folder_path": "assets/images/projects/Mandir",
+      "file_count": 4,
+      "total_size_bytes": 2020350,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Mandir/Day View.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "Day View.jpeg",
+          "path": "assets/images/projects/Mandir/Day View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 469186,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "8cbed94934c86fe8d33a987572ed23683be9fdbd894f656c66117ff05822d678"
+        },
+        {
+          "filename": "Entrance.jpeg",
+          "path": "assets/images/projects/Mandir/Entrance.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 464346,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "fd10e8c25536bfdfbbc2af130f7f329ee15832223f6d6d249244cdcd2e92d7c6"
+        },
+        {
+          "filename": "Night View.jpeg",
+          "path": "assets/images/projects/Mandir/Night View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 479709,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "ad19a5ea55b27468f177e8d0fde8f0bc93eaa2b327435bcd8213340a3891d8fc"
+        },
+        {
+          "filename": "Top View.jpeg",
+          "path": "assets/images/projects/Mandir/Top View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 607109,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "8bbfb29cced61bf01475902bbd5aebafefdba5e12d822166038afab51abace1a"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
       "folder_id": "2.1",
       "folder_path": "assets/images/projects/ds16/2.1",
       "file_count": 3,
@@ -281,6 +375,97 @@
             "height": 1088
           },
           "sha256": "c71ccc1bd175357aa68b76fa3bb67bd18379ce6f18bc967fcb341d95ee66406d"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "2.3",
+      "folder_path": "assets/images/projects/Raut Celebration, Zinga Bai Takli",
+      "file_count": 7,
+      "total_size_bytes": 3497277,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.38 PM.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.50.38 PM (1).jpeg",
+          "path": "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.38 PM (1).jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 474291,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "5a8b58806faaae2289c69b48f5cc81cfeabb21aa4a9c12de9d0ce8626deb6a21"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.50.38 PM (2).jpeg",
+          "path": "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.38 PM (2).jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 437994,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "924f0df46f680cca003dd27fff5ddcc6bed733da83f8099d4bad5bd9db1f0755"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.50.38 PM (3).jpeg",
+          "path": "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.38 PM (3).jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 442090,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "9e63c7034b8aab9e3880a3e66bf890d11db4b2020029b0f9b0f5c8c24cdd8841"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.50.38 PM.jpeg",
+          "path": "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.38 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 566558,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "11906e05d31650b15225d2f37c96ad64fbdb6b3b2d72562e4e16c6f1878ff476"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.50.39 PM (1).jpeg",
+          "path": "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.39 PM (1).jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 461902,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "9abcea34b7bdd6db1b78701d8558f02f5e203f65145fbed037b27148960f3a21"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.50.39 PM (2).jpeg",
+          "path": "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.39 PM (2).jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 612615,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "bcbb9fb3cada928efefde22aa8fb6c3ca9e15f3cc4215e0c71c368f73fc545d2"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.50.39 PM.jpeg",
+          "path": "assets/images/projects/Raut Celebration, Zinga Bai Takli/WhatsApp Image 2026-12-22 at 5.50.39 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 501827,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "918a43af972607bc798cc13488647aae4c91484b9cb58fd03312db061ff15ee0"
         }
       ]
     },
@@ -1864,6 +2049,381 @@
     },
     {
       "collection_type": "ds16_project",
+      "folder_id": "9.8",
+      "folder_path": "assets/images/projects/Asra Twins Building, Wardha",
+      "file_count": 11,
+      "total_size_bytes": 5147227,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Asra Twins Building, Wardha/Main View Front.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "Diagonal View 2.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Diagonal View 2.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 442674,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "2eda97c0d2d2d92e97e90702e1deb6afb89c01bb92e55a13f4f6b10c440f2db0"
+        },
+        {
+          "filename": "Diagonal View Night.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Diagonal View Night.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 446605,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "a88f81b3e00c5d6676b9877d5507bdac9564fbf8b00fea3e1e9546ab7f9b7220"
+        },
+        {
+          "filename": "Diagonal View.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Diagonal View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 446329,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "e96d5ea6e330673c67dcd9c079186f09dd1b7def4c5ea254c60161ccb9621ce9"
+        },
+        {
+          "filename": "Entrance Day.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Entrance Day.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 408915,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "c75e917079299b297ffe524f1b8d1a3e74e7638d35956d8e9bcb1383827ae1ad"
+        },
+        {
+          "filename": "Entrance Night.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Entrance Night.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 459598,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "c6300fec5c89b06e46ebdd0ce1e687290178fdb9773777462c34f1fc8bca5dea"
+        },
+        {
+          "filename": "Main View Front.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Main View Front.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 419687,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "f98b5ea10eb711bffd8ccd2c9006deece10c83c8a778e2d148ace726eefe6cda"
+        },
+        {
+          "filename": "Main View Night.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Main View Night.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 441094,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "f0ce1fef9443748c70e62c066218afd2addb592b5aa6706ed00880f36cfa374e"
+        },
+        {
+          "filename": "park.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/park.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 425233,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "f375d14fadd14cde94e7e88142155845de507e8ed6ca230abd2fc42fea5d2e2e"
+        },
+        {
+          "filename": "Top Diagonal View Day.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/Top Diagonal View Day.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 591017,
+          "dimensions": {
+            "width": 1373,
+            "height": 1146
+          },
+          "sha256": "7b5fe570134c9602148bc088389bcc43b87fc27a3a074c2e4d69627a7cbee477"
+        },
+        {
+          "filename": "top view day.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/top view day.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 479834,
+          "dimensions": {
+            "width": 1376,
+            "height": 768
+          },
+          "sha256": "1ec8da037a51f40dd1ba239401fbed30f7197c831e6be49e2b9b6597a5099367"
+        },
+        {
+          "filename": "top view night.jpeg",
+          "path": "assets/images/projects/Asra Twins Building, Wardha/top view night.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 586241,
+          "dimensions": {
+            "width": 1600,
+            "height": 893
+          },
+          "sha256": "eeb48957588a22407b01f47df5b8cafaed33146f54dd25d4239e18fc0deeaa53"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.9",
+      "folder_path": "assets/images/projects/kalmeshwar shopping complex",
+      "file_count": 4,
+      "total_size_bytes": 1833014,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/kalmeshwar shopping complex/Day View 2.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "Day View 2.jpeg",
+          "path": "assets/images/projects/kalmeshwar shopping complex/Day View 2.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 455726,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "6ee15d040d1398ee18be30ef3a05de8714ca02616630340436a89ee0c5b87a56"
+        },
+        {
+          "filename": "Day View.jpeg",
+          "path": "assets/images/projects/kalmeshwar shopping complex/Day View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 470633,
+          "dimensions": {
+            "width": 1600,
+            "height": 705
+          },
+          "sha256": "a6ef278b0923f9e423f9478869105d62f5d9321409125a29983c9e4a82fd5bd8"
+        },
+        {
+          "filename": "Evening View 2.jpeg",
+          "path": "assets/images/projects/kalmeshwar shopping complex/Evening View 2.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 460783,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "5a8f127a7b6527735abcdadc460d9947707334b53b7530954a0713cf46eff00f"
+        },
+        {
+          "filename": "Evening View.jpeg",
+          "path": "assets/images/projects/kalmeshwar shopping complex/Evening View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 445872,
+          "dimensions": {
+            "width": 1600,
+            "height": 665
+          },
+          "sha256": "eddf65d7bc3e6ae272c22708b2d4fcf357e7f62ed489530d2e7379b84adf1c1b"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "9.10",
+      "folder_path": "assets/images/projects/Milind Bachawar Apartments",
+      "file_count": 2,
+      "total_size_bytes": 1364916,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Milind Bachawar Apartments/Day View.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "Day View.jpeg",
+          "path": "assets/images/projects/Milind Bachawar Apartments/Day View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 676024,
+          "dimensions": {
+            "width": 1600,
+            "height": 1200
+          },
+          "sha256": "bf531d88a5b1c87817192178bde998ece56a2c86961acdb47b8899c0717fe1e4"
+        },
+        {
+          "filename": "Night VIew.jpeg",
+          "path": "assets/images/projects/Milind Bachawar Apartments/Night VIew.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 688892,
+          "dimensions": {
+            "width": 1448,
+            "height": 1086
+          },
+          "sha256": "bc7804c18a4edc0e642c68bb97145a549022a33868cd9825d516976d4c36af84"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "10.1",
+      "folder_path": "assets/images/projects/Mathura Nagar Plotted Development",
+      "file_count": 12,
+      "total_size_bytes": 8173304,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.08 PM.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.05 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.05 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 678902,
+          "dimensions": {
+            "width": 1448,
+            "height": 1086
+          },
+          "sha256": "711bcdfde1c6a4a32c10c65a649c0d996cfdd448932c5b03de8907e5489eeafe"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.06 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.06 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 662436,
+          "dimensions": {
+            "width": 1448,
+            "height": 1086
+          },
+          "sha256": "bba9b7efff4120169ff6d8fd7a0a4357c2b04733f57a27193321cd4e155a1c3d"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.08 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.08 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 481993,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "ad77e3adcf68248ac55c8bc3de1985a73ec2159e3e583cd2886ffc357c8b7da9"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.10 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.10 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 673431,
+          "dimensions": {
+            "width": 1448,
+            "height": 1086
+          },
+          "sha256": "8fa62e1e79a82967ad6cc7d5669fab4489686d14430c0a9454c5a55eda0d0387"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.11 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.11 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 677585,
+          "dimensions": {
+            "width": 1448,
+            "height": 1086
+          },
+          "sha256": "2659ed67458fcfba4429ddf730f29b4ada532241b590e4b6117b0b43afe67b08"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.13 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.13 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 606280,
+          "dimensions": {
+            "width": 1600,
+            "height": 849
+          },
+          "sha256": "a2bb297d0500d395715c030076568d2637e0769aea17de23615dde24760a370c"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.15 PM (1).jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.15 PM (1).jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 370521,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "1a55c474d7b9fedc3f50cac530bfba44a83f41af1e8c8ce0c01f774e6b719248"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.15 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.15 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 465705,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "84340d385cd4a7238b916c0c28edf3b6c4f532f5a4b1078790ce77d9a2e51f36"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.18 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.18 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 913996,
+          "dimensions": {
+            "width": 1600,
+            "height": 1200
+          },
+          "sha256": "2a382c22b1ccc3831452309bcf75ba40917ce1bd30e7f5387f527231e0f1d063"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.20 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.20 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 959393,
+          "dimensions": {
+            "width": 1600,
+            "height": 1200
+          },
+          "sha256": "14866cfd32dca9e1faf134154d0fcf02a19378d45d88e20f0784cf1dd338e849"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.22 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.22 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 899950,
+          "dimensions": {
+            "width": 1600,
+            "height": 1200
+          },
+          "sha256": "1701c522ef15758a1b2e9f8ffad0fc854f9ae3ef45587447f7feb9a347ba6bc2"
+        },
+        {
+          "filename": "WhatsApp Image 2026-12-22 at 5.47.24 PM.jpeg",
+          "path": "assets/images/projects/Mathura Nagar Plotted Development/WhatsApp Image 2026-12-22 at 5.47.24 PM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 783112,
+          "dimensions": {
+            "width": 1600,
+            "height": 1200
+          },
+          "sha256": "948d8e2b9e9c198fc035af9962a8680a59b5942bff4cb04a2f8b20d3039e97f2"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
       "folder_id": "11.1",
       "folder_path": "assets/images/projects/ds16/11.1",
       "file_count": 5,
@@ -2503,6 +3063,133 @@
             "height": 508
           },
           "sha256": "01f5b766f431a1eb5561c921ad7427c14b2a0ea0af060f440ec6fab109418d5f"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.15",
+      "folder_path": "assets/images/projects/Amit Mahajan Bungalow",
+      "file_count": 7,
+      "total_size_bytes": 2083192,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Amit Mahajan Bungalow/Elevation.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "bedroom 2.jpeg",
+          "path": "assets/images/projects/Amit Mahajan Bungalow/bedroom 2.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 270118,
+          "dimensions": {
+            "width": 1376,
+            "height": 768
+          },
+          "sha256": "ab8b92447ae69cc4b2373b722ac224d145ba1c1f7d84d819d9578770b3170e92"
+        },
+        {
+          "filename": "bedroom 3.jpeg",
+          "path": "assets/images/projects/Amit Mahajan Bungalow/bedroom 3.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 295081,
+          "dimensions": {
+            "width": 1376,
+            "height": 768
+          },
+          "sha256": "054fc98e419bd6bdf1685a0035306a2cc559624aefe4e05a2434ed1bf6b61b0b"
+        },
+        {
+          "filename": "BEDROOM.jpeg",
+          "path": "assets/images/projects/Amit Mahajan Bungalow/BEDROOM.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 293119,
+          "dimensions": {
+            "width": 1376,
+            "height": 768
+          },
+          "sha256": "e1b882c0fbaa9fc809042604448e83766dcc78e9836d97b89df17e19df0c4f98"
+        },
+        {
+          "filename": "drawing room.jpeg",
+          "path": "assets/images/projects/Amit Mahajan Bungalow/drawing room.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 331213,
+          "dimensions": {
+            "width": 1376,
+            "height": 768
+          },
+          "sha256": "48b24341bd099eafbcffdfb99e0523f24db33e9bec7eb7a6e9135b7166b385ef"
+        },
+        {
+          "filename": "Elevation.jpeg",
+          "path": "assets/images/projects/Amit Mahajan Bungalow/Elevation.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 309375,
+          "dimensions": {
+            "width": 1365,
+            "height": 768
+          },
+          "sha256": "ea63ad2d174429b65582d2b2ce9c7c4869275a060a71953b5963956c242eb43d"
+        },
+        {
+          "filename": "Floor PLan 2.jpeg",
+          "path": "assets/images/projects/Amit Mahajan Bungalow/Floor PLan 2.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 253830,
+          "dimensions": {
+            "width": 1376,
+            "height": 768
+          },
+          "sha256": "69aea2a248ad570543aac30a7b0ce90ab4cbd11637e4fce7bae5cbb8d71d5e50"
+        },
+        {
+          "filename": "Floor Plan.jpeg",
+          "path": "assets/images/projects/Amit Mahajan Bungalow/Floor Plan.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 330456,
+          "dimensions": {
+            "width": 1376,
+            "height": 768
+          },
+          "sha256": "b5d991a67cc86bd3165e222a8f0af7f8c33590a00ea3cdf01315193046f56a6d"
+        }
+      ]
+    },
+    {
+      "collection_type": "ds16_project",
+      "folder_id": "11.16",
+      "folder_path": "assets/images/projects/Ashish Ambhore Bungalow",
+      "file_count": 2,
+      "total_size_bytes": 858771,
+      "nested_subfolders": [],
+      "cover_candidates_unconfirmed": [
+        "assets/images/projects/Ashish Ambhore Bungalow/Day View.jpeg"
+      ],
+      "cover_candidate_method": "explicitly selected primary render",
+      "files": [
+        {
+          "filename": "Day View.jpeg",
+          "path": "assets/images/projects/Ashish Ambhore Bungalow/Day View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 414129,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "7215e44892ae74a154f385ce6392cb6014f4e474a91bbf1ec43c144544005658"
+        },
+        {
+          "filename": "Night View.jpeg",
+          "path": "assets/images/projects/Ashish Ambhore Bungalow/Night View.jpeg",
+          "extension": ".jpeg",
+          "size_bytes": 444642,
+          "dimensions": {
+            "width": 1600,
+            "height": 800
+          },
+          "sha256": "620d186901bc96243c60324b1d7c1cdc98c18d7fab3132505ea0767645b0ecf1"
         }
       ]
     },

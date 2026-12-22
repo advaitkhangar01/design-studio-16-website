@@ -3,6 +3,7 @@ import { Barlow_Condensed, IBM_Plex_Mono, Manrope } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { AnimationProvider } from "@/components/motion";
 import { STUDIO_INFO } from "@/data/studio";
 
 const barlowCondensed = Barlow_Condensed({
@@ -70,15 +71,17 @@ export default function RootLayout({
       className={`${barlowCondensed.variable} ${manrope.variable} ${ibmPlexMono.variable}`}
     >
       <body className="min-h-screen bg-[#F4F1EB] text-[#0B0B0D] antialiased">
-        <a
-          href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-[#0B0B0D] focus:px-4 focus:py-2 focus:text-sm focus:text-[#FFFFFF]"
-        >
-          Skip to main content
-        </a>
-        <SiteHeader />
-        <main id="main-content">{children}</main>
-        <SiteFooter />
+        <AnimationProvider>
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-[#0B0B0D] focus:px-4 focus:py-2 focus:text-sm focus:text-[#FFFFFF]"
+          >
+            Skip to main content
+          </a>
+          <SiteHeader />
+          <main id="main-content">{children}</main>
+          <SiteFooter />
+        </AnimationProvider>
       </body>
     </html>
   );

@@ -41,7 +41,7 @@ export function UncroppedMedia({
         height={dimensions?.height}
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : "auto"}
-        decoding={priority ? "sync" : "async"}
+        decoding="async"
         className="ds16-media-img"
       />
     </div>

@@ -70,6 +70,20 @@ interface VerifiedMeta {
 }
 
 const VERIFIED_DS16_META: Record<string, VerifiedMeta> = {
+  "1.1": {
+    title: "Kalmeshwar Amenity Building",
+    categoryId: "01",
+    location: "Kalmeshwar",
+    status: "Completed",
+    verificationStatus: "verified",
+  },
+  "1.2": {
+    title: "Mandir",
+    categoryId: "01",
+    location: null,
+    status: "Completed",
+    verificationStatus: "verified",
+  },
   "2.1": {
     title: "Balaji Banquets",
     categoryId: "02",
@@ -85,6 +99,13 @@ const VERIFIED_DS16_META: Record<string, VerifiedMeta> = {
     verificationStatus: "requires-verification",
     verificationNote:
       "Cover image matches project-tiles/1.3-babasaheb-ambedkar-bhavan.jpg while folder ID is 2.2; location requires confirmation.",
+  },
+  "2.3": {
+    title: "Raut Celebration",
+    categoryId: "02",
+    location: "Zinga Bai Takli, Nagpur",
+    status: "Completed",
+    verificationStatus: "verified",
   },
   "3.1": {
     title: "Balaji Multiplex",
@@ -191,6 +212,34 @@ const VERIFIED_DS16_META: Record<string, VerifiedMeta> = {
     status: "Under Construction",
     verificationStatus: "verified",
   },
+  "9.8": {
+    title: "Asra Twins Building",
+    categoryId: "09",
+    location: "Wardha",
+    status: "Completed",
+    verificationStatus: "verified",
+  },
+  "9.9": {
+    title: "Kalmeshwar Shopping Complex",
+    categoryId: "09",
+    location: "Kalmeshwar",
+    status: "Completed",
+    verificationStatus: "verified",
+  },
+  "9.10": {
+    title: "Milind Bachawar Apartments",
+    categoryId: "09",
+    location: null,
+    status: "Completed",
+    verificationStatus: "verified",
+  },
+  "10.1": {
+    title: "Mathura Nagar Plotted Development",
+    categoryId: "10",
+    location: "Mathura Nagar",
+    status: "Completed",
+    verificationStatus: "verified",
+  },
   "11.1": {
     title: "Dr. Sachin Patil Residence",
     categoryId: "11",
@@ -284,6 +333,20 @@ const VERIFIED_DS16_META: Record<string, VerifiedMeta> = {
     status: "Under Construction",
     verificationStatus: "verified",
   },
+  "11.15": {
+    title: "Amit Mahajan Bungalow",
+    categoryId: "11",
+    location: null,
+    status: "Completed",
+    verificationStatus: "verified",
+  },
+  "11.16": {
+    title: "Ashish Ambhore Bungalow",
+    categoryId: "11",
+    location: null,
+    status: "Completed",
+    verificationStatus: "verified",
+  },
   "12.1": {
     title: "Interior Project 12.1",
     categoryId: "12",
@@ -339,7 +402,14 @@ export function isVideoFile(file: AssetFile): boolean {
 }
 
 export function toAssetUrl(relPath: string): string {
-  return "/" + relPath.replace(/^\/+/, "");
+  return (
+    "/" +
+    relPath
+      .replace(/^\/+/, "")
+      .split("/")
+      .map((segment) => encodeURIComponent(segment))
+      .join("/")
+  );
 }
 
 function pickCover(col: RawProjectCollection): AssetFile | null {
@@ -407,7 +477,7 @@ export const LEGACY_PROJECTS: ProjectRecord[] = legacyRaw.map((col) => ({
 
 export const ALL_PROJECTS: ProjectRecord[] = [...DS16_PROJECTS, ...LEGACY_PROJECTS];
 
-const FEATURED_IDS = ["3.1", "2.1", "4.1", "6.1", "8.1", "9.4", "11.4", "12.4"];
+const FEATURED_IDS = ["9.8", "1.2", "2.3", "9.9", "1.1", "11.15", "11.16", "10.1", "9.10"];
 
 export function getFeaturedProjects(): ProjectRecord[] {
   return FEATURED_IDS.map((id) => DS16_PROJECTS.find((p) => p.folderId === id)).filter(

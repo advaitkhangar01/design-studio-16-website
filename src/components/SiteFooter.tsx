@@ -1,36 +1,45 @@
 "use client";
 
 import Link from "next/link";
+import {
+  ExternalLink,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+} from "lucide-react";
 import { STUDIO_INFO } from "@/data/studio";
 import { SERVICES } from "@/data/services";
 import { trackEvent } from "@/lib/analytics";
 
 export function SiteFooter() {
   return (
-    <footer className="border-t border-[#B9B5AF] bg-[#FFFFFF] text-[#0B0B0D]">
+    <footer className="ds16-footer-surface text-[#F4F1EB]">
       <div className="ds16-container py-16 md:py-20">
-        <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
+        <div className="grid grid-cols-1 gap-12 border-t border-[#FFFFFF]/12 pt-12 md:grid-cols-12">
           <div className="md:col-span-4">
             <Link href="/" className="inline-flex items-center gap-4">
               <img
-                src={STUDIO_INFO.assets.logoLight}
+                src={STUDIO_INFO.assets.logoDark}
                 alt="Design Studio 16 logo"
                 width={282}
                 height={277}
+                loading="lazy"
+                decoding="async"
                 className="h-14 w-auto object-contain"
               />
               <div>
-                <p className="font-display text-xl font-bold tracking-[0.06em] text-[#0B0B0D]">
+                <p className="font-display text-xl font-bold tracking-[0.06em] text-[#FFFFFF]">
                   {STUDIO_INFO.brandName}
                 </p>
-                <p className="font-mono mt-1 text-[11px] tracking-[0.08em] text-[#77736E]">
+                <p className="font-mono mt-1 text-[11px] tracking-[0.08em] text-[#B9B5AF]">
                   {STUDIO_INFO.descriptor}
                 </p>
               </div>
             </Link>
-            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#77736E]">
+            <p className="mt-5 max-w-sm text-sm leading-relaxed text-[#B9B5AF]">
               Architecture, urban design, and interior design practice led by{" "}
-              <span className="font-medium text-[#242424]">
+              <span className="font-medium text-[#FFFFFF]">
                 {STUDIO_INFO.principalArchitect}
               </span>
               .
@@ -40,15 +49,16 @@ export function SiteFooter() {
                 href={STUDIO_INFO.crmPortalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center border border-[#0B0B0D] px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#0B0B0D] transition-colors duration-200 hover:border-[#DF6A34] hover:bg-[#DF6A34] hover:text-[#FFFFFF]"
+                className="inline-flex items-center gap-2 border border-[#DF6A34] bg-[#DF6A34] px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#FFFFFF] transition-colors duration-200 hover:bg-transparent hover:text-[#DF6A34]"
               >
-                CRM Client Portal
+                <span>CRM Client Portal</span>
+                <ExternalLink className="h-3.5 w-3.5" />
               </a>
             </div>
           </div>
 
           <div className="md:col-span-2">
-            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#77736E]">
+            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#DF6A34]">
               Navigation
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -56,7 +66,7 @@ export function SiteFooter() {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className="text-[#242424] transition-colors hover:text-[#DF6A34]"
+                    className="text-[#E8E2D8] transition-colors hover:text-[#DF6A34]"
                   >
                     {link.label}
                   </Link>
@@ -66,7 +76,7 @@ export function SiteFooter() {
           </div>
 
           <div className="md:col-span-3">
-            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#77736E]">
+            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#DF6A34]">
               Services
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -74,7 +84,7 @@ export function SiteFooter() {
                 <li key={service.slug}>
                   <Link
                     href={`/services#${service.slug}`}
-                    className="text-[#242424] transition-colors hover:text-[#DF6A34]"
+                    className="text-[#E8E2D8] transition-colors hover:text-[#DF6A34]"
                   >
                     {service.title}
                   </Link>
@@ -84,22 +94,24 @@ export function SiteFooter() {
           </div>
 
           <div className="md:col-span-3">
-            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#77736E]">
+            <h2 className="font-mono text-xs font-medium uppercase tracking-[0.12em] text-[#DF6A34]">
               Contact
             </h2>
-            <div className="mt-4 space-y-3 text-sm text-[#242424]">
-              <p className="font-medium">
+            <div className="mt-4 space-y-3 text-sm text-[#E8E2D8]">
+              <p className="font-medium text-[#FFFFFF]">
                 {STUDIO_INFO.principalNameShort} ({STUDIO_INFO.qualification})
               </p>
-              <p>
+              <p className="flex items-center gap-2.5">
+                <Mail className="h-4 w-4 shrink-0 text-[#DF6A34]" />
                 <a
                   href={`mailto:${STUDIO_INFO.email}`}
-                  className="underline decoration-[#B9B5AF] underline-offset-4 hover:text-[#DF6A34]"
+                  className="underline decoration-[#B9B5AF]/50 underline-offset-4 hover:text-[#DF6A34]"
                 >
                   {STUDIO_INFO.email}
                 </a>
               </p>
-              <p>
+              <p className="flex items-center gap-2.5">
+                <Phone className="h-4 w-4 shrink-0 text-[#DF6A34]" />
                 <a
                   href={STUDIO_INFO.phoneHref}
                   onClick={() => trackEvent("tel_click", "footer_phone")}
@@ -108,12 +120,15 @@ export function SiteFooter() {
                   {STUDIO_INFO.phoneDisplay}
                 </a>
               </p>
-              <p className="text-[#77736E]">
-                {STUDIO_INFO.addressLines.map((line) => (
-                  <span key={line} className="block">
-                    {line}
-                  </span>
-                ))}
+              <p className="flex items-start gap-2.5 text-[#B9B5AF]">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#DF6A34]" />
+                <span>
+                  {STUDIO_INFO.addressLines.map((line) => (
+                    <span key={line} className="block">
+                      {line}
+                    </span>
+                  ))}
+                </span>
               </p>
               <div className="flex flex-wrap gap-4 pt-2 font-mono text-xs uppercase tracking-[0.08em]">
                 <a
@@ -121,15 +136,16 @@ export function SiteFooter() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => trackEvent("whatsapp_click", "footer_whatsapp")}
-                  className="text-[#0B0B0D] hover:text-[#DF6A34]"
+                  className="inline-flex items-center gap-1.5 text-[#FFFFFF] hover:text-[#DF6A34]"
                 >
+                  <MessageCircle className="h-3.5 w-3.5 text-[#DF6A34]" />
                   WhatsApp
                 </a>
                 <a
                   href={STUDIO_INFO.socials.youtube}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#0B0B0D] hover:text-[#DF6A34]"
+                  className="text-[#FFFFFF] hover:text-[#DF6A34]"
                 >
                   YouTube
                 </a>
@@ -137,7 +153,7 @@ export function SiteFooter() {
                   href={STUDIO_INFO.socials.threads}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[#0B0B0D] hover:text-[#DF6A34]"
+                  className="text-[#FFFFFF] hover:text-[#DF6A34]"
                 >
                   Threads
                 </a>
@@ -146,7 +162,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-3 border-t border-[#E8E2D8] pt-6 text-xs text-[#77736E] sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-14 flex flex-col gap-3 border-t border-[#FFFFFF]/12 pt-6 text-xs text-[#B9B5AF] sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Design Studio 16. All rights reserved.</p>
           <p className="font-mono uppercase tracking-[0.08em]">
             Nagpur, Maharashtra, India

@@ -2,6 +2,7 @@ export type ConversionEventName =
   | "cta_primary_click"
   | "cta_secondary_click"
   | "project_visit"
+  | "project_filter"
   | "service_engagement"
   | "enquiry_start"
   | "enquiry_submit"

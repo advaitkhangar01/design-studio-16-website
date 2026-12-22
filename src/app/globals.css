@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 :root {
+  /* Official Design Studio 16 Brand Palette */
+  --ds16-black: #0B0B0D;
   --ds16-obsidian: #0B0B0D;
   --ds16-orange: #DF6A34;
   --ds16-ivory: #F4F1EB;
@@ -9,6 +11,159 @@
   --ds16-concrete: #B9B5AF;
   --ds16-sand: #E8E2D8;
   --ds16-charcoal: #242424;
+
+  /* Responsive Section Blend Height */
+  --ds16-blend-h: clamp(3rem, 6vw, 6rem);
+  --ds16-blend-h-lg: clamp(3.75rem, 7.5vw, 7.5rem);
+
+  /* A. Warm Ivory Gradient Family */
+  --gradient-warm:
+    linear-gradient(
+      125deg,
+      #F4F1EB 0%,
+      #FFFFFF 58%,
+      #F4F1EB 100%
+    );
+
+  --gradient-warm-soft:
+    linear-gradient(
+      160deg,
+      #F4F1EB 0%,
+      #FFFFFF 52%,
+      #F4F1EB 100%
+    );
+
+  /* B. Burnt Orange Ambient Gradient Family */
+  --gradient-orange-wash:
+    linear-gradient(
+      120deg,
+      rgba(223, 106, 52, 0.09) 0%,
+      rgba(244, 241, 235, 0.6) 42%,
+      #FFFFFF 100%
+    );
+
+  --gradient-orange-corner-tr:
+    radial-gradient(
+      ellipse 62% 52% at 92% 8%,
+      rgba(223, 106, 52, 0.09) 0%,
+      rgba(223, 106, 52, 0.025) 45%,
+      transparent 72%
+    );
+
+  --gradient-orange-corner-tl:
+    radial-gradient(
+      ellipse 58% 48% at 8% 12%,
+      rgba(223, 106, 52, 0.085) 0%,
+      rgba(244, 241, 235, 0.35) 48%,
+      transparent 76%
+    );
+
+  --gradient-orange-corner-bl:
+    radial-gradient(
+      ellipse 60% 50% at 10% 88%,
+      rgba(223, 106, 52, 0.085) 0%,
+      rgba(223, 106, 52, 0.02) 48%,
+      transparent 76%
+    );
+
+  --gradient-orange-hero-glow:
+    radial-gradient(
+      ellipse 56% 44% at 24% 26%,
+      rgba(223, 106, 52, 0.08) 0%,
+      rgba(244, 241, 235, 0.25) 52%,
+      transparent 78%
+    );
+
+  --gradient-orange-enquiry:
+    radial-gradient(
+      ellipse 68% 62% at 22% 45%,
+      rgba(223, 106, 52, 0.11) 0%,
+      rgba(223, 106, 52, 0.03) 48%,
+      transparent 78%
+    );
+
+  /* C. Architectural Stone Gradient Family */
+  --gradient-stone:
+    linear-gradient(
+      135deg,
+      #F4F1EB 0%,
+      #E8E2D8 55%,
+      #FFFFFF 100%
+    );
+
+  --gradient-stone-soft:
+    linear-gradient(
+      145deg,
+      #FFFFFF 0%,
+      rgba(232, 226, 216, 0.55) 48%,
+      #F4F1EB 100%
+    );
+
+  --gradient-stone-depth:
+    radial-gradient(
+      ellipse 65% 55% at 80% 30%,
+      rgba(185, 181, 175, 0.18) 0%,
+      rgba(232, 226, 216, 0.2) 45%,
+      transparent 75%
+    );
+
+  /* D. Soft Charcoal Overlay Family (ultra low-opacity on light ground) */
+  --gradient-charcoal-tint:
+    radial-gradient(
+      ellipse 70% 55% at 50% 0%,
+      rgba(36, 36, 36, 0.03) 0%,
+      transparent 70%
+    );
+
+  --gradient-charcoal-edge:
+    linear-gradient(
+      180deg,
+      rgba(36, 36, 36, 0.025) 0%,
+      transparent 100%
+    );
+
+  /* E. Pure White Highlight Gradient Family */
+  --gradient-white-glow:
+    radial-gradient(
+      ellipse 62% 52% at 50% 42%,
+      rgba(255, 255, 255, 0.96) 0%,
+      rgba(244, 241, 235, 0.58) 58%,
+      transparent 100%
+    );
+
+  --gradient-white-ivory:
+    linear-gradient(
+      165deg,
+      #FFFFFF 0%,
+      #F4F1EB 55%,
+      #FFFFFF 100%
+    );
+
+  /* Header & Footer Surfaces */
+  --gradient-header:
+    linear-gradient(
+      90deg,
+      rgba(244, 241, 235, 0.96) 0%,
+      rgba(255, 255, 255, 0.94) 55%,
+      rgba(244, 241, 235, 0.96) 100%
+    );
+
+  --gradient-footer:
+    radial-gradient(
+      ellipse 52% 65% at 88% 18%,
+      rgba(223, 106, 52, 0.06) 0%,
+      transparent 68%
+    ),
+    radial-gradient(
+      ellipse 55% 60% at 10% 90%,
+      rgba(185, 181, 175, 0.16) 0%,
+      transparent 72%
+    ),
+    linear-gradient(
+      180deg,
+      #F4F1EB 0%,
+      #E8E2D8 100%
+    );
 }
 
 @layer base {
@@ -54,18 +209,46 @@
 }
 
 /* Absolute zero-cropping policy for all architectural photography */
+.project-media-wrapper,
 .ds16-media-frame {
+  display: block;
   width: 100%;
   height: auto;
   overflow: visible;
   background-color: transparent;
 }
 
+.project-media,
 .ds16-media-img {
   display: block;
   width: 100%;
   height: auto;
   object-fit: contain;
+  object-position: center;
+}
+
+/* Editorial portfolio underline hover interaction */
+.ds16-link-underline {
+  position: relative;
+}
+
+.ds16-link-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: var(--ds16-orange);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.group:hover .ds16-link-underline::after,
+.ds16-link-underline:hover::after,
+.ds16-link-underline:focus-visible::after {
+  transform: scaleX(1);
 }
 
 /* Subtle architectural container */
@@ -78,9 +261,493 @@
   padding-right: clamp(1.25rem, 4vw, 5rem);
 }
 
+/* Refined vertical rhythm — eliminates accidental dead bands while keeping breathing space */
 .ds16-section {
-  padding-top: clamp(3.5rem, 7vw, 8.5rem);
-  padding-bottom: clamp(3.5rem, 7vw, 8.5rem);
+  padding-top: clamp(3.25rem, 5.5vw, 6.25rem);
+  padding-bottom: clamp(3.25rem, 5.5vw, 6.25rem);
+}
+
+.ds16-section-compact {
+  padding-top: clamp(2.75rem, 4.5vw, 4.75rem);
+  padding-bottom: clamp(2.75rem, 4.5vw, 4.75rem);
+}
+
+/* ============================================================================
+   COORDINATED SECTION ATMOSPHERES & SEAMLESS BLENDED BOUNDARIES
+   Every surface uses multi-layer CSS background-image gradients so that:
+   - Seam colours match at the exact edge pixel (zero abrupt horizontal lines)
+   - No stacking contexts are created (lightbox modals always paint above header)
+   - No pseudo-elements can ever block clicks or crop architectural photography
+   ============================================================================ */
+
+/* Base Header & Footer */
+.ds16-header-surface {
+  background-image: var(--gradient-header);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(185, 181, 175, 0.42);
+  transform: translateZ(0);
+}
+
+.ds16-footer-surface {
+  background-color: var(--ds16-obsidian);
+  background-image:
+    radial-gradient(ellipse 50% 65% at 88% 12%, rgba(223, 106, 52, 0.16) 0%, transparent 65%),
+    radial-gradient(ellipse 52% 58% at 10% 92%, rgba(255, 255, 255, 0.04) 0%, transparent 70%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(180deg, #101013 0%, #0B0B0D 100%);
+  background-size:
+    100% 100%,
+    100% 100%,
+    72px 72px,
+    72px 72px,
+    100% 100%;
+  background-position: center;
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    repeat,
+    repeat,
+    no-repeat;
+  border-top: 2px solid var(--ds16-orange);
+}
+
+/* Surface: Hero (Approved composition — warm ivory ground, subtle orange top-left aura, blends softly to ivory) */
+.ds16-surface-hero {
+  background-color: var(--ds16-ivory);
+  background-image:
+    linear-gradient(to top, var(--ds16-white) 0%, rgba(255, 255, 255, 0.52) 42%, transparent 100%),
+    var(--gradient-orange-hero-glow),
+    radial-gradient(ellipse 68% 55% at 86% 18%, rgba(255, 255, 255, 0.72) 0%, transparent 72%),
+    linear-gradient(140deg, #F4F1EB 0%, #FFFFFF 55%, #F4F1EB 100%);
+  background-size:
+    100% var(--ds16-blend-h-lg),
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-position:
+    bottom left,
+    center,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Studio Intro (White-highlight atmosphere blending from white into warm ivory) */
+.ds16-surface-intro {
+  background-color: var(--ds16-white);
+  background-image:
+    linear-gradient(to bottom, var(--ds16-white) 0%, rgba(255, 255, 255, 0.45) 42%, transparent 100%),
+    linear-gradient(to top, var(--ds16-ivory) 0%, rgba(244, 241, 235, 0.65) 42%, transparent 100%),
+    radial-gradient(ellipse 52% 50% at 8% 52%, rgba(223, 106, 52, 0.045) 0%, transparent 72%),
+    var(--gradient-white-glow),
+    linear-gradient(165deg, #FFFFFF 0%, #F4F1EB 65%, #F4F1EB 100%);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% var(--ds16-blend-h-lg),
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-position:
+    top left,
+    bottom left,
+    center,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Selected Projects (Refined ivory base + selective orange top-right + stone mid-depth -> blends into white) */
+.ds16-surface-projects {
+  background-color: var(--ds16-ivory);
+  background-image:
+    linear-gradient(to bottom, var(--ds16-ivory) 0%, rgba(244, 241, 235, 0.55) 40%, transparent 100%),
+    linear-gradient(to top, var(--ds16-white) 0%, rgba(255, 255, 255, 0.62) 45%, transparent 100%),
+    var(--gradient-orange-corner-tr),
+    radial-gradient(ellipse 55% 42% at 6% 42%, rgba(232, 226, 216, 0.55) 0%, transparent 74%),
+    radial-gradient(ellipse 58% 36% at 88% 78%, rgba(223, 106, 52, 0.055) 0%, transparent 72%),
+    linear-gradient(170deg, #F4F1EB 0%, #FFFFFF 46%, #F4F1EB 100%);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% var(--ds16-blend-h-lg),
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-position:
+    top left,
+    bottom left,
+    center,
+    center,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Design Expertise (Warm sand & burnt-orange brand wash) */
+.ds16-surface-expertise {
+  background-color: #EFE8DE;
+  background-image:
+    linear-gradient(to bottom, var(--ds16-white) 0%, rgba(255, 255, 255, 0.45) 38%, transparent 100%),
+    radial-gradient(ellipse 56% 52% at 10% 14%, rgba(223, 106, 52, 0.16) 0%, transparent 68%),
+    radial-gradient(ellipse 50% 48% at 92% 84%, rgba(223, 106, 52, 0.13) 0%, transparent 68%),
+    radial-gradient(rgba(11, 11, 13, 0.045) 1px, transparent 1px),
+    linear-gradient(145deg, #F6EFE6 0%, #ECE2D5 52%, #F4ECE2 100%);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% 100%,
+    100% 100%,
+    28px 28px,
+    100% 100%;
+  background-position:
+    top left,
+    center,
+    center,
+    center,
+    center;
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    no-repeat,
+    repeat,
+    no-repeat;
+}
+
+/* Surface: Design Approach (High-contrast Obsidian dark anchor with architectural drafting grid) */
+.ds16-surface-approach {
+  background-color: var(--ds16-obsidian);
+  background-image:
+    radial-gradient(ellipse 58% 58% at 88% 16%, rgba(223, 106, 52, 0.2) 0%, transparent 66%),
+    radial-gradient(ellipse 46% 52% at 10% 88%, rgba(223, 106, 52, 0.1) 0%, transparent 68%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(160deg, #131317 0%, #0B0B0D 58%, #101014 100%);
+  background-size:
+    100% 100%,
+    100% 100%,
+    64px 64px,
+    64px 64px,
+    100% 100%;
+  background-position: center;
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    repeat,
+    repeat,
+    no-repeat;
+  border-top: 2px solid var(--ds16-orange);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Surface: Ongoing Projects (Fresh warm-white with subtle orange ambient wash) */
+.ds16-surface-ongoing {
+  background-color: var(--ds16-white);
+  background-image:
+    linear-gradient(to bottom, var(--ds16-white) 0%, rgba(255, 255, 255, 0.5) 40%, transparent 100%),
+    linear-gradient(to top, var(--ds16-ivory) 0%, rgba(244, 241, 235, 0.65) 45%, transparent 100%),
+    var(--gradient-orange-corner-tr),
+    var(--gradient-charcoal-tint),
+    linear-gradient(155deg, #FFFFFF 0%, #F4F1EB 78%, #FFFFFF 100%);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% var(--ds16-blend-h-lg),
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-position:
+    top left,
+    bottom left,
+    center,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Principal Architect (Editorial ivory, white & subtle stone-grey) */
+.ds16-surface-principal {
+  background-color: var(--ds16-ivory);
+  background-image:
+    linear-gradient(to bottom, var(--ds16-ivory) 0%, rgba(244, 241, 235, 0.5) 40%, transparent 100%),
+    linear-gradient(to top, var(--ds16-white) 0%, rgba(255, 255, 255, 0.65) 45%, transparent 100%),
+    var(--gradient-orange-corner-bl),
+    radial-gradient(ellipse 60% 56% at 80% 35%, rgba(255, 255, 255, 0.85) 0%, transparent 72%),
+    var(--gradient-stone-soft);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% var(--ds16-blend-h-lg),
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-position:
+    top left,
+    bottom left,
+    center,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Credibility Band (Bold DS16 Burnt Orange accent band) */
+.ds16-surface-credibility {
+  background-color: var(--ds16-orange);
+  background-image:
+    radial-gradient(ellipse 55% 85% at 92% 18%, rgba(255, 255, 255, 0.14) 0%, transparent 65%),
+    radial-gradient(ellipse 48% 80% at 8% 92%, rgba(11, 11, 13, 0.22) 0%, transparent 68%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+    linear-gradient(125deg, #D9622B 0%, #DF6A34 52%, #C95522 100%);
+  background-size:
+    100% 100%,
+    100% 100%,
+    56px 56px,
+    56px 56px,
+    100% 100%;
+  background-position: center;
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    repeat,
+    repeat,
+    no-repeat;
+}
+
+/* Surface: Project Enquiry (Richer warm terracotta/sand brand wash) */
+.ds16-surface-enquiry {
+  background-color: #EDE4D8;
+  background-image:
+    radial-gradient(ellipse 68% 62% at 18% 42%, rgba(223, 106, 52, 0.2) 0%, rgba(223, 106, 52, 0.06) 48%, transparent 78%),
+    radial-gradient(ellipse 52% 48% at 88% 72%, rgba(255, 255, 255, 0.7) 0%, transparent 72%),
+    linear-gradient(145deg, #F4ECE1 0%, #E7DCD0 55%, #F0E6DA 100%);
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Inner Page Intro Banner (Warm ivory + subtle orange aura -> blends to white) */
+.ds16-surface-page-hero {
+  background-color: var(--ds16-ivory);
+  background-image:
+    linear-gradient(to top, var(--ds16-white) 0%, rgba(255, 255, 255, 0.6) 44%, transparent 100%),
+    var(--gradient-orange-corner-tl),
+    radial-gradient(ellipse 64% 50% at 85% 30%, rgba(255, 255, 255, 0.78) 0%, transparent 74%),
+    var(--gradient-warm);
+  background-size:
+    100% var(--ds16-blend-h-lg),
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-position:
+    bottom left,
+    center,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Inner Page Intro Banner blending into ivory (for archive/projects pages) */
+.ds16-surface-page-hero-ivory {
+  background-color: var(--ds16-ivory);
+  background-image:
+    linear-gradient(to top, var(--ds16-ivory) 0%, rgba(244, 241, 235, 0.55) 45%, transparent 100%),
+    var(--gradient-orange-corner-tr),
+    radial-gradient(ellipse 60% 50% at 12% 20%, rgba(255, 255, 255, 0.72) 0%, transparent 74%),
+    var(--gradient-warm);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% 100%,
+    100% 100%,
+    100% 100%;
+  background-position:
+    bottom left,
+    center,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Pure White editorial band blending ivory <-> ivory */
+.ds16-surface-white-band {
+  background-color: var(--ds16-white);
+  background-image:
+    linear-gradient(to bottom, var(--ds16-white) 0%, rgba(255, 255, 255, 0.55) 42%, transparent 100%),
+    linear-gradient(to top, var(--ds16-ivory) 0%, rgba(244, 241, 235, 0.65) 45%, transparent 100%),
+    var(--gradient-white-glow),
+    linear-gradient(150deg, #FFFFFF 0%, #F4F1EB 85%, #FFFFFF 100%);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% var(--ds16-blend-h-lg),
+    100% 100%,
+    100% 100%;
+  background-position:
+    top left,
+    bottom left,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Soft Stone / Sand callout band blending white <-> ivory */
+.ds16-surface-sand-band {
+  background-color: var(--ds16-ivory);
+  background-image:
+    linear-gradient(to bottom, var(--ds16-white) 0%, rgba(255, 255, 255, 0.45) 40%, transparent 100%),
+    linear-gradient(to top, var(--ds16-ivory) 0%, rgba(244, 241, 235, 0.6) 45%, transparent 100%),
+    var(--gradient-orange-corner-tr),
+    var(--gradient-stone);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% var(--ds16-blend-h),
+    100% 100%,
+    100% 100%;
+  background-position:
+    top left,
+    bottom left,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Subtle alternating service band surfaces (no heavy bordered rectangles) */
+.ds16-service-band-even {
+  background-color: var(--ds16-white);
+  background-image:
+    radial-gradient(ellipse 52% 60% at 92% 40%, rgba(223, 106, 52, 0.045) 0%, transparent 72%),
+    linear-gradient(160deg, #FFFFFF 0%, rgba(244, 241, 235, 0.45) 60%, #FFFFFF 100%);
+}
+
+.ds16-service-band-odd {
+  background-color: var(--ds16-ivory);
+  background-image:
+    linear-gradient(to bottom, var(--ds16-white) 0%, rgba(255, 255, 255, 0.35) 35%, transparent 100%),
+    linear-gradient(to top, var(--ds16-white) 0%, rgba(255, 255, 255, 0.35) 35%, transparent 100%),
+    radial-gradient(ellipse 50% 60% at 8% 45%, rgba(232, 226, 216, 0.72) 0%, transparent 72%),
+    linear-gradient(145deg, #F4F1EB 0%, rgba(255, 255, 255, 0.62) 55%, #F4F1EB 100%);
+  background-size:
+    100% var(--ds16-blend-h),
+    100% var(--ds16-blend-h),
+    100% 100%,
+    100% 100%;
+  background-position:
+    top left,
+    bottom left,
+    center,
+    center;
+  background-repeat: no-repeat;
+}
+
+/* Surface: Refined Architectural Card / Panel (light theme, gentle depth, no harsh box clutter) */
+.ds16-glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(244, 241, 235, 0.8) 100%
+  );
+  border: 1px solid rgba(185, 181, 175, 0.58);
+}
+
+.ds16-glass-panel-dark {
+  background: linear-gradient(
+    145deg,
+    rgba(28, 28, 33, 0.88) 0%,
+    rgba(16, 16, 19, 0.92) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Architectural drafting corner registration ticks */
+.ds16-corner-ticks {
+  position: relative;
+}
+
+.ds16-corner-ticks::before,
+.ds16-corner-ticks::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  z-index: 20;
+  border-color: var(--ds16-orange);
+  transition: width 240ms ease, height 240ms ease, opacity 240ms ease;
+  opacity: 0.72;
+}
+
+.ds16-corner-ticks::before {
+  top: -1px;
+  left: -1px;
+  border-top: 2px solid var(--ds16-orange);
+  border-left: 2px solid var(--ds16-orange);
+}
+
+.ds16-corner-ticks::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 2px solid var(--ds16-orange);
+  border-right: 2px solid var(--ds16-orange);
+}
+
+.ds16-corner-ticks:hover::before,
+.ds16-corner-ticks:hover::after {
+  width: 20px;
+  height: 20px;
+  opacity: 1;
+}
+
+.ds16-media-mat {
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(244, 241, 235, 0.6) 100%
+  );
+  border: 1px solid rgba(185, 181, 175, 0.45);
+}
+
+/* Full-bleed desktop-sized interactive hero */
+.ds16-hero-fullscreen {
+  min-height: clamp(540px, calc(100svh - 76px), 900px);
+}
+
+@media (min-width: 1024px) {
+  .ds16-hero-fullscreen {
+    height: calc(100svh - 76px);
+    min-height: 620px;
+    max-height: 920px;
+  }
+}
+
+.ds16-hero-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, transparent 55%, rgba(0, 0, 0, 0.3) 100%);
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5) 0%, transparent 55%, rgba(0, 0, 0, 0.3) 100%);
+}
+
+/* Surface: Closing Enquiry CTA strip across inner pages (warm sand + burnt orange brand glow) */
+.ds16-surface-cta-strip {
+  background-color: #EDE4D8;
+  background-image:
+    radial-gradient(ellipse 60% 85% at 12% 50%, rgba(223, 106, 52, 0.22) 0%, transparent 68%),
+    radial-gradient(ellipse 46% 70% at 92% 45%, rgba(255, 255, 255, 0.55) 0%, transparent 72%),
+    linear-gradient(to right, rgba(11, 11, 13, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 11, 13, 0.035) 1px, transparent 1px),
+    linear-gradient(135deg, #F3EBE0 0%, #E7DCD0 60%, #EFE5D8 100%);
+  background-size:
+    100% 100%,
+    100% 100%,
+    56px 56px,
+    56px 56px,
+    100% 100%;
+  background-position: center;
+  background-repeat:
+    no-repeat,
+    no-repeat,
+    repeat,
+    repeat,
+    no-repeat;
+  border-top: 1px solid rgba(223, 106, 52, 0.35);
 }
 
 @keyframes ds16FadeUp {
@@ -98,12 +765,78 @@
   animation: ds16FadeUp 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Lightweight GPU-composited sequence reveals (replaces GSAP ScrollTrigger) */
+.ds16-seq-root [data-ds16-seq] {
+  opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ds16-seq-root[data-ds16-seq-root="visible"] [data-ds16-seq] {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+.ds16-seq-root [data-ds16-seq]:nth-child(2) {
+  transition-delay: 60ms;
+}
+
+.ds16-seq-root [data-ds16-seq]:nth-child(3) {
+  transition-delay: 120ms;
+}
+
+.ds16-seq-root [data-ds16-seq]:nth-child(4) {
+  transition-delay: 180ms;
+}
+
+.ds16-seq-root [data-ds16-draw] {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 700ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ds16-seq-root[data-ds16-seq-root="visible"] [data-ds16-draw] {
+  stroke-dashoffset: 0;
+}
+
+.ds16-seq-root[data-ds16-seq-root="visible"] [data-ds16-draw]:nth-child(2) {
+  transition-delay: 80ms;
+}
+
+.ds16-seq-root[data-ds16-seq-root="visible"] [data-ds16-draw]:nth-child(3) {
+  transition-delay: 160ms;
+}
+
+.ds16-seq-root[data-ds16-seq-root="visible"] [data-ds16-draw]:nth-child(4) {
+  transition-delay: 240ms;
+}
+
+.ds16-seq-root[data-ds16-seq-root="visible"] [data-ds16-draw]:nth-child(5) {
+  transition-delay: 320ms;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .ds16-seq-root [data-ds16-seq] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .ds16-seq-root [data-ds16-draw] {
+    stroke-dashoffset: 0 !important;
+  }
   *,
   *::before,
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --ds16-blend-h: 2.25rem;
+    --ds16-blend-h-lg: 3rem;
   }
 }
