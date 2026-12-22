@@ -149,11 +149,12 @@ export default async function ContactPage({
           </p>
           <div className="ds16-media-mat p-2">
             <iframe
-              title="Design Studio 16 Office Location Map"
+              title="Design Studio 16 office location on Google Maps"
               src={STUDIO_INFO.mapEmbedUrl}
               className="h-[360px] w-full border-0"
+              allowFullScreen
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
+              referrerPolicy="strict-origin-when-cross-origin"
             />
           </div>
         </div>

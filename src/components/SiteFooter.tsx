@@ -10,9 +10,12 @@ import {
 } from "lucide-react";
 import { STUDIO_INFO } from "@/data/studio";
 import { SERVICES } from "@/data/services";
+import { LEGAL_DOCUMENTS } from "@/data/legal";
+import { useCookieConsent } from "@/components/legal/CookieConsentProvider";
 import { trackEvent } from "@/lib/analytics";
 
 export function SiteFooter() {
+  const { openPreferences } = useCookieConsent();
   return (
     <footer className="ds16-footer-surface text-[#F4F1EB]">
       <div className="ds16-container py-16 md:py-20">
@@ -162,7 +165,37 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col gap-3 border-t border-[#FFFFFF]/12 pt-6 text-xs text-[#B9B5AF] sm:flex-row sm:items-center sm:justify-between">
+        {/* Legal & Compliance Navigation Band */}
+        <div className="mt-14 border-t border-[#FFFFFF]/12 pt-8">
+          <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+            <h2 className="font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-[#DF6A34]">
+              Legal &amp; Compliance
+            </h2>
+            <nav
+              aria-label="Legal and compliance navigation"
+              className="flex flex-wrap items-center gap-x-5 gap-y-2.5 text-xs text-[#E8E2D8]"
+            >
+              {LEGAL_DOCUMENTS.map((doc) => (
+                <Link
+                  key={doc.slug}
+                  href={doc.href}
+                  className="transition-colors hover:text-[#DF6A34]"
+                >
+                  {doc.title}
+                </Link>
+              ))}
+              <button
+                type="button"
+                onClick={openPreferences}
+                className="font-mono text-[11px] uppercase tracking-[0.06em] text-[#B9B5AF] underline underline-offset-4 transition-colors hover:text-[#DF6A34]"
+              >
+                Cookie Preferences
+              </button>
+            </nav>
+          </div>
+        </div>
+
+        <div className="mt-8 flex flex-col gap-3 border-t border-[#FFFFFF]/12 pt-6 text-xs text-[#B9B5AF] sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Design Studio 16. All rights reserved.</p>
           <p className="font-mono uppercase tracking-[0.08em]">
             Nagpur, Maharashtra, India

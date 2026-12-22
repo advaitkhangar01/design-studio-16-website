@@ -5,9 +5,9 @@ export const STUDIO_INFO = {
   principalNameShort: "Ar. Abhijit Madhao Gaulkar",
   qualification: "B.E. B. Arch.",
   email: "ddesignstudio.16@gmail.com",
-  phoneDisplay: "+91 97663 39141",
-  phoneHref: "tel:+919766339141",
-  whatsappHref: "https://api.whatsapp.com/send/?phone=919766339141",
+  phoneDisplay: "+91 89567 72051",
+  phoneHref: "tel:+918956772051",
+  whatsappHref: "https://api.whatsapp.com/send/?phone=918956772051",
   addressLines: [
     "104, A, Pande Layout,",
     "Khamla, Nagpur,",
@@ -15,7 +15,7 @@ export const STUDIO_INFO = {
   ],
   addressFull: "104, A, Pande Layout, Khamla, Nagpur, Maharashtra, India",
   mapEmbedUrl:
-    "https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d232.63293561179825!2d79.063077675109!3d21.107503569204074!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1770037283989!5m2!1sen!2sin",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5544.839730881936!2d79.06472292541565!3d21.10663624162819!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2d85f0e07fddc58b%3A0xd14ce1d9e00456f4!2sDesign%20Studio%2016!5e0!3m2!1sen!2sin!4v1797959688813!5m2!1sen!2sin",
   crmPortalUrl: "https://crm.designstudio16.co.in",
   socials: {
     youtube: "https://www.youtube.com/@ar.abhijitgaulkar7529",

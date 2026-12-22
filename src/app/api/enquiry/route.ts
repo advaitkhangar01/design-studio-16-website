@@ -46,6 +46,11 @@ export async function POST(request: NextRequest) {
       typeof body.description === "string" ? body.description.trim() : "";
     const honeypot =
       typeof body.companyWebsite === "string" ? body.companyWebsite.trim() : "";
+    const marketingConsent = body.marketingConsent === true;
+    const privacyNoticeVersion =
+      typeof body.privacyNoticeVersion === "string"
+        ? body.privacyNoticeVersion.trim().slice(0, 32)
+        : undefined;
 
     if (honeypot.length > 0) {
       return NextResponse.json(
@@ -101,6 +106,8 @@ export async function POST(request: NextRequest) {
       projectType,
       location,
       description,
+      marketingConsent,
+      privacyNoticeVersion: privacyNoticeVersion ?? "2026-12-22",
     };
 
     const webhookUrl = process.env.ENQUIRY_WEBHOOK_URL;
@@ -117,7 +124,7 @@ export async function POST(request: NextRequest) {
           {
             ok: false,
             error:
-              "Upstream enquiry delivery failed. Please contact +91 97663 39141 or ddesignstudio.16@gmail.com.",
+              "Upstream enquiry delivery failed. Please contact +91 89567 72051 or ddesignstudio.16@gmail.com.",
           },
           { status: 502 }
         );

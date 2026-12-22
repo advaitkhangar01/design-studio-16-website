@@ -1,7 +1,9 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import Link from "next/link";
 import { STUDIO_INFO } from "@/data/studio";
+import { LEGAL_META } from "@/data/legal";
 import { trackEvent } from "@/lib/analytics";
 
 interface EnquiryFormProps {
@@ -30,6 +32,7 @@ export function EnquiryForm({
   const [projectType, setProjectType] = useState(defaultProjectType);
   const [location, setLocation] = useState("");
   const [description, setDescription] = useState("");
+  const [marketingConsent, setMarketingConsent] = useState(false);
   const [websiteField, setWebsiteField] = useState("");
   const [started, setStarted] = useState(false);
 
@@ -80,6 +83,8 @@ export function EnquiryForm({
           projectType,
           location: location.trim(),
           description: description.trim(),
+          marketingConsent,
+          privacyNoticeVersion: LEGAL_META.lastUpdatedIso,
           companyWebsite: websiteField,
         }),
       });
@@ -103,6 +108,7 @@ export function EnquiryForm({
       setProjectType(defaultProjectType);
       setLocation("");
       setDescription("");
+      setMarketingConsent(false);
     } catch {
       setErrorMessage(
         "Network error while submitting your enquiry. Please try again or reach us via phone or WhatsApp."
@@ -234,6 +240,43 @@ export function EnquiryForm({
           placeholder="Site status, approximate scale, and what you would like to discuss."
           className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
         />
+      </div>
+
+      <div className="space-y-3 border-t border-[#B9B5AF]/60 pt-4 text-xs leading-relaxed text-[#77736E]">
+        <p>
+          <strong className="text-[#0B0B0D]">Privacy Notice:</strong> Details
+          entered above are collected solely to review and respond to your
+          project enquiry. Please do not submit sensitive personal data (such as
+          passwords, financial credentials, or government ID numbers). See our{" "}
+          <Link
+            href="/privacy-policy"
+            className="text-[#0B0B0D] underline underline-offset-4 hover:text-[#DF6A34]"
+          >
+            Privacy Policy
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="/data-protection-and-grievance-redressal"
+            className="text-[#0B0B0D] underline underline-offset-4 hover:text-[#DF6A34]"
+          >
+            Data Protection &amp; Grievance Redressal
+          </Link>
+          .
+        </p>
+
+        <label className="flex cursor-pointer items-start gap-2.5 text-[#242424]">
+          <input
+            type="checkbox"
+            checked={marketingConsent}
+            onChange={(e) => setMarketingConsent(e.target.checked)}
+            className="mt-0.5 h-4 w-4 shrink-0 accent-[#DF6A34]"
+          />
+          <span>
+            <em>(Optional)</em> I would like to receive occasional studio
+            updates, portfolio announcements, or architectural articles from{" "}
+            {STUDIO_INFO.brandName}. You may withdraw this consent at any time.
+          </span>
+        </label>
       </div>
 
       {errorMessage && (

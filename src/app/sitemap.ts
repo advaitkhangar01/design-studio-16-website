@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { ALL_PROJECTS } from "@/data/projects";
 import { ALL_BLOGS } from "@/data/blogs";
+import { LEGAL_DOCUMENTS, LEGAL_META } from "@/data/legal";
 
 const BASE_URL = "https://designstudio16.co.in";
 
@@ -34,5 +35,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...projectRoutes, ...blogRoutes];
+  const legalRoutes = LEGAL_DOCUMENTS.map((doc) => ({
+    url: `${BASE_URL}${doc.href}`,
+    lastModified: new Date(`${LEGAL_META.lastUpdatedIso}T00:00:00Z`),
+    changeFrequency: "yearly" as const,
+    priority: 0.4,
+  }));
+
+  return [...staticRoutes, ...projectRoutes, ...blogRoutes, ...legalRoutes];
 }

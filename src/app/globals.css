@@ -840,3 +840,193 @@
     --ds16-blend-h-lg: 3rem;
   }
 }
+
+/* ============================================================================
+   LEGAL & COMPLIANCE EDITORIAL TYPOGRAPHY & PRINT STYLES
+   ============================================================================ */
+.ds16-legal-prose {
+  color: #242424;
+  font-size: 0.985rem;
+  line-height: 1.78;
+}
+
+.ds16-legal-prose section {
+  scroll-margin-top: 104px;
+  padding-top: 2rem;
+  margin-top: 2rem;
+  border-top: 1px solid rgba(185, 181, 175, 0.55);
+}
+
+.ds16-legal-prose section:first-of-type {
+  padding-top: 0;
+  margin-top: 1.5rem;
+  border-top: none;
+}
+
+.ds16-legal-prose h2 {
+  font-family: var(--font-barlow-condensed), sans-serif;
+  font-size: clamp(1.5rem, 2.5vw, 1.95rem);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  color: var(--ds16-obsidian);
+  margin-bottom: 0.85rem;
+}
+
+.ds16-legal-prose h3 {
+  font-family: var(--font-manrope), system-ui, sans-serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--ds16-obsidian);
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+}
+
+.ds16-legal-prose p {
+  margin-bottom: 0.95rem;
+}
+
+.ds16-legal-prose ul,
+.ds16-legal-prose ol {
+  margin: 0.75rem 0 1.1rem 1.35rem;
+  padding: 0;
+}
+
+.ds16-legal-prose ul {
+  list-style-type: disc;
+}
+
+.ds16-legal-prose ol {
+  list-style-type: decimal;
+}
+
+.ds16-legal-prose li {
+  margin-bottom: 0.45rem;
+  padding-left: 0.25rem;
+}
+
+.ds16-legal-prose a {
+  color: var(--ds16-obsidian);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(223, 106, 52, 0.65);
+  transition: color 180ms ease;
+}
+
+.ds16-legal-prose a:hover {
+  color: var(--ds16-orange);
+}
+
+.ds16-legal-callout {
+  background: linear-gradient(145deg, #f4f1eb 0%, #ffffff 100%);
+  border: 1px solid rgba(185, 181, 175, 0.75);
+  border-left: 3px solid var(--ds16-orange);
+  padding: 1.25rem 1.4rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #242424;
+  margin-bottom: 1.5rem;
+}
+
+.ds16-legal-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.ds16-legal-card {
+  background-color: #f4f1eb;
+  border: 1px solid rgba(185, 181, 175, 0.7);
+  padding: 1.25rem 1.4rem;
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
+  font-size: 0.92rem;
+}
+
+.ds16-legal-card p:last-child {
+  margin-bottom: 0;
+}
+
+.ds16-legal-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 1rem 0 1.4rem;
+  border: 1px solid rgba(185, 181, 175, 0.7);
+  background-color: #ffffff;
+}
+
+.ds16-legal-table-wrap table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  min-width: 600px;
+}
+
+.ds16-legal-table-wrap th {
+  text-align: left;
+  font-family: var(--font-ibm-plex-mono), monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ds16-obsidian);
+  background-color: #f4f1eb;
+  border-bottom: 1px solid rgba(185, 181, 175, 0.85);
+  padding: 0.75rem 0.9rem;
+}
+
+.ds16-legal-table-wrap td {
+  vertical-align: top;
+  padding: 0.75rem 0.9rem;
+  border-bottom: 1px solid rgba(232, 226, 216, 0.95);
+  color: #242424;
+}
+
+.ds16-legal-table-wrap tr:last-child td {
+  border-bottom: none;
+}
+
+@media print {
+  header,
+  footer,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  body,
+  html,
+  .ds16-legal-page,
+  .ds16-surface-page-hero,
+  .ds16-surface-white-band {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #000000 !important;
+  }
+
+  .ds16-container {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .ds16-legal-prose section {
+    break-inside: avoid-page;
+    border-top-color: #cccccc !important;
+  }
+
+  .ds16-legal-table-wrap {
+    overflow: visible !important;
+    border-color: #999999 !important;
+  }
+
+  .ds16-legal-table-wrap table {
+    min-width: 0 !important;
+    font-size: 0.78rem !important;
+  }
+
+  .ds16-legal-callout,
+  .ds16-legal-card {
+    background: #f8f8f8 !important;
+    border-color: #999999 !important;
+  }
+}
