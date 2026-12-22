@@ -4,35 +4,30 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import {
   PROJECT_CATEGORY_INDEX,
-  PROJECT_CATEGORY_ROWS,
-  PROJECT_CATEGORY_TABLET_ROWS,
   type ProjectCategoryIndexItem,
 } from "@/data/projectCategoryIndex";
 
 interface ProjectCategoryIndexProps {
-  selectedCategory: string;
   onSelectCategory: (categoryId: string) => void;
+  archiveCount?: number;
 }
 
 function CategoryTile({
   item,
   index,
-  isSelected,
   onSelectCategory,
 }: {
   item: ProjectCategoryIndexItem;
   index: number;
-  isSelected: boolean;
   onSelectCategory: (categoryId: string) => void;
 }) {
   const isPriority = index < 3;
+  const isLongLabel = item.label.length > 24;
 
   return (
     <Link
       href={item.href}
-      scroll={false}
       onClick={(e) => {
-        // Allow standard browser behavior for modified/new-tab clicks.
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) {
           return;
         }
@@ -40,44 +35,41 @@ function CategoryTile({
         onSelectCategory(item.id);
       }}
       aria-label={`View ${item.label} projects (category ${item.number})`}
-      aria-current={isSelected ? "true" : undefined}
-      className={`group relative block w-full bg-[#0B0B0D] outline-none transition-shadow duration-200 focus-visible:ring-2 focus-visible:ring-[#DF6A34] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F4F1EB] ${
-        isSelected ? "ring-2 ring-[#DF6A34] ring-offset-2 ring-offset-[#F4F1EB]" : ""
-      }`}
+      className="group relative block w-full overflow-hidden border-0 bg-transparent p-0 outline-none transition-shadow duration-200 focus-visible:ring-2 focus-visible:ring-[#DF6A34] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F4F1EB]"
     >
-      {/* Natural aspect-ratio image frame — zero cropping, zero object-fit: cover */}
-      <img
-        src={item.imageSrc}
-        alt={item.alt}
-        width={item.naturalWidth}
-        height={item.naturalHeight}
-        loading={isPriority ? "eager" : "lazy"}
-        fetchPriority={isPriority ? "high" : "auto"}
-        decoding="async"
-        className="block h-auto w-full object-contain grayscale contrast-[1.1] transition-[filter] duration-300 ease-out group-hover:brightness-95 group-hover:contrast-[1.18]"
-      />
+      {/* Standardized 16:9 edge-to-edge photographic frame */}
+      <div className="relative aspect-video w-full overflow-hidden bg-transparent p-0">
+        <img
+          src={item.imageSrc}
+          alt={item.alt}
+          width={item.naturalWidth}
+          height={item.naturalHeight}
+          loading={isPriority ? "eager" : "lazy"}
+          fetchPriority={isPriority ? "high" : "auto"}
+          decoding="async"
+          className="m-0 block h-full w-full object-cover object-center p-0 grayscale contrast-[1.1] transition-[filter] duration-300 ease-out group-hover:brightness-95 group-hover:contrast-[1.18]"
+        />
+      </div>
 
       {/* Signature upper-left DS16 Burnt Orange rectangular label */}
-      <div
-        className={`absolute left-0 top-3.5 z-10 flex max-w-[calc(100%-0.75rem)] items-center justify-between gap-2.5 bg-[#DF6A34] px-3 py-1.5 text-[#FFFFFF] transition-colors duration-200 sm:top-4 sm:gap-3 sm:px-3.5 sm:py-2 ${
-          isSelected ? "bg-[#0B0B0D]" : "group-hover:bg-[#C95522]"
-        }`}
-      >
-        <span className="font-sans text-[10px] font-semibold uppercase leading-tight tracking-[0.09em] text-[#FFFFFF] sm:text-[11px]">
+      <div className="absolute left-0 top-3.5 z-10 flex min-h-[34px] max-w-[calc(100%-0.75rem)] items-center justify-between gap-2.5 bg-[#DF6A34] px-3 py-1.5 text-[#FFFFFF] transition-colors duration-200 group-hover:bg-[#C95522] sm:top-4 sm:min-h-[36px] sm:gap-3 sm:px-3.5">
+        <span
+          className={`font-sans font-semibold uppercase leading-tight text-[#FFFFFF] ${
+            isLongLabel
+              ? "text-[9px] tracking-[0.06em] sm:text-[9.5px] xl:text-[10.5px] xl:tracking-[0.07em]"
+              : "text-[10px] tracking-[0.09em] sm:text-[11px]"
+          }`}
+        >
           {item.label}
         </span>
 
         <span className="flex shrink-0 items-center gap-1">
-          <span className="font-display text-[17px] font-semibold leading-none tabular-nums text-[#FFFFFF] sm:text-[19px]">
+          <span className="font-display text-[17px] font-semibold leading-none tabular-nums text-[#FFFFFF] sm:text-[18px]">
             {item.number}
           </span>
           <ArrowUpRight
             aria-hidden="true"
-            className={`h-3.5 w-3.5 shrink-0 transition-opacity duration-200 ${
-              isSelected
-                ? "text-[#DF6A34] opacity-100"
-                : "text-[#FFFFFF]/90 opacity-85 lg:opacity-0 lg:group-hover:opacity-100"
-            }`}
+            className="h-3.5 w-3.5 shrink-0 text-[#FFFFFF]/90 opacity-85 transition-opacity duration-200 lg:opacity-0 lg:group-hover:opacity-100"
           />
         </span>
       </div>
@@ -86,20 +78,22 @@ function CategoryTile({
 }
 
 /**
- * 12-category photographic Project Index adapted from the original Design Studio 16
- * website (`pages/past-works.html`) into the current light-theme design system.
+ * Symmetrical 12-category photographic Project Index adapted from the original
+ * Design Studio 16 website (`pages/past-works.html`) into the current light theme.
  *
- * Desktop layout uses sequential proportional 3-item rows so every photograph
- * retains its natural uncropped aspect ratio while rows align cleanly top and bottom.
+ * Uses a strict 3-column CSS grid on desktop (4 rows × 3 equal columns), 2 equal
+ * columns on tablet (768–1023px), and 1 column on mobile (<768px).
+ * Every tile shares a standardized 16:9 presentation frame with `object-contain`
+ * so photographs remain completely uncropped and undistorted.
  */
 export function ProjectCategoryIndex({
-  selectedCategory,
   onSelectCategory,
+  archiveCount,
 }: ProjectCategoryIndexProps) {
   return (
     <div
       id="project-index"
-      className="relative pb-12 pt-4 md:pb-16 md:pt-6"
+      className="relative pb-6 pt-4 md:pb-8 md:pt-6"
       aria-labelledby="project-index-heading"
     >
       {/* Subtle burnt-orange ambient highlight anchored near the section heading */}
@@ -128,68 +122,42 @@ export function ProjectCategoryIndex({
         />
       </div>
 
-      {/* Desktop: 4 sequential rows of 3, proportionally balanced so zero photos are cropped */}
-      <div className="hidden lg:flex lg:flex-col lg:gap-4">
-        {PROJECT_CATEGORY_ROWS.map((row, rowIdx) => (
-          <div key={rowIdx} className="flex flex-row items-start gap-4">
-            {row.map((item, colIdx) => {
-              const ratio = item.naturalWidth / item.naturalHeight;
-              return (
-                <div
-                  key={item.id}
-                  style={{ flexGrow: ratio, flexBasis: 0 }}
-                  className="min-w-0"
-                >
-                  <CategoryTile
-                    item={item}
-                    index={rowIdx * 3 + colIdx}
-                    isSelected={selectedCategory === item.id}
-                    onSelectCategory={onSelectCategory}
-                  />
-                </div>
-              );
-            })}
-          </div>
-        ))}
-      </div>
-
-      {/* Tablet (2-column proportional rows): zero cropping and zero vertical dead gaps */}
-      <div className="hidden sm:flex sm:flex-col sm:gap-4 lg:hidden">
-        {PROJECT_CATEGORY_TABLET_ROWS.map((row, rowIdx) => (
-          <div key={rowIdx} className="flex flex-row items-start gap-4">
-            {row.map((item, colIdx) => {
-              const ratio = item.naturalWidth / item.naturalHeight;
-              return (
-                <div
-                  key={item.id}
-                  style={{ flexGrow: ratio, flexBasis: 0 }}
-                  className="min-w-0"
-                >
-                  <CategoryTile
-                    item={item}
-                    index={rowIdx * 2 + colIdx}
-                    isSelected={selectedCategory === item.id}
-                    onSelectCategory={onSelectCategory}
-                  />
-                </div>
-              );
-            })}
-          </div>
-        ))}
-      </div>
-
-      {/* Mobile (1 column): exact sequential order, natural heights */}
-      <div className="grid grid-cols-1 items-start gap-3.5 sm:hidden">
+      {/* Strict equal-width grid: 3 cols desktop (1024px+), 2 cols tablet (768px+), 1 col mobile */}
+      <div className="grid w-full grid-cols-1 items-start gap-3 md:grid-cols-2 lg:grid-cols-3">
         {PROJECT_CATEGORY_INDEX.map((item, index) => (
           <CategoryTile
             key={item.id}
             item={item}
             index={index}
-            isSelected={selectedCategory === item.id}
             onSelectCategory={onSelectCategory}
           />
         ))}
       </div>
+
+      {typeof archiveCount === "number" && archiveCount > 0 && (
+        <div className="mt-10 flex justify-center border-t border-[#B9B5AF]/40 pt-6">
+          <Link
+            href="/projects?category=legacy"
+            onClick={(e) => {
+              if (
+                e.metaKey ||
+                e.ctrlKey ||
+                e.shiftKey ||
+                e.altKey ||
+                e.button !== 0
+              ) {
+                return;
+              }
+              e.preventDefault();
+              onSelectCategory("legacy");
+            }}
+            className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-[#77736E] transition-colors hover:text-[#DF6A34]"
+          >
+            <span>Legacy Archive Collections ({archiveCount})</span>
+            <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+          </Link>
+        </div>
+      )}
     </div>
   );
 }

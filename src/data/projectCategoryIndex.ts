@@ -55,7 +55,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 640,
     alt: "Tree-lined public park walkway representing Urban Spaces architecture",
-    href: "/projects?category=01#project-listings",
+    href: "/projects?category=01",
   },
   {
     id: "02",
@@ -67,7 +67,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 1024,
     naturalHeight: 837,
     alt: "Neoclassical facade of Balaji Banquets representing Banquet Hall projects",
-    href: "/projects?category=02#project-listings",
+    href: "/projects?category=02",
   },
   {
     id: "03",
@@ -81,7 +81,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 640,
     alt: "Dark cinema auditorium aisle with illuminated steps representing Multiplex projects",
-    href: "/projects?category=03#project-listings",
+    href: "/projects?category=03",
   },
   {
     id: "04",
@@ -95,7 +95,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 640,
     alt: "Hospitality lounge deck and pool terrace representing Hotel projects",
-    href: "/projects?category=04#project-listings",
+    href: "/projects?category=04",
   },
   {
     id: "05",
@@ -109,7 +109,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 640,
     alt: "Coastal infinity pool framed by palm trees representing Resort projects",
-    href: "/projects?category=05#project-listings",
+    href: "/projects?category=05",
   },
   {
     id: "06",
@@ -123,7 +123,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 629,
     alt: "Symmetrical academic campus building across an open lawn representing School projects",
-    href: "/projects?category=06#project-listings",
+    href: "/projects?category=06",
   },
   {
     id: "07",
@@ -137,7 +137,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 653,
     alt: "Curved institutional reception lobby representing Industrial Projects",
-    href: "/projects?category=07#project-listings",
+    href: "/projects?category=07",
   },
   {
     id: "08",
@@ -151,7 +151,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 1440,
     alt: "Contemporary cantilevered residence facade representing Farm House projects",
-    href: "/projects?category=08#project-listings",
+    href: "/projects?category=08",
   },
   {
     id: "09",
@@ -165,7 +165,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 1280,
     alt: "Multi-storey apartment and commercial facade representing Residential & Commercial Buildings",
-    href: "/projects?category=09#project-listings",
+    href: "/projects?category=09",
   },
   {
     id: "10",
@@ -179,7 +179,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 640,
     alt: "Architectural glass towers and planned urban grid representing Layout Development",
-    href: "/projects?category=10#project-listings",
+    href: "/projects?category=10",
   },
   {
     id: "11",
@@ -193,7 +193,7 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 653,
     alt: "Modern open-plan bungalow interior and terrace representing Bungalows projects",
-    href: "/projects?category=11#project-listings",
+    href: "/projects?category=11",
   },
   {
     id: "12",
@@ -207,24 +207,6 @@ export const PROJECT_CATEGORY_INDEX: readonly ProjectCategoryIndexItem[] = [
     naturalWidth: 960,
     naturalHeight: 506,
     alt: "Minimalist living room composition representing Interior Designing projects",
-    href: "/projects?category=12#project-listings",
+    href: "/projects?category=12",
   },
-];
-
-/** Groups the 12 categories into 4 sequential rows of 3 for desktop alignment. */
-export const PROJECT_CATEGORY_ROWS: readonly (readonly ProjectCategoryIndexItem[])[] = [
-  PROJECT_CATEGORY_INDEX.slice(0, 3),
-  PROJECT_CATEGORY_INDEX.slice(3, 6),
-  PROJECT_CATEGORY_INDEX.slice(6, 9),
-  PROJECT_CATEGORY_INDEX.slice(9, 12),
-];
-
-/** Groups the 12 categories into 6 sequential rows of 2 for balanced tablet alignment. */
-export const PROJECT_CATEGORY_TABLET_ROWS: readonly (readonly ProjectCategoryIndexItem[])[] = [
-  PROJECT_CATEGORY_INDEX.slice(0, 2),
-  PROJECT_CATEGORY_INDEX.slice(2, 4),
-  PROJECT_CATEGORY_INDEX.slice(4, 6),
-  PROJECT_CATEGORY_INDEX.slice(6, 8),
-  PROJECT_CATEGORY_INDEX.slice(8, 10),
-  PROJECT_CATEGORY_INDEX.slice(10, 12),
 ];

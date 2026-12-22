@@ -1,19 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef } from "react";
+import { useRouter } from "next/navigation";
 import { motion } from "motion/react";
-import { RotateCcw } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { MOTION_CONFIG } from "@/lib/motion/config";
-import {
-  DS16_PROJECTS,
-  LEGACY_PROJECTS,
-  PROJECT_CATEGORIES,
-} from "@/data/projects";
+import { DS16_PROJECTS, LEGACY_PROJECTS } from "@/data/projects";
 import { PROJECT_CATEGORY_INDEX } from "@/data/projectCategoryIndex";
-import {
-  ProjectCategoryFilter,
-  type CategoryFilterOption,
-} from "@/components/portfolio/ProjectCategoryFilter";
 import { ProjectCategoryIndex } from "@/components/portfolio/ProjectCategoryIndex";
 import { ProjectGrid } from "@/components/portfolio/ProjectGrid";
 import { trackEvent } from "@/lib/analytics";
@@ -22,134 +15,104 @@ interface ProjectsExplorerProps {
   initialCategory?: string;
 }
 
+/**
+ * Two-state Projects page explorer:
+ *
+ * - State A (no active category / "all"): Displays the symmetrical 12-category
+ *   photographic Project Index without a duplicate unfiltered project grid below.
+ * - State B (selected category "01"–"12" or "legacy"): Displays only the
+ *   selected category's header, count, filtered projects, and a clear
+ *   "Back to Project Index" control.
+ *
+ * Navigation uses Next.js App Router query parameters (`/projects?category=XX`)
+ * so direct links, page refresh, and browser back/forward navigation work natively.
+ */
 export function ProjectsExplorer({
   initialCategory = "all",
 }: ProjectsExplorerProps) {
-  const [selectedFilter, setSelectedFilter] = useState<string>(initialCategory);
-  const listingsRef = useRef<HTMLDivElement>(null);
+  const router = useRouter();
+  const resultsTopRef = useRef<HTMLDivElement>(null);
 
-  useEffect(() => {
-    setSelectedFilter(initialCategory);
+  const validCategoryId = useMemo(() => {
+    if (initialCategory === "legacy") return "legacy";
+    const found = PROJECT_CATEGORY_INDEX.find((c) => c.id === initialCategory);
+    return found ? found.id : null;
   }, [initialCategory]);
 
-  const availableCategories = useMemo<CategoryFilterOption[]>(() => {
-    const counts = new Map<string, number>();
-    for (const p of DS16_PROJECTS) {
-      if (p.categoryId) {
-        counts.set(p.categoryId, (counts.get(p.categoryId) ?? 0) + 1);
-      }
-    }
-    return Object.entries(PROJECT_CATEGORIES)
-      .filter(([id]) => (counts.get(id) ?? 0) > 0)
-      .map(([id, name]) => ({
-        id,
-        label: name,
-        count: counts.get(id) ?? 0,
-      }));
-  }, []);
-
-  const archiveOption: CategoryFilterOption = useMemo(
-    () => ({
-      id: "legacy",
-      label: "Archive Collections",
-      count: LEGACY_PROJECTS.length,
-      isArchive: true,
-    }),
-    []
+  const activeCategory = useMemo(
+    () => PROJECT_CATEGORY_INDEX.find((c) => c.id === validCategoryId) ?? null,
+    [validCategoryId]
   );
 
-  const isArchiveView = selectedFilter === "legacy";
-
-  const activeIndexCategory = useMemo(
-    () => PROJECT_CATEGORY_INDEX.find((c) => c.id === selectedFilter) ?? null,
-    [selectedFilter]
-  );
+  const isArchiveView = validCategoryId === "legacy";
 
   const filteredProjects = useMemo(() => {
-    if (selectedFilter === "all") return DS16_PROJECTS;
-    if (selectedFilter === "legacy") return LEGACY_PROJECTS;
-    return DS16_PROJECTS.filter((p) => p.categoryId === selectedFilter);
-  }, [selectedFilter]);
+    if (!validCategoryId) return [];
+    if (validCategoryId === "legacy") return LEGACY_PROJECTS;
+    return DS16_PROJECTS.filter((p) => p.categoryId === validCategoryId);
+  }, [validCategoryId]);
 
-  const syncUrl = (id: string) => {
-    if (typeof window === "undefined") return;
-    const url = new URL(window.location.href);
-    if (id === "all") {
-      url.searchParams.delete("category");
-      url.hash = "";
-    } else {
-      url.searchParams.set("category", id);
+  useEffect(() => {
+    if (validCategoryId && resultsTopRef.current) {
+      resultsTopRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
     }
-    window.history.replaceState(null, "", url.pathname + url.search + url.hash);
+  }, [validCategoryId]);
+
+  const handleSelectCategory = (id: string) => {
+    trackEvent("project_filter", id);
+    router.push(`/projects?category=${encodeURIComponent(id)}`, { scroll: false });
   };
 
-  const handleFilterChange = (id: string) => {
-    setSelectedFilter(id);
-    syncUrl(id);
-    trackEvent("project_filter", id);
+  const handleBackToIndex = () => {
+    router.push("/projects", { scroll: true });
   };
 
-  const handleIndexSelect = (id: string) => {
-    setSelectedFilter(id);
-    if (typeof window !== "undefined") {
-      const url = new URL(window.location.href);
-      url.searchParams.set("category", id);
-      url.hash = "project-listings";
-      window.history.replaceState(null, "", url.pathname + url.search + url.hash);
-    }
-    trackEvent("project_filter", id);
-    listingsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-  };
+  // State A — Project Index (no unfiltered project listing below)
+  if (!validCategoryId) {
+    return (
+      <ProjectCategoryIndex
+        onSelectCategory={handleSelectCategory}
+        archiveCount={LEGACY_PROJECTS.length}
+      />
+    );
+  }
+
+  // State B — Category Projects
+  const headingNumber = isArchiveView ? "ARCHIVE" : activeCategory?.number ?? "";
+  const headingTitle = isArchiveView
+    ? "Archive Collections"
+    : activeCategory?.label ?? "";
 
   return (
-    <div>
-      <ProjectCategoryIndex
-        selectedCategory={selectedFilter}
-        onSelectCategory={handleIndexSelect}
-      />
+    <div ref={resultsTopRef} id="category-projects" className="scroll-mt-24 pt-2">
+      <div className="border-b border-[#B9B5AF]/55 pb-6 md:pb-8">
+        <button
+          type="button"
+          onClick={handleBackToIndex}
+          className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-[#77736E] transition-colors hover:text-[#DF6A34]"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>Back to Project Index</span>
+        </button>
 
-      <div
-        id="project-listings"
-        ref={listingsRef}
-        className="scroll-mt-24 border-t border-[#B9B5AF]/45 pt-10 md:pt-14"
-      >
-        {activeIndexCategory && (
-          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-l-2 border-[#DF6A34] bg-[#FFFFFF]/75 px-4 py-3 sm:px-5">
-            <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#242424]">
-              <span className="text-[#DF6A34] tabular-nums">
-                {activeIndexCategory.number}
-              </span>
-              <span className="mx-2 text-[#B9B5AF]">/</span>
-              <span className="font-medium text-[#0B0B0D]">
-                {activeIndexCategory.label}
-              </span>
-              <span className="ml-2 text-[#77736E] tabular-nums">
-                ({filteredProjects.length}{" "}
-                {filteredProjects.length === 1 ? "project" : "projects"})
-              </span>
+        <div className="mt-5 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#DF6A34] tabular-nums">
+              {isArchiveView ? "LEGACY DIRECTORY" : `CATEGORY ${headingNumber}`}
             </p>
-            <button
-              type="button"
-              onClick={() => handleFilterChange("all")}
-              className="inline-flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-[#77736E] transition-colors hover:text-[#DF6A34]"
-            >
-              <RotateCcw className="h-3 w-3" />
-              <span>View All Projects</span>
-            </button>
+            <h2 className="font-display mt-1.5 text-[clamp(2rem,4vw,3.25rem)] font-bold uppercase leading-[0.96] text-[#0B0B0D]">
+              {headingTitle}
+            </h2>
           </div>
-        )}
 
-        <ProjectCategoryFilter
-          options={availableCategories}
-          selectedFilter={selectedFilter}
-          onSelect={handleFilterChange}
-          totalLabel="All Projects"
-          totalCount={DS16_PROJECTS.length}
-          archiveOption={archiveOption}
-        />
+          <p className="font-mono text-xs uppercase tracking-[0.12em] text-[#77736E] tabular-nums">
+            {String(filteredProjects.length).padStart(2, "0")}{" "}
+            {filteredProjects.length === 1 ? "Project" : "Projects"}
+          </p>
+        </div>
 
         {isArchiveView && (
-          <div className="mt-6 border-l-2 border-[#77736E] bg-[#E8E2D8]/60 px-5 py-3.5 text-sm text-[#242424]">
+          <div className="mt-5 border-l-2 border-[#77736E] bg-[#E8E2D8]/60 px-5 py-3.5 text-sm text-[#242424]">
             <span className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#77736E]">
               Archive Collections —{" "}
             </span>
@@ -157,25 +120,36 @@ export function ProjectsExplorer({
             identifiers and uncropped imagery pending full metadata verification.
           </div>
         )}
+      </div>
 
-        <motion.div
-          key={selectedFilter}
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{
-            duration: MOTION_CONFIG.duration.fast,
-            ease: MOTION_CONFIG.ease.architectural,
-          }}
-          className="mt-8 md:mt-12"
+      <motion.div
+        key={validCategoryId}
+        initial={{ opacity: 0, y: 8 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{
+          duration: MOTION_CONFIG.duration.fast,
+          ease: MOTION_CONFIG.ease.architectural,
+        }}
+        className="mt-8 md:mt-12"
+      >
+        <ProjectGrid
+          projects={filteredProjects}
+          enableEditorialHighlights={false}
+          showAssetCount
+          showStatus={!isArchiveView}
+          prioritizeFirstRow
+        />
+      </motion.div>
+
+      <div className="mt-12 flex justify-center border-t border-[#B9B5AF]/45 pt-8 md:mt-16">
+        <button
+          type="button"
+          onClick={handleBackToIndex}
+          className="inline-flex items-center gap-2 border border-[#0B0B0D] bg-transparent px-6 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-[#0B0B0D] transition-colors hover:border-[#DF6A34] hover:bg-[#DF6A34] hover:text-[#FFFFFF]"
         >
-          <ProjectGrid
-            projects={filteredProjects}
-            enableEditorialHighlights={selectedFilter === "all"}
-            showAssetCount
-            showStatus={!isArchiveView}
-            prioritizeFirstRow
-          />
-        </motion.div>
+          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>Back to Project Index</span>
+        </button>
       </div>
     </div>
   );
