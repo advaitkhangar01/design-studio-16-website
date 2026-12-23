@@ -31,7 +31,7 @@ export function FeaturedProject({
   if (layout === "split") {
     return (
       <motion.article
-        initial={{ opacity: 0, y: MOTION_CONFIG.distance.body }}
+        initial={{ opacity: 0.92, y: MOTION_CONFIG.distance.body }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={MOTION_CONFIG.viewport}
         transition={{
@@ -113,7 +113,7 @@ export function FeaturedProject({
   // Default: monumental full-width stacked editorial showcase
   return (
     <motion.article
-      initial={{ opacity: 0, y: MOTION_CONFIG.distance.image }}
+      initial={{ opacity: 0.92, y: MOTION_CONFIG.distance.image }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={MOTION_CONFIG.viewport}
       transition={{

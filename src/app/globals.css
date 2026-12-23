@@ -12,6 +12,21 @@
   --ds16-sand: #E8E2D8;
   --ds16-charcoal: #242424;
 
+  /* Centralized Responsive Spacing & Container Tokens (4px / 8px rhythm) */
+  --ds16-container-max: 1440px;
+  --ds16-gutter-x: clamp(1rem, 4.5vw, 5.5rem);
+  --ds16-section-py: clamp(3.5rem, 6vw, 7rem);
+  --ds16-section-py-compact: clamp(2.5rem, 4.5vw, 4.5rem);
+  --ds16-gap-fluid: clamp(0.75rem, 1.8vw, 2rem);
+
+  /* Centralized Fluid Typography Tokens */
+  --ds16-text-hero: clamp(2.25rem, 5.2vw, 5rem);
+  --ds16-text-h1: clamp(2.125rem, 4.5vw, 4rem);
+  --ds16-text-h2: clamp(1.875rem, 3.6vw, 3rem);
+  --ds16-text-h3: clamp(1.5rem, 2.4vw, 2.25rem);
+  --ds16-text-body: clamp(0.9375rem, 0.9rem + 0.18vw, 1.0625rem);
+  --ds16-text-meta: clamp(0.6875rem, 0.66rem + 0.1vw, 0.75rem);
+
   /* Responsive Section Blend Height */
   --ds16-blend-h: clamp(3rem, 6vw, 6rem);
   --ds16-blend-h-lg: clamp(3.75rem, 7.5vw, 7.5rem);
@@ -174,12 +189,13 @@
     scroll-behavior: auto;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
   }
 
   body {
     background-color: var(--ds16-ivory);
     color: var(--ds16-obsidian);
-    font-size: 1.0625rem;
+    font-size: var(--ds16-text-body);
     line-height: 1.65;
     overflow-x: clip;
   }
@@ -254,22 +270,22 @@
 /* Subtle architectural container */
 .ds16-container {
   width: 100%;
-  max-width: 1440px;
+  max-width: var(--ds16-container-max);
   margin-left: auto;
   margin-right: auto;
-  padding-left: clamp(1.25rem, 4vw, 5rem);
-  padding-right: clamp(1.25rem, 4vw, 5rem);
+  padding-left: var(--ds16-gutter-x);
+  padding-right: var(--ds16-gutter-x);
 }
 
 /* Refined vertical rhythm — eliminates accidental dead bands while keeping breathing space */
 .ds16-section {
-  padding-top: clamp(3.25rem, 5.5vw, 6.25rem);
-  padding-bottom: clamp(3.25rem, 5.5vw, 6.25rem);
+  padding-top: var(--ds16-section-py);
+  padding-bottom: var(--ds16-section-py);
 }
 
 .ds16-section-compact {
-  padding-top: clamp(2.75rem, 4.5vw, 4.75rem);
-  padding-bottom: clamp(2.75rem, 4.5vw, 4.75rem);
+  padding-top: var(--ds16-section-py-compact);
+  padding-bottom: var(--ds16-section-py-compact);
 }
 
 /* ============================================================================
@@ -285,8 +301,88 @@
   background-image: var(--gradient-header);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(185, 181, 175, 0.42);
+  border-bottom: none;
   transform: translateZ(0);
+}
+
+/* Subtle continuous burnt-orange architectural wave along header bottom */
+.ds16-header-wave {
+  height: 8px;
+}
+
+.ds16-header-wave-primary-stroke {
+  stroke-width: 1.4px;
+}
+
+/* Stable organic painted fade descending immediately beneath the solid orange wave */
+.ds16-header-paint-fade {
+  top: calc(100% - 1px);
+  height: 16px;
+}
+
+@media (min-width: 640px) {
+  .ds16-header-wave {
+    height: 10px;
+  }
+
+  .ds16-header-wave-primary-stroke {
+    stroke-width: 1.6px;
+  }
+
+  .ds16-header-paint-fade {
+    height: 22px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .ds16-header-wave {
+    height: 11px;
+  }
+
+  .ds16-header-wave-primary-stroke {
+    stroke-width: 1.75px;
+  }
+
+  .ds16-header-paint-fade {
+    height: 26px;
+  }
+}
+
+@keyframes ds16HeaderWaveDrift {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes ds16HeaderWaveDriftReverse {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.ds16-header-wave-track {
+  animation: ds16HeaderWaveDrift 26s linear infinite;
+  will-change: transform;
+}
+
+.ds16-header-wave-track-secondary {
+  animation: ds16HeaderWaveDriftReverse 34s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds16-header-wave-track,
+  .ds16-header-wave-track-secondary {
+    animation: none !important;
+    transform: translate3d(0, 0, 0) !important;
+    will-change: auto;
+  }
 }
 
 .ds16-footer-surface {
@@ -703,15 +799,22 @@
   border: 1px solid rgba(185, 181, 175, 0.45);
 }
 
-/* Full-bleed desktop-sized interactive hero */
+/* Full-bleed desktop-sized interactive hero (fluid across portrait & short landscape) */
 .ds16-hero-fullscreen {
-  min-height: clamp(540px, calc(100svh - 76px), 900px);
+  min-height: clamp(340px, calc(100svh - 68px), 860px);
 }
 
-@media (min-width: 1024px) {
+@media (orientation: landscape) and (max-height: 520px) {
+  .ds16-hero-fullscreen {
+    min-height: auto;
+    height: auto;
+  }
+}
+
+@media (min-width: 1024px) and (min-height: 521px) {
   .ds16-hero-fullscreen {
     height: calc(100svh - 76px);
-    min-height: 620px;
+    min-height: 560px;
     max-height: 920px;
   }
 }
@@ -767,8 +870,8 @@
 
 /* Lightweight GPU-composited sequence reveals (replaces GSAP ScrollTrigger) */
 .ds16-seq-root [data-ds16-seq] {
-  opacity: 0;
-  transform: translate3d(0, 14px, 0);
+  opacity: 0.92;
+  transform: translate3d(0, 12px, 0);
   transition:
     opacity 420ms cubic-bezier(0.22, 1, 0.36, 1),
     transform 420ms cubic-bezier(0.22, 1, 0.36, 1);

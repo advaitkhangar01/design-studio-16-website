@@ -35,10 +35,10 @@ function CategoryTile({
         onSelectCategory(item.id);
       }}
       aria-label={`View ${item.label} projects (category ${item.number})`}
-      className="group relative block w-full overflow-hidden border-0 bg-transparent p-0 outline-none transition-shadow duration-200 focus-visible:ring-2 focus-visible:ring-[#DF6A34] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F4F1EB]"
+      className="group relative block w-full border border-[#B9B5AF]/45 bg-[#F4F1EB] p-0 outline-none transition-colors duration-200 hover:border-[#DF6A34] focus-visible:ring-2 focus-visible:ring-[#DF6A34] focus-visible:ring-offset-2 focus-visible:ring-offset-[#F4F1EB]"
     >
-      {/* Standardized 16:9 edge-to-edge photographic frame */}
-      <div className="relative aspect-video w-full overflow-hidden bg-transparent p-0">
+      {/* Standardized neutral 16:10 frame with zero-crop object-contain */}
+      <div className="relative flex aspect-[16/10] w-full items-center justify-center bg-[#EFECE6] p-1.5">
         <img
           src={item.imageSrc}
           alt={item.alt}
@@ -47,17 +47,17 @@ function CategoryTile({
           loading={isPriority ? "eager" : "lazy"}
           fetchPriority={isPriority ? "high" : "auto"}
           decoding="async"
-          className="m-0 block h-full w-full object-cover object-center p-0 grayscale contrast-[1.1] transition-[filter] duration-300 ease-out group-hover:brightness-95 group-hover:contrast-[1.18]"
+          className="m-0 block h-full w-full object-contain object-center p-0 grayscale contrast-[1.08] transition-[filter] duration-300 ease-out group-hover:grayscale-0 group-hover:contrast-[1.04]"
         />
       </div>
 
       {/* Signature upper-left DS16 Burnt Orange rectangular label */}
-      <div className="absolute left-0 top-3.5 z-10 flex min-h-[34px] max-w-[calc(100%-0.75rem)] items-center justify-between gap-2.5 bg-[#DF6A34] px-3 py-1.5 text-[#FFFFFF] transition-colors duration-200 group-hover:bg-[#C95522] sm:top-4 sm:min-h-[36px] sm:gap-3 sm:px-3.5">
+      <div className="absolute left-0 top-3 z-10 flex min-h-[34px] max-w-[calc(100%-0.75rem)] items-center justify-between gap-2 bg-[#DF6A34] px-3 py-1.5 text-[#FFFFFF] transition-colors duration-200 group-hover:bg-[#C95522] sm:top-3.5 sm:min-h-[36px] sm:gap-2.5 sm:px-3.5">
         <span
           className={`font-sans font-semibold uppercase leading-tight text-[#FFFFFF] ${
             isLongLabel
-              ? "text-[9px] tracking-[0.06em] sm:text-[9.5px] xl:text-[10.5px] xl:tracking-[0.07em]"
-              : "text-[10px] tracking-[0.09em] sm:text-[11px]"
+              ? "text-[11px] tracking-[0.04em] sm:text-[11px]"
+              : "text-[11px] tracking-[0.08em]"
           }`}
         >
           {item.label}

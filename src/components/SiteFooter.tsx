@@ -52,7 +52,7 @@ export function SiteFooter() {
                 href={STUDIO_INFO.crmPortalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 border border-[#DF6A34] bg-[#DF6A34] px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#FFFFFF] transition-colors duration-200 hover:bg-transparent hover:text-[#DF6A34]"
+                className="inline-flex min-h-[42px] items-center gap-2 border border-[#DF6A34] bg-[#DF6A34] px-4 py-2 text-xs font-semibold uppercase tracking-[0.08em] text-[#FFFFFF] transition-colors duration-200 hover:bg-transparent hover:text-[#DF6A34]"
               >
                 <span>CRM Client Portal</span>
                 <ExternalLink className="h-3.5 w-3.5" />
@@ -108,7 +108,7 @@ export function SiteFooter() {
                 <Mail className="h-4 w-4 shrink-0 text-[#DF6A34]" />
                 <a
                   href={`mailto:${STUDIO_INFO.email}`}
-                  className="underline decoration-[#B9B5AF]/50 underline-offset-4 hover:text-[#DF6A34]"
+                  className="min-w-0 break-all underline decoration-[#B9B5AF]/50 underline-offset-4 hover:text-[#DF6A34]"
                 >
                   {STUDIO_INFO.email}
                 </a>

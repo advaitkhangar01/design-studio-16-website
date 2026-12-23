@@ -37,7 +37,7 @@ export function EditorialProjectCard({
 
   return (
     <motion.article
-      initial={{ opacity: 0, y: MOTION_CONFIG.distance.body }}
+      initial={{ opacity: 0.92, y: MOTION_CONFIG.distance.body }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={MOTION_CONFIG.viewport}
       transition={{

@@ -189,7 +189,7 @@ export function CookieConsentProvider({
               <button
                 type="button"
                 onClick={openPreferences}
-                className="inline-flex items-center gap-1.5 border border-[#B9B5AF]/60 px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.06em] text-[#F4F1EB] transition-colors hover:border-[#DF6A34] hover:text-[#DF6A34]"
+                className="inline-flex min-h-[40px] items-center gap-1.5 border border-[#B9B5AF]/60 px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.06em] text-[#F4F1EB] transition-colors hover:border-[#DF6A34] hover:text-[#DF6A34]"
               >
                 <SlidersHorizontal className="h-3.5 w-3.5" />
                 <span>Manage</span>
@@ -197,14 +197,14 @@ export function CookieConsentProvider({
               <button
                 type="button"
                 onClick={rejectAllOptional}
-                className="border border-[#FFFFFF] px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.06em] text-[#FFFFFF] transition-colors hover:bg-[#FFFFFF] hover:text-[#0B0B0D]"
+                className="min-h-[40px] border border-[#FFFFFF] px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.06em] text-[#FFFFFF] transition-colors hover:bg-[#FFFFFF] hover:text-[#0B0B0D]"
               >
                 Reject Optional
               </button>
               <button
                 type="button"
                 onClick={acceptAllOptional}
-                className="border border-[#DF6A34] bg-[#DF6A34] px-3.5 py-2 font-mono text-[11px] font-semibold uppercase tracking-[0.06em] text-[#FFFFFF] transition-colors hover:bg-[#FFFFFF] hover:text-[#0B0B0D] hover:border-[#FFFFFF]"
+                className="min-h-[40px] border border-[#DF6A34] bg-[#DF6A34] px-3.5 py-2 font-mono text-[11px] font-semibold uppercase tracking-[0.06em] text-[#FFFFFF] transition-colors hover:border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#0B0B0D]"
               >
                 Accept All
               </button>
@@ -225,7 +225,7 @@ export function CookieConsentProvider({
           }}
         >
           <div className="w-full max-w-xl border border-[#B9B5AF] bg-[#F4F1EB] text-[#0B0B0D] shadow-2xl">
-            <div className="flex items-start justify-between border-b border-[#B9B5AF]/70 px-6 py-5">
+            <div className="flex items-start justify-between gap-3 border-b border-[#B9B5AF]/70 px-4 py-4 sm:px-6 sm:py-5">
               <div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-[#DF6A34]">
                   Consent Controls
@@ -247,7 +247,7 @@ export function CookieConsentProvider({
               </button>
             </div>
 
-            <div className="max-h-[65vh] space-y-4 overflow-y-auto px-6 py-5 text-sm">
+            <div className="max-h-[65vh] space-y-4 overflow-y-auto px-4 py-4 text-sm sm:px-6 sm:py-5">
               <p className="text-xs leading-relaxed text-[#242424]">
                 You control optional categories below. None of the optional
                 categories are preselected. Currently, Design Studio 16 does not
@@ -339,7 +339,7 @@ export function CookieConsentProvider({
               )}
             </div>
 
-            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#B9B5AF]/70 bg-[#FFFFFF] px-6 py-4">
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-[#B9B5AF]/70 bg-[#FFFFFF] px-4 py-3.5 sm:px-6 sm:py-4">
               <button
                 type="button"
                 onClick={withdrawOptionalConsent}

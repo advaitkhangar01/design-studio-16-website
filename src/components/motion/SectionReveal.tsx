@@ -24,7 +24,7 @@ export function SectionReveal({
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: MOTION_CONFIG.distance.body }}
+      initial={immediate ? false : { opacity: 0.92, y: MOTION_CONFIG.distance.body }}
       {...(immediate
         ? { animate: { opacity: 1, y: 0 } }
         : {

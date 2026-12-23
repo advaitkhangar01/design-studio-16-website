@@ -64,7 +64,7 @@ export default function HomePage() {
               immediate
               clipReveal
               delay={0.12}
-              className="font-display mt-3 text-[clamp(2.75rem,5.4vw,4.9rem)] font-bold uppercase leading-[0.94] text-[#FFFFFF] drop-shadow-[0_4px_24px_rgba(11,11,13,0.45)]"
+              className="font-display mt-3 text-[clamp(2.25rem,5.4vw,4.9rem)] font-bold uppercase leading-[0.95] text-[#FFFFFF] drop-shadow-[0_4px_24px_rgba(11,11,13,0.45)]"
             >
               Architecture Built Around Purpose, Proportion &amp; Context
             </TextReveal>
@@ -78,17 +78,17 @@ export default function HomePage() {
               , Design Studio 16 delivers residential, commercial, urban, and
               interior environments from concept through execution.
             </TextReveal>
-            <TextReveal as="div" variant="cta" immediate delay={0.3} className="mt-6 flex flex-wrap items-center gap-3.5">
+            <TextReveal as="div" variant="cta" immediate delay={0.3} className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
               <Link
                 href="/contact#enquiry-form"
-                className="group inline-flex items-center justify-center gap-2 bg-[#DF6A34] px-6 py-3.5 text-sm font-semibold tracking-[0.02em] text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FFFFFF] hover:text-[#0B0B0D] hover:shadow-[0_12px_24px_-12px_rgba(11,11,13,0.65)]"
+                className="group inline-flex min-h-[46px] items-center justify-center gap-2 bg-[#DF6A34] px-6 py-3.5 text-sm font-semibold tracking-[0.02em] text-[#FFFFFF] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#FFFFFF] hover:text-[#0B0B0D] hover:shadow-[0_12px_24px_-12px_rgba(11,11,13,0.65)]"
               >
                 <span>Discuss Your Project</span>
                 <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
               <Link
                 href="/projects"
-                className="inline-flex items-center justify-center border border-[#FFFFFF]/65 bg-[#0B0B0D]/30 px-6 py-3.5 text-sm font-semibold tracking-[0.02em] text-[#FFFFFF] backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#0B0B0D]"
+                className="inline-flex min-h-[46px] items-center justify-center border border-[#FFFFFF]/65 bg-[#0B0B0D]/30 px-6 py-3.5 text-sm font-semibold tracking-[0.02em] text-[#FFFFFF] backdrop-blur-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-[#FFFFFF] hover:bg-[#FFFFFF] hover:text-[#0B0B0D]"
               >
                 Explore Projects
               </Link>
@@ -548,7 +548,7 @@ export default function HomePage() {
                   <FolderKanban className="h-4 w-4" />
                 </span>
               </div>
-              <p className="font-display mt-3 text-4xl font-bold text-[#FFFFFF]">
+              <p className="font-display mt-3 text-3xl font-bold text-[#FFFFFF] sm:text-4xl">
                 {ASSET_INDEX_SUMMARY.ds16_project_folders} Categorized Folders
               </p>
               <p className="mt-2 text-sm text-[#FFFFFF]/85">
@@ -565,7 +565,7 @@ export default function HomePage() {
                   <MapPin className="h-4 w-4" />
                 </span>
               </div>
-              <p className="font-display mt-3 text-4xl font-bold text-[#FFFFFF]">
+              <p className="font-display mt-3 text-3xl font-bold text-[#FFFFFF] sm:text-4xl">
                 Nagpur, Maharashtra
               </p>
               <p className="mt-2 text-sm text-[#FFFFFF]/85">
@@ -581,7 +581,7 @@ export default function HomePage() {
                   <Compass className="h-4 w-4" />
                 </span>
               </div>
-              <p className="font-display mt-3 text-4xl font-bold text-[#FFFFFF]">
+              <p className="font-display mt-3 text-3xl font-bold text-[#FFFFFF] sm:text-4xl">
                 Engineering &amp; Design
               </p>
               <p className="mt-2 text-sm text-[#FFFFFF]/85">
@@ -640,7 +640,7 @@ export default function HomePage() {
                   </span>
                   <a
                     href={`mailto:${STUDIO_INFO.email}`}
-                    className="font-semibold text-[#0B0B0D] hover:text-[#DF6A34]"
+                    className="break-all font-semibold text-[#0B0B0D] hover:text-[#DF6A34]"
                   >
                     {STUDIO_INFO.email}
                   </a>

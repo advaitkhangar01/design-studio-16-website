@@ -67,9 +67,11 @@ export function TextReveal({
   const distance = DISTANCE_BY_VARIANT[variant];
   const duration = DURATION_BY_VARIANT[variant];
 
-  const initialState = clipReveal
-    ? { opacity: 0, y: distance + 8 }
-    : { opacity: 0, y: distance };
+  const initialState = immediate
+    ? false
+    : clipReveal
+      ? { opacity: 0.92, y: distance + 6 }
+      : { opacity: 0.92, y: distance };
 
   const visibleState = { opacity: 1, y: 0 };
 

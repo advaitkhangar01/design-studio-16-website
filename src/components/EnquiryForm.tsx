@@ -155,7 +155,7 @@ export function EnquiryForm({
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Full name"
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           />
         </div>
 
@@ -174,7 +174,7 @@ export function EnquiryForm({
             value={contact}
             onChange={(e) => setContact(e.target.value)}
             placeholder="+91 ... or email@domain.com"
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           />
         </div>
       </div>
@@ -193,7 +193,7 @@ export function EnquiryForm({
             required
             value={projectType}
             onChange={(e) => setProjectType(e.target.value)}
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-sm text-[#0B0B0D] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-base text-[#0B0B0D] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           >
             <option value="">Select service or typology</option>
             {PROJECT_TYPES.map((type) => (
@@ -218,7 +218,7 @@ export function EnquiryForm({
             value={location}
             onChange={(e) => setLocation(e.target.value)}
             placeholder="City or neighbourhood (e.g., Nagpur)"
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           />
         </div>
       </div>
@@ -238,7 +238,7 @@ export function EnquiryForm({
           value={description}
           onChange={(e) => setDescription(e.target.value)}
           placeholder="Site status, approximate scale, and what you would like to discuss."
-          className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+          className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-4 py-3 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
         />
       </div>
 
@@ -307,11 +307,11 @@ export function EnquiryForm({
         </div>
       )}
 
-      <div className="flex flex-wrap items-center gap-4 pt-1">
+      <div className="flex flex-col gap-3 pt-1 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
         <button
           type="submit"
           disabled={submitting}
-          className="inline-flex items-center justify-center bg-[#0B0B0D] px-7 py-3.5 text-sm font-semibold tracking-[0.03em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#DF6A34] disabled:cursor-not-allowed disabled:opacity-60"
+          className="inline-flex min-h-[46px] w-full items-center justify-center bg-[#0B0B0D] px-7 py-3.5 text-sm font-semibold tracking-[0.03em] text-[#FFFFFF] transition-colors duration-200 hover:bg-[#DF6A34] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
         >
           {submitting ? "Sending Enquiry..." : "Submit Project Enquiry"}
         </button>
@@ -319,7 +319,7 @@ export function EnquiryForm({
           Direct email:{" "}
           <a
             href={`mailto:${STUDIO_INFO.email}`}
-            className="text-[#0B0B0D] underline underline-offset-4 hover:text-[#DF6A34]"
+            className="break-all text-[#0B0B0D] underline underline-offset-4 hover:text-[#DF6A34]"
           >
             {STUDIO_INFO.email}
           </a>

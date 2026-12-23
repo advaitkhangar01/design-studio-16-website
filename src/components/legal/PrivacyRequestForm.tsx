@@ -161,7 +161,7 @@ export function PrivacyRequestForm() {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Your full name"
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           />
         </div>
 
@@ -179,7 +179,7 @@ export function PrivacyRequestForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="you@domain.com"
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           />
         </div>
       </div>
@@ -198,7 +198,7 @@ export function PrivacyRequestForm() {
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 ..."
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           />
         </div>
 
@@ -213,7 +213,7 @@ export function PrivacyRequestForm() {
             id="pr-relationship"
             value={relationship}
             onChange={(e) => setRelationship(e.target.value)}
-            className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#0B0B0D] focus:border-[#DF6A34] focus:outline-none"
+            className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-base text-[#0B0B0D] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
           >
             <option value="Website Visitor / Enquirer">
               Website Visitor / Enquirer
@@ -242,7 +242,7 @@ export function PrivacyRequestForm() {
           required
           value={requestType}
           onChange={(e) => setRequestType(e.target.value)}
-          className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#0B0B0D] focus:border-[#DF6A34] focus:outline-none"
+          className="min-h-[44px] w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-base text-[#0B0B0D] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
         >
           <option value="">Select request category</option>
           {REQUEST_TYPES.map((t) => (
@@ -267,7 +267,7 @@ export function PrivacyRequestForm() {
           value={details}
           onChange={(e) => setDetails(e.target.value)}
           placeholder="Please describe the specific personal data, enquiry reference ID (e.g., DS16-XXXXXX), consent withdrawal request, or privacy concern."
-          className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-sm text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none"
+          className="w-full border border-[#B9B5AF] bg-[#FFFFFF] px-3.5 py-2.5 text-base text-[#0B0B0D] placeholder:text-[#77736E] focus:border-[#DF6A34] focus:outline-none sm:text-sm"
         />
       </div>
 
@@ -314,11 +314,11 @@ export function PrivacyRequestForm() {
         </div>
       )}
 
-      <div className="flex flex-wrap items-center gap-4">
+      <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
         <button
           type="submit"
           disabled={submitting}
-          className="bg-[#0B0B0D] px-6 py-3 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#FFFFFF] transition-colors hover:bg-[#DF6A34] disabled:cursor-not-allowed disabled:opacity-60"
+          className="min-h-[46px] w-full bg-[#0B0B0D] px-6 py-3 font-mono text-xs font-semibold uppercase tracking-[0.08em] text-[#FFFFFF] transition-colors hover:bg-[#DF6A34] disabled:cursor-not-allowed disabled:opacity-60 sm:w-auto"
         >
           {submitting ? "Submitting Request..." : "Submit Privacy Request"}
         </button>

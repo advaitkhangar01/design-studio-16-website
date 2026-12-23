@@ -395,7 +395,7 @@ export function ProjectGallery({
               type="button"
               onClick={() => setActiveIndex(null)}
               aria-label="Close fullscreen viewer"
-              className="inline-flex h-10 w-10 shrink-0 items-center justify-center border border-[#77736E]/60 text-[#FFFFFF] transition-colors hover:border-[#DF6A34] hover:text-[#DF6A34]"
+              className="inline-flex h-11 w-11 shrink-0 items-center justify-center border border-[#77736E]/60 text-[#FFFFFF] transition-colors hover:border-[#DF6A34] hover:text-[#DF6A34]"
             >
               <X className="h-5 w-5" />
             </button>
@@ -462,7 +462,7 @@ export function ProjectGallery({
                     onClick={() => setActiveIndex(idx)}
                     aria-label={`Jump to image ${imageIndices.indexOf(idx) + 1}`}
                     aria-current={isActive ? "true" : undefined}
-                    className={`h-12 w-12 shrink-0 overflow-hidden border transition-all sm:h-14 sm:w-14 ${
+                    className={`h-12 w-12 shrink-0 border bg-[#0B0B0D] transition-all sm:h-14 sm:w-14 ${
                       isActive
                         ? "border-[#DF6A34] opacity-100"
                         : "border-transparent opacity-45 hover:opacity-85"
@@ -473,7 +473,7 @@ export function ProjectGallery({
                       alt=""
                       loading="lazy"
                       decoding="async"
-                      className="h-full w-full object-cover"
+                      className="h-full w-full object-contain"
                     />
                   </button>
                 );

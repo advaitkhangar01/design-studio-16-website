@@ -52,7 +52,7 @@ export default async function ProjectDetailPage({
     <>
       <section className="ds16-surface-page-hero pb-5 pt-7 md:pb-6 md:pt-9">
         <div className="ds16-container">
-          <div className="flex items-center justify-between gap-4">
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
             <Link
               href="/projects"
               className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.12em] text-[#77736E] transition-colors hover:text-[#DF6A34]"
@@ -89,7 +89,7 @@ export default async function ProjectDetailPage({
             </div>
 
             <div className="border-t border-[#B9B5AF]/70 pt-3.5 lg:col-span-5 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
-              <dl className="grid grid-cols-2 gap-x-5 gap-y-3 sm:grid-cols-4 lg:grid-cols-2">
+              <dl className="grid grid-cols-1 gap-x-5 gap-y-3 min-[360px]:grid-cols-2 sm:grid-cols-4 lg:grid-cols-2">
                 <div>
                   <dt className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#77736E]">
                     Category

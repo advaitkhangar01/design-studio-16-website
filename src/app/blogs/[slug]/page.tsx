@@ -257,7 +257,7 @@ export default async function BlogDetailPage({
             </div>
           </div>
 
-          {/* Dedicated Hero Image */}
+          {/* Dedicated Hero Image — uncropped natural proportions */}
           <figure className="mt-8 ds16-media-mat p-2 md:p-3">
             <img
               src={blog.image}
@@ -267,7 +267,7 @@ export default async function BlogDetailPage({
               loading="eager"
               fetchPriority="high"
               decoding="async"
-              className="w-full h-auto max-h-[620px] object-cover"
+              className="block h-auto w-full object-contain object-center"
             />
             <figcaption className="mt-2.5 px-1 font-mono text-[11px] text-[#77736E]">
               {blog.imageCaption}
@@ -531,9 +531,9 @@ export default async function BlogDetailPage({
                 alt={STUDIO_INFO.principalNameShort}
                 loading="lazy"
                 decoding="async"
-                width={96}
-                height={96}
-                className="h-24 w-24 shrink-0 border border-[#B9B5AF] object-cover object-top"
+                width={584}
+                height={784}
+                className="h-auto w-24 shrink-0 border border-[#B9B5AF] bg-[#F4F1EB] object-contain"
               />
               <div>
                 <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-[#DF6A34]">
@@ -593,19 +593,21 @@ export default async function BlogDetailPage({
                 <Link
                   key={item.slug}
                   href={`/blogs/${item.slug}`}
-                  className="group ds16-glass-panel flex flex-col overflow-hidden transition-colors hover:border-[#DF6A34]"
+                  className="group ds16-glass-panel flex flex-col transition-colors hover:border-[#DF6A34]"
                 >
-                  <img
-                    src={item.image}
-                    alt={item.imageAlt}
-                    loading="lazy"
-                    decoding="async"
-                    width={640}
-                    height={400}
-                    className="aspect-[16/10] w-full object-cover"
-                  />
+                  <div className="bg-[#F4F1EB] p-1.5">
+                    <img
+                      src={item.image}
+                      alt={item.imageAlt}
+                      loading="lazy"
+                      decoding="async"
+                      width={640}
+                      height={400}
+                      className="block h-auto w-full object-contain object-center"
+                    />
+                  </div>
                   <div className="p-5">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.1em] text-[#DF6A34]">
+                    <p className="font-mono text-[11px] uppercase tracking-[0.1em] text-[#DF6A34]">
                       {item.category}
                     </p>
                     <h3 className="font-display mt-2 text-xl font-bold uppercase leading-[1.1] text-[#0B0B0D] group-hover:text-[#DF6A34]">
@@ -628,7 +630,7 @@ export default async function BlogDetailPage({
           {prev ? (
             <Link
               href={`/blogs/${prev.slug}`}
-              className="inline-flex max-w-md items-center gap-2 text-sm font-semibold text-[#0B0B0D] hover:text-[#DF6A34]"
+              className="inline-flex min-h-[44px] w-full min-w-0 items-center gap-2 text-sm font-semibold text-[#FFFFFF] transition-colors hover:text-[#0B0B0D] sm:w-auto sm:max-w-md"
             >
               <ArrowLeft className="h-4 w-4 shrink-0" />
               <span className="truncate">{prev.title}</span>
@@ -640,7 +642,7 @@ export default async function BlogDetailPage({
           {next ? (
             <Link
               href={`/blogs/${next.slug}`}
-              className="inline-flex max-w-md items-center gap-2 text-sm font-semibold text-[#0B0B0D] hover:text-[#DF6A34]"
+              className="inline-flex min-h-[44px] w-full min-w-0 items-center justify-end gap-2 text-sm font-semibold text-[#FFFFFF] transition-colors hover:text-[#0B0B0D] sm:w-auto sm:max-w-md"
             >
               <span className="truncate">{next.title}</span>
               <ArrowRight className="h-4 w-4 shrink-0" />

@@ -93,7 +93,7 @@ export function BlogsExplorer() {
                 type="button"
                 aria-selected={active}
                 onClick={() => setSelectedCategory(category)}
-                className={`border px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.08em] transition-colors duration-200 ${
+                className={`min-h-[40px] border px-3.5 py-2 font-mono text-[11px] uppercase tracking-[0.08em] transition-colors duration-200 sm:min-h-[36px] sm:py-1.5 ${
                   active
                     ? "border-[#0B0B0D] bg-[#0B0B0D] text-[#FFFFFF]"
                     : "border-[#B9B5AF]/80 bg-[#FFFFFF]/80 text-[#242424] hover:border-[#DF6A34] hover:text-[#DF6A34]"
@@ -113,7 +113,7 @@ export function BlogsExplorer() {
             href={`/blogs/${featuredBlog.slug}`}
             className="grid grid-cols-1 lg:grid-cols-12"
           >
-            <div className="bg-[#E8E2D8] lg:col-span-7">
+            <div className="flex items-center justify-center bg-[#F4F1EB] p-2 lg:col-span-7">
               <img
                 src={featuredBlog.image}
                 alt={featuredBlog.imageAlt}
@@ -122,7 +122,7 @@ export function BlogsExplorer() {
                 loading="eager"
                 fetchPriority="high"
                 decoding="async"
-                className="h-full w-full object-cover aspect-[16/10] lg:aspect-auto lg:min-h-[380px] transition-transform duration-300 group-hover:scale-[1.02]"
+                className="block h-auto w-full object-contain object-center"
               />
             </div>
             <div className="flex flex-col justify-between p-6 md:p-9 lg:col-span-5">
@@ -179,7 +179,7 @@ export function BlogsExplorer() {
                 href={`/blogs/${blog.slug}`}
                 className="flex h-full flex-col"
               >
-                <div className="relative overflow-hidden bg-[#E8E2D8]">
+                <div className="relative bg-[#F4F1EB] p-1.5">
                   <img
                     src={blog.image}
                     alt={blog.imageAlt}
@@ -187,15 +187,15 @@ export function BlogsExplorer() {
                     decoding="async"
                     width={800}
                     height={500}
-                    className="aspect-[16/10] w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                    className="block h-auto w-full object-contain object-center"
                   />
-                  <span className="absolute left-3 top-3 bg-[#0B0B0D]/85 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-[#FFFFFF]">
+                  <span className="absolute left-3 top-3 bg-[#0B0B0D]/85 px-2.5 py-1 font-mono text-[11px] uppercase tracking-[0.1em] text-[#FFFFFF]">
                     {String(blog.id).padStart(2, "0")}
                   </span>
                 </div>
 
                 <div className="flex flex-1 flex-col p-5 md:p-6">
-                  <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[10px] uppercase tracking-[0.1em]">
+                  <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px] uppercase tracking-[0.08em]">
                     <span className="text-[#DF6A34]">{blog.category}</span>
                     <span className="inline-flex items-center gap-1 text-[#77736E]">
                       <Clock className="h-3 w-3" /> {blog.readTimeMinutes} min read

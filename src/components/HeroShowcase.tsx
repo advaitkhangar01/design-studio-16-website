@@ -166,7 +166,7 @@ export function HeroShowcase({ plates, children }: HeroShowcaseProps) {
       {/* Plane 3: Bottom editorial 12-column content block */}
       <motion.div
         style={{ y: copyY, opacity: copyOpacity }}
-        className="ds16-container relative z-10 pb-10 pt-24 will-change-[transform,opacity] md:pb-12 md:pt-28 lg:pb-14"
+        className="ds16-container relative z-10 pb-8 pt-16 will-change-[transform,opacity] sm:pb-10 sm:pt-24 md:pb-12 md:pt-28 lg:pb-14"
       >
         <div className="border-t border-[#FFFFFF]/22 pt-6 md:pt-8">
           {children}

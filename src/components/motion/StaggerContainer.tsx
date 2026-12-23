@@ -51,7 +51,7 @@ export function StaggerItem({ children, className = "" }: StaggerItemProps) {
     <motion.div
       className={className}
       variants={{
-        hidden: { opacity: 0, y: MOTION_CONFIG.distance.body },
+        hidden: { opacity: 0.92, y: MOTION_CONFIG.distance.body },
         visible: {
           opacity: 1,
           y: 0,

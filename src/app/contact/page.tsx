@@ -85,7 +85,7 @@ export default async function ContactPage({
                     </p>
                     <a
                       href={`mailto:${STUDIO_INFO.email}`}
-                      className="mt-0.5 inline-block font-semibold text-[#0B0B0D] underline underline-offset-4 hover:text-[#DF6A34]"
+                      className="mt-0.5 inline-block break-all font-semibold text-[#0B0B0D] underline underline-offset-4 hover:text-[#DF6A34]"
                     >
                       {STUDIO_INFO.email}
                     </a>
@@ -110,12 +110,12 @@ export default async function ContactPage({
                 </div>
               </div>
 
-              <div className="mt-6 flex flex-wrap gap-3 border-t border-[#B9B5AF] pt-5">
+              <div className="mt-6 flex flex-col gap-3 border-t border-[#B9B5AF] pt-5 sm:flex-row sm:flex-wrap">
                 <a
                   href={STUDIO_INFO.whatsappHref}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-[#DF6A34] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#FFFFFF] hover:bg-[#0B0B0D]"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 bg-[#DF6A34] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#FFFFFF] hover:bg-[#0B0B0D]"
                 >
                   <MessageCircle className="h-3.5 w-3.5" />
                   WhatsApp Chat
@@ -124,7 +124,7 @@ export default async function ContactPage({
                   href={STUDIO_INFO.crmPortalUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 border border-[#0B0B0D] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#0B0B0D] hover:bg-[#0B0B0D] hover:text-[#FFFFFF]"
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 border border-[#0B0B0D] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#0B0B0D] hover:bg-[#0B0B0D] hover:text-[#FFFFFF]"
                 >
                   <ExternalLink className="h-3.5 w-3.5" />
                   CRM Client Portal
@@ -151,7 +151,7 @@ export default async function ContactPage({
             <iframe
               title="Design Studio 16 office location on Google Maps"
               src={STUDIO_INFO.mapEmbedUrl}
-              className="h-[360px] w-full border-0"
+              className="block h-[280px] w-full border-0 sm:h-[360px] lg:h-[400px]"
               allowFullScreen
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"

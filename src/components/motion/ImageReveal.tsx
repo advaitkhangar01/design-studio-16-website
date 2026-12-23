@@ -25,7 +25,7 @@ export function ImageReveal({
   return (
     <motion.div
       className={className}
-      initial={{ opacity: 0, y: MOTION_CONFIG.distance.image }}
+      initial={immediate ? false : { opacity: 0.92, y: MOTION_CONFIG.distance.image }}
       {...(immediate
         ? { animate: { opacity: 1, y: 0 } }
         : {
